@@ -1,0 +1,505 @@
+{
+  "names": {
+    "control": [
+      "LP_Lisa_846",
+      "Сагелисте"
+    ],
+    "preferred": "Сагелист",
+    "aliases": [
+      "Сейджлиф",
+      "Шалфейник"
+    ],
+    "references": [
+      [
+        "SheetInfo",
+        "Nickname_32"
+      ],
+      [
+        "Glossary",
+        "Glossary_Response_158"
+      ]
+    ],
+    "entries": [
+      [
+        "Dialogs",
+        "EP_Simii_57"
+      ],
+      [
+        "Dialogs",
+        "EP_Snell_316"
+      ],
+      [
+        "Dialogs",
+        "EP_Snell_396"
+      ],
+      [
+        "Dialogs",
+        "EP_Snell_468"
+      ],
+      [
+        "Dialogs",
+        "EP_Snell_474"
+      ],
+      [
+        "Dialogs",
+        "EP_Snell_562"
+      ],
+      [
+        "Dialogs",
+        "JC_Gorm_994"
+      ],
+      [
+        "Dialogs",
+        "JC_Urth_1406"
+      ],
+      [
+        "Dialogs",
+        "JC_Urth_1544"
+      ],
+      [
+        "Dialogs",
+        "JC_Urth_1553"
+      ],
+      [
+        "QuestPoints",
+        "Quest_1_9"
+      ],
+      [
+        "QuestPoints",
+        "Quest_1_10"
+      ],
+      [
+        "QuestPoints",
+        "Quest_1_11"
+      ],
+      [
+        "QuestPoints",
+        "Quest_2_2"
+      ],
+      [
+        "QuestPoints",
+        "Quest_2_3"
+      ],
+      [
+        "Dialogs",
+        "TE_Pinja_321"
+      ],
+      [
+        "Dialogs",
+        "TE_Pinja_389"
+      ],
+      [
+        "Dialogs",
+        "TE_Pinja_391"
+      ]
+    ]
+  },
+  "places": {
+    "label": "Area_WL",
+    "sign": "TS_StreetSign_20",
+    "reference": "TS_Resistance_Note_7",
+    "forms": [
+      "Вид на Водный путь",
+      "Водный путь",
+      "Водном пути"
+    ],
+    "alternative": "Уотерлейн",
+    "entries": [
+      [
+        "QuestPoints",
+        "Quest_4_4",
+        "в районе «Вид на Водный путь»"
+      ],
+      [
+        "QuestPoints",
+        "Quest_8_3",
+        "На Водном пути"
+      ],
+      [
+        "QuestPoints",
+        "Quest_16_2",
+        "на Водном пути"
+      ],
+      [
+        "QuestPoints",
+        "Quest_16_3",
+        "Водный путь"
+      ],
+      [
+        "QuestPoints",
+        "Quest_16_4",
+        "на Водном пути"
+      ],
+      [
+        "QuestPoints",
+        "Quest_17_4",
+        "на Водном пути"
+      ],
+      [
+        "QuestPoints",
+        "Quest_18_4",
+        "Водный путь"
+      ],
+      [
+        "QuestPoints",
+        "Quest_46_3",
+        "в район «Вид на Водный путь»"
+      ],
+      [
+        "Dialogs",
+        "EP_Viira_72",
+        "на Водном пути"
+      ],
+      [
+        "Dialogs",
+        "GW_Drummer_204",
+        "на Водном пути"
+      ]
+    ]
+  },
+  "labels": [
+    [
+      "Q_Class_101",
+      "FEAT_BARB_CON",
+      "Варвар из Аскании",
+      null
+    ],
+    [
+      "Q_Class_105",
+      "FEAT_BARD_CHA",
+      "Бард-искатель знаний",
+      null
+    ],
+    [
+      "Q_Demo_34",
+      "FEAT_DEM_DEX",
+      "Глашатай демократии",
+      null
+    ],
+    [
+      "Q_Ebb_33",
+      "FEAT_VOICE_STR",
+      "Глас Божий",
+      null
+    ],
+    [
+      "Q_Ebb_41",
+      "FEAT_PATRON_CHA",
+      "Общающийся с покровителем",
+      null
+    ],
+    [
+      "Q_Gate_132",
+      "FEAT_BELLY_CON",
+      "Тёмное чрево души",
+      null
+    ],
+    [
+      "Q_Lichhouse_138",
+      "FEAT_BLOOD_CON",
+      "Магия крови",
+      null
+    ],
+    [
+      "Q_Resistance_121",
+      "FEAT_DEFEND_STR",
+      "Защита города",
+      null
+    ],
+    [
+      "Q_Resistance_129",
+      "FEAT_MIGHT_CON",
+      "Механизм Левиафана",
+      null
+    ],
+    [
+      "Q_Riddle_105",
+      "FEAT_SCRIBBLE_INT",
+      "Записи на полях",
+      null
+    ],
+    [
+      "Q_Witness_155",
+      "FEAT_MUSH_DEX",
+      "Подземельные рефлексы",
+      null
+    ],
+    [
+      "Q_Witness_164",
+      "FEAT_BALANCE_INT",
+      "Сбалансированная колоколообразная кривая",
+      null
+    ],
+    [
+      "Q_Youth_235",
+      "FEAT_FEMI_WIS",
+      "Леди Фейр",
+      null
+    ],
+    [
+      "Q_Conflict_59",
+      "FEAT_MONEY_DEX",
+      "Деньги решают",
+      null
+    ],
+    [
+      "Q_Conflict_62",
+      "FEAT_SPIRIT_WIS",
+      "Азгалианский дух и речь",
+      null
+    ],
+    [
+      "Q_TeaShop_158",
+      "FEAT_MEMORIZER_INT",
+      "Мастер-мнемоник",
+      "Мастера-мнемоника"
+    ],
+    [
+      "Q_TeaShop_160",
+      "FEAT_COMPANY_CHA",
+      "Дружеская компания",
+      "Дружескую компанию"
+    ]
+  ],
+  "related": [
+    [
+      "Q_Riddle_102",
+      "Записях на полях"
+    ],
+    [
+      "Q_Riddle_117",
+      "Записи на полях"
+    ],
+    [
+      "Q_Witness_152",
+      "Подземельных рефлексах"
+    ],
+    [
+      "Q_Witness_171",
+      "Подземельные рефлексы"
+    ],
+    [
+      "Q_Conflict_57",
+      "Деньги решают"
+    ]
+  ],
+  "rule": [
+    "FEAT_CLERIC_STR_DESC",
+    "Исцеляющие заклинания получают дополнительный бонус мастерства При лечении можно использовать больший из двух модификаторов — Силы или Мудрости."
+  ],
+  "sync": [
+    [
+      "Dialogs",
+      "EP_Simii_57"
+    ],
+    [
+      "Dialogs",
+      "EP_Snell_316"
+    ],
+    [
+      "Dialogs",
+      "EP_Snell_396"
+    ],
+    [
+      "Dialogs",
+      "EP_Snell_468"
+    ],
+    [
+      "Dialogs",
+      "EP_Snell_474"
+    ],
+    [
+      "Dialogs",
+      "EP_Snell_562"
+    ],
+    [
+      "Dialogs",
+      "EP_Viira_72"
+    ],
+    [
+      "Dialogs",
+      "GW_Drummer_204"
+    ],
+    [
+      "Dialogs",
+      "JC_Gorm_994"
+    ],
+    [
+      "Dialogs",
+      "JC_Urth_1406"
+    ],
+    [
+      "Dialogs",
+      "JC_Urth_1544"
+    ],
+    [
+      "Dialogs",
+      "JC_Urth_1553"
+    ],
+    [
+      "Dialogs",
+      "Q_Conflict_57"
+    ],
+    [
+      "Dialogs",
+      "Q_Conflict_59"
+    ],
+    [
+      "Dialogs",
+      "Q_Ebb_41"
+    ],
+    [
+      "Dialogs",
+      "Q_Riddle_102"
+    ],
+    [
+      "Dialogs",
+      "Q_Riddle_105"
+    ],
+    [
+      "Dialogs",
+      "Q_Riddle_117"
+    ],
+    [
+      "Dialogs",
+      "Q_TeaShop_158"
+    ],
+    [
+      "Dialogs",
+      "Q_TeaShop_160"
+    ],
+    [
+      "Dialogs",
+      "Q_Witness_152"
+    ],
+    [
+      "Dialogs",
+      "Q_Witness_155"
+    ],
+    [
+      "Dialogs",
+      "Q_Witness_171"
+    ],
+    [
+      "Dialogs",
+      "TE_Pinja_321"
+    ],
+    [
+      "Dialogs",
+      "TE_Pinja_389"
+    ],
+    [
+      "Dialogs",
+      "TE_Pinja_391"
+    ],
+    [
+      "Feats",
+      "FEAT_BALANCE_INT"
+    ],
+    [
+      "Feats",
+      "FEAT_BARB_CON"
+    ],
+    [
+      "Feats",
+      "FEAT_BARD_CHA"
+    ],
+    [
+      "Feats",
+      "FEAT_BELLY_CON"
+    ],
+    [
+      "Feats",
+      "FEAT_BLOOD_CON"
+    ],
+    [
+      "Feats",
+      "FEAT_CLERIC_STR_DESC"
+    ],
+    [
+      "Feats",
+      "FEAT_DEFEND_STR"
+    ],
+    [
+      "Feats",
+      "FEAT_DEM_DEX"
+    ],
+    [
+      "Feats",
+      "FEAT_FEMI_WIS"
+    ],
+    [
+      "Feats",
+      "FEAT_MIGHT_CON"
+    ],
+    [
+      "Feats",
+      "FEAT_SCRIBBLE_INT"
+    ],
+    [
+      "Feats",
+      "FEAT_SPIRIT_WIS"
+    ],
+    [
+      "Feats",
+      "FEAT_VOICE_STR"
+    ],
+    [
+      "QuestPoints",
+      "Quest_16_2"
+    ],
+    [
+      "QuestPoints",
+      "Quest_16_3"
+    ],
+    [
+      "QuestPoints",
+      "Quest_16_4"
+    ],
+    [
+      "QuestPoints",
+      "Quest_17_4"
+    ],
+    [
+      "QuestPoints",
+      "Quest_18_4"
+    ],
+    [
+      "QuestPoints",
+      "Quest_1_10"
+    ],
+    [
+      "QuestPoints",
+      "Quest_1_11"
+    ],
+    [
+      "QuestPoints",
+      "Quest_1_9"
+    ],
+    [
+      "QuestPoints",
+      "Quest_2_2"
+    ],
+    [
+      "QuestPoints",
+      "Quest_2_3"
+    ],
+    [
+      "QuestPoints",
+      "Quest_46_3"
+    ],
+    [
+      "QuestPoints",
+      "Quest_4_4"
+    ],
+    [
+      "QuestPoints",
+      "Quest_8_3"
+    ]
+  ],
+  "speech_endings": [
+    "JC_Urth_1406",
+    "JC_Urth_1544",
+    "GW_Drummer_204"
+  ]
+}

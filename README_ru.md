@@ -17,3 +17,10 @@
 Выберите шрифт **Ubuntu** и размер диалогов **22**. Ebberia и Josefin Sans не поддерживают кириллицу.
 
 [Сообщить об ошибке](https://github.com/aa-blinov/esoteric-ebb-ru/issues) · [Помочь с переводом](CONTRIBUTING_RU.md) · [Документация](docs/README.md) · [Методика перевода](.agents/skills/game-localization-pipeline/SKILL.md)
+
+## Локальный патч и отдельный шрифт
+
+[Инструкция к проверенной сборке](PATCH_01_RU.md) · [Проверка и упаковка](BUILD_RU.md) · [Шрифтовая проба](typography/ebberia-cyrillic/README.md)
+
+Для проекта действует [MIT](LICENSE) с учётом отдельных лицензий материалов.
+Шрифты и исходный код сборки шрифта в `typography/ebberia-cyrillic/` поставляются по [SIL OFL 1.1](typography/ebberia-cyrillic/licenses/Study-OFL.txt).

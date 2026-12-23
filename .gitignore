@@ -58,3 +58,6 @@ work/
 scripts/find_too_wide.py
 scripts/scan_invisible.py
 scripts/ui_too_wide.py
+
+# Local editorial notes contain story text and resource keys.
+/EDITORIAL_REVIEW_RU.md

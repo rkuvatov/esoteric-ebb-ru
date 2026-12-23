@@ -1,17 +1,20 @@
 #!/usr/bin/env python
-"""Merge translated corpora, build the RU language folder and install it into the game.
+"""Build the RU folder from a corpus and the approved manual edits.
 
-  python finalize.py            # merge -> assemble -> install
-  python finalize.py --no-install
+  python finalize.py --source work/corpus/struct.jsonl
+  python finalize.py --install
 """
 from __future__ import annotations
 
-import csv
-import io
+import argparse
 import json
 import os
 import shutil
-import sys
+
+if __package__:
+    from . import apply_manual as manual
+else:
+    import apply_manual as manual
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 CORPUS_DIR = os.path.join(ROOT, "work", "corpus")
@@ -21,7 +24,8 @@ LOC = os.path.join(os.environ.get(
     "Esoteric Ebb_Data", "StreamingAssets", "Localization")
 TPL = os.path.join(LOC, "Template")
 GAME_RU = os.path.join(LOC, "Russian")
-BUILD_RU = os.path.join(ROOT, "translation", "Russian")
+BUILD_RU = manual.TRANSLATION
+INDEX = manual.ROOT / "translation" / "keys.json"
 CODE = "RU"
 
 MISC_OVERRIDE = {
@@ -63,42 +67,69 @@ def merge_corpora(out_path):
     return merged
 
 
-def read_csv(path):
-    with open(path, "r", encoding="utf-8-sig", newline="") as fh:
-        return list(csv.reader(fh))
+def load_translations(src):
+    translations = {}
+    with open(src, encoding="utf-8") as fh:
+        for line in fh:
+            row = json.loads(line, object_pairs_hook=manual.unique_pairs)
+            if not row["key"]:
+                continue
+            key = (manual.csv_name(row["file"])[:-4], row["key"])
+            if key in translations:
+                raise ValueError("duplicate corpus row")
+            text = row["ru"]
+            if text is not None and not isinstance(text, str):
+                raise ValueError("invalid translation")
+            translations[key] = text or ""
+    if not translations:
+        raise ValueError("empty corpus")
+    return translations
 
 
 def build(translations, out_dir):
-    os.makedirs(out_dir, exist_ok=True)
+    fixes = manual.load_fixes()
+    tables = manual.read_tables(TPL, template=True)
+    manual.validate_targets(fixes, tables)
+    existing = manual.read_tables(out_dir)
+    if existing and existing.keys() != tables.keys():
+        raise ValueError("table list changed")
+    index = None
+    if INDEX.is_file() or not existing:
+        with INDEX.open(encoding="utf-8") as fh:
+            index = json.load(fh, object_pairs_hook=manual.unique_pairs)
+        if index.keys() != tables.keys():
+            raise ValueError("template differs from the source index")
     stats = {}
-    for fn in sorted(os.listdir(TPL)):
-        if not fn.endswith(".csv"):
-            continue
+    unused = set(translations)
+    for fn, rows in tables.items():
         name = fn[:-4]
-        rows = read_csv(os.path.join(TPL, fn))
-        header = rows[0]
-        header[-1] = CODE
-        out_rows = [header]
-        filled = empty = 0
-        for r in rows[1:]:
-            if not r:
-                continue
-            key = r[0]
-            ru = translations.get((name, key), "")
-            if name == "MiscTexts" and key in MISC_OVERRIDE:
-                ru = MISC_OVERRIDE[key]
-            if ru:
-                filled += 1
-            else:
-                empty += 1
-            out_rows.append(r[:-1] + [ru])
-        stats[name] = {"rows": len(out_rows) - 1, "filled": filled, "empty": empty}
-        buf = io.StringIO()
-        w = csv.writer(buf, lineterminator="\r\n", quoting=csv.QUOTE_MINIMAL)
-        for row in out_rows:
-            w.writerow(row)
-        with open(os.path.join(out_dir, fn), "w", encoding="utf-8", newline="") as fh:
-            fh.write(buf.getvalue())
+        edits = fixes.get(fn, {})
+        rows[0][-1] = CODE
+        filled = 0
+        if fn in existing and (len(rows) != len(existing[fn]) or any(
+                before[:-1] != after[:-1] for before, after in zip(existing[fn], rows))):
+            raise ValueError("template columns or metadata changed")
+        if index is not None and [r[0] for r in rows[1:]] != [r[0] for r in index[fn]]:
+            raise ValueError("template keys changed")
+        for number, row in enumerate(rows[1:], 1):
+            key = row[0]
+            unused.discard((name, key))
+            text = translations.get((name, key), "")
+            if name == "MiscTexts":
+                text = MISC_OVERRIDE.get(key, text)
+            # Even an entry skipped by extraction or replaced by metadata
+            # must keep the approved manual wording.
+            row[-1] = edits.get(key, text)
+            required = index is not None and index[fn][number - 1][2]
+            had_text = fn in existing and existing[fn][number][-1].strip()
+            if (required or had_text) and not row[-1].strip():
+                raise ValueError("incomplete translation")
+            filled += bool(row[-1])
+        stats[name] = {"rows": len(rows) - 1, "filled": filled, "empty": len(rows) - 1 - filled}
+    if unused:
+        raise ValueError("corpus contains rows outside the template")
+    manual.validate_targets(fixes, tables, check_text=True)
+    manual.write_tables(out_dir, tables)
     return stats
 
 
@@ -125,23 +156,18 @@ def pick_source():
 
 
 if __name__ == "__main__":
-    src = None
-    if "--source" in sys.argv:
-        src = sys.argv[sys.argv.index("--source") + 1]
-    if not src:
-        src = pick_source()
-    print("source:", src)
-
-    if "--merge-only" in sys.argv:
+    parser = argparse.ArgumentParser(description=__doc__, allow_abbrev=False)
+    parser.add_argument("--source")
+    parser.add_argument("--merge-only", action="store_true")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--install", action="store_true")
+    mode.add_argument("--no-install", action="store_true", help=argparse.SUPPRESS)
+    args = parser.parse_args()
+    if args.merge_only:
         merge_corpora(os.path.join(CORPUS_DIR, "corpus_ru_merged.jsonl"))
-        sys.exit(0)
+        raise SystemExit(0)
 
-    tr = {}
-    with open(src, encoding="utf-8") as fh:
-        for line in fh:
-            r = json.loads(line)
-            if r.get("ru"):
-                tr[(r["file"], r["key"])] = r["ru"]
+    tr = load_translations(args.source or pick_source())
     print("source strings:", len(tr))
 
     print("\n=== build ===")
@@ -152,7 +178,7 @@ if __name__ == "__main__":
         print("  %-16s rows=%-6d ru=%-6d fallback=%d" % (k, v["rows"], v["filled"], v["empty"]))
     print("  TOTAL ru=%d fallback=%d" % (tot_f, tot_e))
 
-    if "--no-install" not in sys.argv:
+    if args.install:
         print("\n=== install into game ===")
         p = install(BUILD_RU, GAME_RU)
         print("installed:", p)

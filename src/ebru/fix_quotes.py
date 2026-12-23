@@ -69,7 +69,7 @@ def main():
     with open(DST, "w", encoding="utf-8") as fh:
         for r in rows:
             fh.write(json.dumps(r, ensure_ascii=False) + "\n")
-    open(os.path.join(ROOT, "quote_fix.txt"), "w", encoding="utf-8").write("\n".join(report))
+    open(os.path.join(ROOT, "work", "quote_fix.txt"), "w", encoding="utf-8").write("\n".join(report))
     print("rows changed:", changed)
     print("wrote", DST)
 

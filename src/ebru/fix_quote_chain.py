@@ -63,7 +63,7 @@ def main():
     with open(DST, "w", encoding="utf-8") as fh:
         for r in rows:
             fh.write(json.dumps(r, ensure_ascii=False) + "\n")
-    open(os.path.join(ROOT, "quote_chain.txt"), "w", encoding="utf-8").write("\n".join(report))
+    open(os.path.join(ROOT, "work", "quote_chain.txt"), "w", encoding="utf-8").write("\n".join(report))
     print("chain repairs:", len(report))
     print("wrote", DST)
 

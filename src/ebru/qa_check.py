@@ -112,7 +112,7 @@ def main():
     print("by kind:", kinds)
 
     sample = "\n\n".join("%-55s | %s" % (b["en"][:55], b["problem"]) for b in bad[:40])
-    open(os.path.join(ROOT, "qa_sample.txt"), "w", encoding="utf-8").write(sample)
+    open(os.path.join(ROOT, "work", "qa_sample.txt"), "w", encoding="utf-8").write(sample)
 
     if not bad:
         with open(dst, "w", encoding="utf-8") as fh:

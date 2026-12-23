@@ -319,8 +319,11 @@ def main():
         if os.path.exists(names_json):
             names = json.load(open(names_json, encoding="utf-8"))
             log("names loaded from cache:", len(names))
-        else:
+        elif os.path.isfile(os.path.join(ROOT, "work", "corpus", "proper_nouns.json")):
             names = stage_names(rows, model, glossary, names_json)
+        else:
+            # Extraction does not generate this optional editorial input.
+            log("no name candidates supplied, skipping the name glossary")
         glossary.update({k: v for k, v in names.items() if k not in glossary})
         json.dump(glossary, open(GLOSSARY_JSON, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
         log("glossary with names:", len(glossary))
@@ -354,7 +357,7 @@ def main():
             fh.write(json.dumps({"idx": r["idx"], "file": r["file"], "key": r["key"],
                                  "en": r["en"], "ru": results.get(r["idx"])},
                                 ensure_ascii=False) + "\n")
-    log("wrote", OUT_RU)
+    log("wrote", os.environ.get("EB_OUT", OUT_RU))
 
 
 if __name__ == "__main__":

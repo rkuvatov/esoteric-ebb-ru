@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data: blob:; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
+<title>Ebberia Cyrillic · Шрифтовая проба</title>
+<style>
+@font-face{font-family:Study;src:url(data:font/woff2;base64,%%STUDY%%) format('woff2');font-display:block}
+@font-face{font-family:Garamond;src:url(data:font/woff2;base64,%%EB%%) format('woff2');font-display:block}
+@font-face{font-family:Website;src:url(data:font/ttf;base64,%%AV%%) format('truetype');font-display:block}
+%%STYLE%%
+</style>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.3"/><path d="M12 2V5M12 19v3M2 12h3M19 12h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M20.7 14.5A9 9 0 0 1 9.5 3.3 9 9 0 1 0 20.7 14.5Z"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+<symbol id="chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="file" viewBox="0 0 24 24"><path d="M12 15V3m-5 5 5-5 5 5M4 15v5h16v-5"/></symbol>
+<symbol id="redo" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2.45 7.2M3 4v7h7"/></symbol>
+<symbol id="pen" viewBox="0 0 24 24"><path d="m4 15 12-12a2 2 0 0 1 3 0l2 2a2 2 0 0 1 0 3L9 20l-6 1ZM14 5l5 5"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+</defs></svg>
+<div class="shell">
+<header>
+<a class="brand" href="#top" id="top">
+<svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true"><g fill="currentColor"><path d="M20 0l3.3 13 10-6.3L27 17l13 3-13 3 6.3 10.3-10-6.3L20 40l-3.3-13-10 6.3L13 23 0 20l13-3L6.7 6.7l10 6.3Z"/><circle cx="20" cy="20" r="15" fill="none" stroke="currentColor" stroke-width="1"/><path d="m20 11 4 9-4 9-4-9Z" fill="var(--page)"/></g></svg>
+<span>Esoteric Ebb</span></a>
+<nav><a href="#compare">Сравнение</a><a href="#abc">Алфавит</a><a href="#info">О шрифте</a></nav>
+<div class="tools"><button id="theme" class="icon" title="Тёмная тема" aria-label="Тёмная тема"><svg><use href="#moon"/></svg></button>
+<a class="get" download="EbbCyrillicStudy-Regular.ttf" href="data:font/ttf;base64,%%TTF%%"><svg><use href="#down"/></svg>Скачать TTF</a></div>
+</header>
+<main>
+<section class="hero" aria-labelledby="title">
+%%ART%%
+<div class="heroTitle">
+<div class="edition"><span></span> Шрифтовая проба <i></i> № 02</div>
+<h1 id="title" lang="en">Ebberia Cyrillic</h1>
+<p>Независимый эскиз кириллицы для Esoteric&nbsp;Ebb</p>
+</div>
+</section>
+<section id="compare">
+<div class="row heading"><h2>Сравнение</h2>
+<div class="controls">
+<label class="sel"><select id="example" aria-label="Образец текста">
+<option value="book">Книжный текст</option><option value="dialog">Диалог</option><option value="pan">Панграмма</option><option value="number">Цифры и знаки</option><option value="pairs">Похожие буквы</option><option value="latin">Латиница</option><option value="own">Свой текст…</option></select><svg><use href="#chev"/></svg></label>
+<div class="size"><span aria-hidden="true">А</span><input id="scale" type="range" min="14" max="64" step="1" value="28" aria-label="Размер текста"><span aria-hidden="true">А</span><output id="value" for="scale">28 px</output></div>
+<button class="icon" id="reset" title="Сбросить настройки сравнения" aria-label="Сбросить настройки сравнения"><svg><use href="#redo"/></svg></button>
+</div></div>
+<div class="spread">
+<article>
+<div class="strip"><span class="dot"></span><h3>Ebb Cyrillic Study</h3><span class="pill">Прототип</span></div>
+<div class="copy" id="first"></div>
+<div class="base"><button class="link" id="change"><svg><use href="#pen"/></svg>Свой текст</button><span id="ma"></span></div>
+</article>
+<article>
+<div class="strip"><span class="dot ref"></span>
+<label class="sel flat"><select id="compareWith" aria-label="Второй шрифт">
+<option value="Garamond">EB Garamond</option><option value="Georgia">Georgia</option><option value="Website">Averia Serif Libre</option><option value="personal" hidden>Свой шрифт</option>
+</select><svg><use href="#chev"/></svg></label></div>
+<div class="copy" id="second"></div>
+<div class="base"><button class="link" id="load"><svg><use href="#file"/></svg>Открыть шрифт</button><input hidden type="file" id="local" accept=".ttf,.otf,.woff,.woff2"><span id="mb"></span></div>
+</article>
+</div>
+<div class="probe">
+  <div class="switch" role="group" aria-label="Быстрый выбор размера">
+    <button data-size="22" aria-pressed="false">22 px</button><button data-size="24" aria-pressed="false">24 px</button>
+  </div>
+  <label class="sel"><select id="limit" aria-label="Ширина образца">
+    <option value="0">Вся колонка</option><option value="500">До 500 px</option><option value="325">До 325 px</option>
+  </select><svg><use href="#chev"/></svg></label>
+  <span id="widths"></span>
+</div>
+<div id="msg" role="status" hidden></div>
+<p class="notice">Оригинал Ebberia не включён. Если у вас есть файл, откройте его справа для сравнения. Файл останется в браузере.</p>
+</section>
+<section id="abc">
+<div class="row heading"><h2>Алфавит <span class="tiny">33 пары</span></h2>
+<div class="switch" aria-label="Регистр" role="group"><button data-mode="pair" aria-pressed="true">Аа</button><button data-mode="cap" aria-pressed="false">А</button><button data-mode="low" aria-pressed="false">а</button></div>
+</div>
+<div id="letters"></div>
+<div class="note"><span>Нажмите на букву, чтобы рассмотреть её крупнее.</span><span class="symbols">Үү · 0123456789 · « » „ “ — … №</span></div>
+</section>
+<section id="info">
+<h2>О шрифте</h2>
+<div class="notes">
+<div><h3>Как устроен эскиз</h3><p>Это самостоятельная проба кириллицы. За основу взята Averia Serif Libre Дэна Сэйерса, которую использует сайт игры. Для общих форм сохранены латинские очертания. Остальные знаки собраны из новых кривых и переработанных деталей букв.</p></div>
+<div><h3>Как сравнивать</h3><p>Сначала сравните рисунок «Д», «Ж», «Я» и «ф». Затем посмотрите на плотность строк при 22 и 24 пикселях. В режиме «Похожие буквы» слева кириллица, справа латиница. В увеличении можно переключить алфавит отдельно. Выберите предел ширины образца для проверки переносов. В игре они могут отличаться.</p></div>
+<div><h3>Что входит</h3><p>Одно прямое начертание. В комплекте 66 русских букв, Үү, цифры, знаки препинания и знак ударения. В игре шрифт не проверен. Кнопка вверху сохраняет файл TTF без установки. Лицензия шрифта — SIL Open Font License 1.1.</p></div>
+</div>
+<details><summary>Источники и лицензии</summary>
+<p>Гарнитура для сравнения EB Garamond получена из открытого проекта Google Fonts. Это образец семейства, версия внутри игры может отличаться. Averia Serif Libre показана только на латинице. У системной Georgia доступность зависит от устройства.</p>
+<p><a href="https://esotericebb.com/" rel="noopener noreferrer" target="_blank">Сайт игры</a> · <a href="https://github.com/google/fonts/tree/main/ofl/averiaseriflibre" rel="noopener noreferrer" target="_blank">Averia Serif Libre</a> · <a href="https://github.com/google/fonts/tree/main/ofl/ebgaramond" rel="noopener noreferrer" target="_blank">EB Garamond</a></p>
+<pre>%%LICENSES%%</pre></details>
+</section>
+<footer>ESOTERIC EBB <i></i> ШРИФТОВАЯ ПРОБА <span>02 / REGULAR</span></footer>
+</main></div>
+<dialog id="edit" aria-labelledby="et"><form id="form"><div class="row"><h2 id="et">Свой текст</h2><button class="icon" type="button" data-dismiss aria-label="Закрыть"><svg><use href="#close"/></svg></button></div>
+<textarea id="input" aria-label="Текст для сравнения" maxlength="1600" rows="6" required></textarea>
+<div class="base"><span>До 1 600 знаков</span><button class="get" type="submit">Сравнить</button></div></form></dialog>
+<dialog id="zoom" aria-labelledby="zt">
+<div class="row"><h3 id="zt">Рисунок букв</h3><button data-dismiss class="icon" aria-label="Закрыть"><svg><use href="#close"/></svg></button></div>
+<label class="analog"><input type="checkbox" id="analogs"> Показать латинские аналоги справа</label>
+<div class="magnified"><div><div id="big1"></div>Ebb Cyrillic Study</div><div><div id="big2"></div><span id="against"></span></div></div>
+<div class="row"><button id="prev" class="icon" aria-label="Назад">←</button><span id="counter"></span><button id="next" class="icon" aria-label="Вперёд">→</button></div>
+</dialog>
+<script>%%SCRIPT%%</script>
+</body></html>
