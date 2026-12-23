@@ -112,5 +112,5 @@ for r in rows:
         latin_only += 1
 w("  rows without any Cyrillic: %d" % latin_only)
 
-open(os.path.join(ROOT, "final_verification.txt"), "w", encoding="utf-8").write("\n".join(out))
+open(os.path.join(ROOT, "work", "final_verification.txt"), "w", encoding="utf-8").write("\n".join(out))
 print("written final_verification.txt")

@@ -11,6 +11,7 @@ import re
 import sys
 import collections
 
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 LOC = os.path.join(os.environ.get(
     "EB_GAME_DIR",
     r"C:\Program Files (x86)\Steam\steamapps\common\Esoteric Ebb"),

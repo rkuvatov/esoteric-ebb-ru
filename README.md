@@ -28,4 +28,7 @@
 
 ## License
 
-[MIT](LICENSE).
+[MIT](LICENSE) applies to the repository outside separately licensed materials.
+The fonts and font build source in `typography/ebberia-cyrillic/` are distributed
+under the [SIL Open Font License 1.1](typography/ebberia-cyrillic/licenses/Study-OFL.txt).
+See the [type specimen notes](typography/ebberia-cyrillic/README.md) for attribution.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Esoteric Ebb · Корректура"
+  short_description: "Род, согласование, обращения и пунктуация в русском тексте"
+  default_prompt: "Используй $ebb-proofread для проверки рода и обращений в Ettir_Companion_200–215, перечисли спорные ключи без правок."

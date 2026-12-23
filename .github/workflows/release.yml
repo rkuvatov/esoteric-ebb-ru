@@ -28,7 +28,7 @@ jobs:
         run: |
           python3 -m pip install --upgrade pip
           python3 -m pip install -r requirements.txt
-          python3 -m unittest discover -s tests -v
+          python3 -B scripts/check_local_patch.py --release
 
       - name: Extract the version
         id: version
@@ -36,30 +36,6 @@ jobs:
           VERSION="${GITHUB_REF_NAME#v}"
           echo "version=$VERSION" >> "$GITHUB_OUTPUT"
           echo "Building $VERSION"
-
-      - name: Build
-        run: |
-          python3 - "${{ steps.version.outputs.version }}" <<'PY'
-          from pathlib import Path
-          import sys
-          import zipfile
-
-          version = sys.argv[1]
-          source = Path("translation/Russian")
-          files = sorted(source.glob("*.csv"))
-          if len(files) != 12:
-              raise SystemExit(f"Expected 12 localization CSV files, found {len(files)}")
-
-          output = Path("dist") / f"esoteric-ebb-ru-v{version}.zip"
-          output.parent.mkdir(parents=True, exist_ok=True)
-          with zipfile.ZipFile(output, "w", compression=zipfile.ZIP_DEFLATED) as archive:
-              for path in files:
-                  archive.write(path, Path("Russian") / path.name)
-
-          notes = Path("docs/releases") / f"v{version}.md"
-          if not notes.is_file():
-              raise SystemExit(f"Release notes not found: {notes}")
-          print(f"Built {output} with {len(files)} CSV files")
 
       - name: Publish
         uses: softprops/action-gh-release@v2

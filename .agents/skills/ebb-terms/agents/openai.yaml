@@ -1,0 +1,4 @@
+interface:
+  display_name: "Esoteric Ebb · Имена и термины"
+  short_description: "Сверка имён и названий между журналом, картой и репликами"
+  default_prompt: "Проверь через $ebb-terms варианты Sageleaf в журнале, карточке и диалогах и составь список ключей для редактора."

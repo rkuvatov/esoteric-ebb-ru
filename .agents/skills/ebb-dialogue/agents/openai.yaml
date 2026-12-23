@@ -1,0 +1,4 @@
+interface:
+  display_name: "Esoteric Ebb · Редактура диалогов"
+  short_description: "Голос персонажа, подтекст, темп сцены и юмор"
+  default_prompt: "Примени $ebb-dialogue к обмену репликами Snell_Companion_301–307 и проверь, сохраняется ли шутка, без изменения файлов."

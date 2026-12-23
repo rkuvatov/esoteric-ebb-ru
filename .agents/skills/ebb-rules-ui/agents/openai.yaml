@@ -1,0 +1,4 @@
+interface:
+  display_name: "Esoteric Ebb · Правила и интерфейс"
+  short_description: "Сверка механик, описаний черт, подсказок и кнопок"
+  default_prompt: "С помощью $ebb-rules-ui сопоставь Q_Class_79 и FEAT_CLERIC_STR_DESC, проверь смысл бонуса и предложи ясный вариант."
