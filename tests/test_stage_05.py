@@ -128,6 +128,52 @@ class TestStageFive(unittest.TestCase):
                 self.assertTrue(lines[-1] == self.texts[name][key].splitlines()[-1])
         self.assertTrue(" нужно " in self.approved(3, 92).splitlines()[4])
 
+    def test_rule_sentence_boundary_survives_fixture_changes(self):
+        # The old fixture lost a full stop along with the table and the overrides.
+        text = self.approved(2, 94)
+        self.assertTrue("мастерства. При " in text)
+        self.assertTrue("больший из двух модификаторов" in text)
+        self.assertEqual(text.count(". "), 1)
+
+    def test_feat_quantity_and_scope(self):
+        distribution = self.approved(2, 89)
+        self.assertTrue("по одной дополнительной" in distribution)
+        self.assertTrue(distribution.endswith("каждого доступного тебе уровня."))
+        self.assertTrue(self.approved(2, 103).startswith("При расчёте числа "))
+
+    def test_rest_term_and_time_relations(self):
+        term = "долгого отдыха"
+        name = TABLES[1]
+        for row in (51, 263):
+            key = self.index[name][row - 1][0]
+            self.assertTrue(term in self.texts[name][key].lower())
+        for row in (92, 93):
+            with self.subTest(row=row):
+                self.assertTrue("После " + term in self.approved(2, row))
+        spell = self.approved(3, 52)
+        self.assertTrue("до следующего " + term in spell)
+        self.assertTrue("после " + term in spell)
+        self.assertEqual(spell.count(term), 2)
+
+    def test_spell_modifier_and_glossary_term(self):
+        check = self.approved(3, 37)
+        self.assertTrue("рука может использовать твой модификатор" in check)
+        glossary = json.loads((ROOT / "src/voice/glossary.json").read_bytes())
+        entries = [v.lower() for k, v in glossary.items() if k.lower() == "proficiency bonus"]
+        self.assertTrue(entries == ["бонус мастерства"])
+        self.assertTrue(entries[0] + " удваивается" in self.approved(3, 55))
+
+    def test_threshold_applies_to_amount(self):
+        text = self.approved(3, 59)
+        self.assertTrue("Если число хитов цели падает до 0," in text)
+        self.assertTrue("в свой следующий ход ты можешь" in text)
+
+    def test_center_follows_the_actor(self):
+        phrase = "движется вместе с тобой, и ты остаёшься в её центре."
+        for row in (61, 62):
+            with self.subTest(row=row):
+                self.assertTrue(phrase in self.approved(3, row))
+
     def test_linked_cards_have_unique_matching_targets(self):
         feats, spells = (self.texts[name] for name in TABLES[2:])
         titles = {key for key in feats if not key.endswith("_DESC")}
