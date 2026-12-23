@@ -1,5 +1,5 @@
 {
-  "version": "1.0.4-local.4",
+  "version": "1.0.4-local.5",
   "required_tests": [
     "test_packaging.TestPackaging.test_broken_zip_or_replace_keeps_old_archive",
     "test_packaging.TestPackaging.test_error_on_legacy_console_is_safe",
@@ -43,8 +43,14 @@
     "test_stage_05.TestStageFive.test_journal_preserves_aspect_without_redundancy",
     "test_stage_05.TestStageFive.test_journal_purpose_uses_singular",
     "test_stage_05.TestStageFive.test_journal_warning_and_duration",
+    "test_stage_05.TestStageFive.test_key_assignment_refers_to_button",
     "test_stage_05.TestStageFive.test_linked_cards_have_unique_matching_targets",
     "test_stage_05.TestStageFive.test_save_help_matches_limit_label",
+    "test_stage_05.TestStageFive.test_ui_addresses_one_player",
+    "test_stage_05.TestStageFive.test_ui_display_modes_and_parameters",
+    "test_stage_05.TestStageFive.test_ui_heading_matches_explanation_and_label",
+    "test_stage_05.TestStageFive.test_ui_language_and_background_help",
+    "test_stage_05.TestStageFive.test_ui_threshold_includes_equality",
     "test_translation.TestCoverage.test_every_source_line_is_translated",
     "test_translation.TestCoverage.test_the_corpus_is_filled",
     "test_translation.TestFiles.test_all_files_present",
@@ -66,7 +72,7 @@
   ],
   "sha256": {
     "src/voice/glossary.json": "af3d768deb7b06526817e9e36f419c9d83a4436f6411dbdaf22d46ea27fac9d6",
-    "src/voice/manual_fixes.json": "ab9d72c3aaeabb036966eee0e32c18035be5c9e6626239ff01dbcd6cd3036fac",
+    "src/voice/manual_fixes.json": "444badd239df28901a308cbba00bbaf98df3803e094f8ce6e7a6809a4df92dca",
     "tests/allowed_latin.json": "cf9037ac286baec0a9a2faaf96c08369d6e347cd3bdea1d2ea6ff6ec031bfdaf",
     "tests/patch_01.json": "00af8a3ec7efd3523f66f6c4db59f0a37b559890f1475721292ef42776506c18",
     "translation/Russian/Dialogs.csv": "97e14ec652e421fa500a08ba98d678d40da14be7826b94dc7ed1e783c8ecba1f",
@@ -80,7 +86,7 @@
     "translation/Russian/QuestPoints.csv": "e4af6eae8d3fa9fc02e9e552d3722b3313fc032f1dc728727b01b0eab3c07ec7",
     "translation/Russian/SheetInfo.csv": "61a5d1a5862de56cd453db2fdadb0547d06ed96155cda9c0acd0c8cdee5dcfe8",
     "translation/Russian/SpellTexts.csv": "d81ade5bfd9372c0b8cad3fc47b3f9c5da69bab7f716cdbe49ce692e5124c3dd",
-    "translation/Russian/UIElements.csv": "d63afabd56c72b8ac0035cb277a7436c35c66a638d858a577f33f7b4d4a550a7",
+    "translation/Russian/UIElements.csv": "7cccc2332b1b196bbd663889371e874ab66ba93a6838bc31a6786f33af12d1b3",
     "translation/keys.json": "0fbe1ff60b3b322ef4ff161a6a9b2e164eca20554d11ff7854143822863dda6c"
   }
 }

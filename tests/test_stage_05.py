@@ -58,6 +58,55 @@ class TestStageFive(unittest.TestCase):
     def test_journal_purpose_uses_singular(self):
         self.assertTrue("Всё ради того, чтобы" in self.approved(0, 263))
 
+    def test_ui_language_and_background_help(self):
+        language = self.approved(1, 45)
+        self.assertTrue(language.startswith("Игра изначально рассчитана на английский язык."))
+        audio = self.approved(1, 80)
+        self.assertTrue(audio.startswith("Выбери, останется ли звук, когда "))
+        self.assertTrue(" или " in audio)
+
+    def test_ui_addresses_one_player(self):
+        light = self.approved(1, 66)
+        self.assertTrue(light.startswith("Включи ") and "предпочитаешь " in light)
+        for row, ending in ((188, "кнопку"), (233, "клавишу")):
+            with self.subTest(row=row):
+                self.assertTrue("Нажми любую " + ending in self.approved(1, row))
+
+    def test_ui_display_modes_and_parameters(self):
+        name = TABLES[1]
+        keys = [self.index[name][row - 1][0] for row in (74, 179, 180, 181)]
+        self.assertEqual(len({key.rsplit("_", 1)[0] for key in keys}), 1)
+        mode = self.approved(1, 74)
+        self.assertTrue(mode.startswith("Выбери режим: ") and "полноэкранное окно" in mode)
+        self.assertTrue(self.texts[name][keys[2]].lower() == "без рамки" and "без рамки" in mode)
+        self.assertTrue(self.approved(1, 76).startswith("Выбери разрешение для "))
+        self.assertTrue(self.approved(1, 78).startswith("Выбери частоту "))
+
+    def test_key_assignment_refers_to_button(self):
+        name = TABLES[1]
+        for row, adjective in ((101, "основную"), (102, "дополнительную")):
+            with self.subTest(row=row):
+                slot = self.index[name][row - 5][0]
+                prompt = self.index[name][row - 1][0]
+                self.assertTrue(slot.split("_")[-1] == prompt.split("_")[-1])
+                self.assertTrue(self.approved(1, row) == f"Выбери {adjective} кнопку для действия.")
+
+    def test_ui_threshold_includes_equality(self):
+        text = self.approved(1, 235)
+        self.assertTrue("Если выпавшее число равно КС (классу сложности) или выше," in text)
+
+    def test_ui_heading_matches_explanation_and_label(self):
+        name = TABLES[1]
+        title, body = (self.index[name][i - 1][0].rsplit("_", 1)[1] for i in (292, 293))
+        self.assertTrue(title == body)
+        with (ROOT / "translation/Russian/MiscTexts.csv").open(encoding="utf-8-sig", newline="") as stream:
+            reader = csv.reader(stream)
+            next(reader)
+            labels = [r[-1] for r in reader if r[0].casefold() == title.casefold()]
+        self.assertEqual(len(labels), 1)
+        self.assertTrue(labels[0] and labels[0] in self.approved(1, 292))
+        self.assertTrue(self.approved(1, 293).startswith(labels[0] + " — "))
+
     def test_save_help_matches_limit_label(self):
         for row, kind in ((62, "быстрых сохранений"), (64, "автосохранений")):
             text = self.approved(1, row)
