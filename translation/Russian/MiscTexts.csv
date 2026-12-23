@@ -1,8 +1,8 @@
 ID,Speaker,RU
 LanguageDropdown,,Русский
 FallbackLanguage,,EN
-DC,,DC
-dc_smallcaps,,dc
+DC,,КС
+dc_smallcaps,,кс
 You,,Ты
 Yes,,Да
 No,,Нет
@@ -24,10 +24,10 @@ Intelligence,,Интеллект
 Wisdom,,Мудрость
 Charisma,,Харизма
 Proficient,,Владение
-NAT_20,,NAT 20
-Natural_20,,Natural 20
-NAT_1,,NAT 1
-Natural_1,,Natural 1
+NAT_20,,НАТ 20
+Natural_20,,Натуральная 20
+NAT_1,,НАТ 1
+Natural_1,,Натуральная 1
 Cantrips,,Кантрипы
 Spells,,<size=16>Заклинания</size>
 Xp_Gained,,Получено опыта: {0}!
@@ -508,7 +508,7 @@ SpellBook_CollectedSpells_Info,,"Количество заклинаний в т
 SpellTile_NoCast,,Нет причин применять это заклинание.
 SpellTile_ShortRest,,Короткий отдых
 SpellTile_ShortRest_Info,,"Потрать 1 час, чтобы восстановиться. Восстанови (1d8) ОЗ, сними 1 уровень истощения и восстанови 1 ячейку заклинания. После отдыха снова доступны все проверки костей."
-SpellTile_ShortRest_Desc,,"{0}/{1}\r
+SpellTile_ShortRest_Desc,,"{0}/{1}
 Потрать 1 час, чтобы восстановиться. Восстанови (1d8) ОЗ, сними 1 уровень истощения и восстанови 1 ячейку заклинания. После отдыха снова доступны все проверки костей."
 MiscTile_NoDice,,Кости хитов закончились.
 ShortRest_NeedLongRest,,"Нет. Мне нужен <i>долгий</i> отдых. (Я слишком истощён, да и уже пять утра.)"
@@ -1435,9 +1435,9 @@ BadEnding_Exhaustion_2,,"Ему, вероятно, стоит ложиться �
 LevelUp_LevelReached,,Достигнут уровень {0}
 LevelUp_HitPoints,,Очки здоровья {0}
 LevelUp_HitDice,,Кость хитов +1
-LevelUp_FirstSpellSlots,,Слоты заклинаний 1-го уровня +{0}
-LevelUp_SecondSpellSlots,,Слоты заклинаний 2-го уровня +{0}
-LevelUp_ThirdSpellSlots,,Слоты заклинаний 3-го уровня +{0}
+LevelUp_FirstSpellSlots,,Ячейки заклинаний 1-го уровня +{0}
+LevelUp_SecondSpellSlots,,Ячейки заклинаний 2-го уровня +{0}
+LevelUp_ThirdSpellSlots,,Ячейки заклинаний 3-го уровня +{0}
 LevelUp_AbilityScore,,Повышение характеристики +1
 PreBuild_PrimalCleric_Title,,Жрец первобытной магии
 PreBuild_TricksterCleric_Title,,Жрец-трикстер

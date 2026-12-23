@@ -1,11 +1,14 @@
-"""Regression checks for the first four stage 5 tables, without printing game text."""
+"""Regression checks for the stage 5 tables, without printing game text."""
 import csv
 import json
 from pathlib import Path
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-TABLES = ("QuestPoints.csv", "UIElements.csv", "Feats.csv", "SpellTexts.csv")
+TABLES = (
+    "QuestPoints.csv", "UIElements.csv", "Feats.csv", "SpellTexts.csv",
+    "Popups.csv", "ItemTexts.csv", "Glossary.csv", "MiscTexts.csv", "SheetInfo.csv",
+)
 
 
 class TestStageFive(unittest.TestCase):
@@ -175,7 +178,7 @@ class TestStageFive(unittest.TestCase):
                 self.assertTrue(phrase in self.approved(3, row))
 
     def test_linked_cards_have_unique_matching_targets(self):
-        feats, spells = (self.texts[name] for name in TABLES[2:])
+        feats, spells = (self.texts[name] for name in TABLES[2:4])
         titles = {key for key in feats if not key.endswith("_DESC")}
         self.assertEqual(len(titles), 52)
         self.assertTrue({key + "_DESC" for key in titles} == set(feats) - titles)
@@ -188,3 +191,58 @@ class TestStageFive(unittest.TestCase):
         self.assertEqual(len(groups), 3)
         self.assertTrue(all(len(numbers) == 34 for numbers in groups.values()))
         self.assertEqual(len({frozenset(numbers) for numbers in groups.values()}), 1)
+
+    def test_popup_and_glossary_spelling(self):
+        for table, row, word in (
+            (4, 91, "изображён"), (4, 190, "Стёрлось"),
+            (6, 415, "унёс"), (6, 2017, "разжёгшая"),
+        ):
+            with self.subTest(table=table, row=row):
+                self.assertTrue(word in self.approved(table, row).replace(",", " ").replace(".", " ").split())
+
+    def test_item_descriptions_and_repeated_forms(self):
+        self.assertTrue("чувствуешь," in self.approved(5, 39).split())
+        for row in (377, 378, 379):
+            with self.subTest(row=row):
+                self.assertTrue("подготовленных заклинаний" in self.approved(5, row))
+        self.assertTrue(self.approved(5, 377) == self.approved(5, 378))
+
+    def test_item_frequency_and_gradual_effect(self):
+        self.assertTrue("один раз за долгий или короткий отдых" in self.approved(5, 49))
+        text = self.approved(5, 366)
+        self.assertTrue(text.startswith("Постепенно восстанавливает "))
+        self.assertFalse("со временем" in text)
+
+    def test_short_check_labels_follow_the_interface(self):
+        upper, lower = self.approved(7, 3), self.approved(7, 4)
+        self.assertTrue(upper == "КС" and lower == upper.lower())
+        for table, row in ((7, 414), (7, 499), (1, 235), (1, 241)):
+            key = self.index[TABLES[table]][row - 1][0]
+            self.assertTrue(upper in self.texts[TABLES[table]][key])
+
+    def test_full_and_compact_labels_retain_the_outcome(self):
+        for row, number in ((26, "20"), (28, "1")):
+            with self.subTest(row=row):
+                self.assertTrue(self.approved(7, row) == "НАТ " + number)
+                self.assertTrue(self.approved(7, row + 1) == "Натуральная " + number)
+
+    def test_hint_prefix_uses_one_real_line_break(self):
+        # The two substitutions precede the same instructions as the plain version.
+        body = self.approved(7, 504)
+        self.assertTrue(self.approved(7, 505) == "{0}/{1}\n" + body)
+
+    def test_level_labels_preserve_the_level_and_placeholder(self):
+        for row, level in ((1344, "1"), (1345, "2"), (1346, "3")):
+            with self.subTest(row=row):
+                self.assertTrue(self.approved(7, row) == "Ячейки заклинаний " + level + "-го уровня +{0}")
+
+    def test_sheet_title_and_cost_use_the_same_resource(self):
+        self.assertTrue(self.approved(8, 256).lower() == "кости хитов")
+        text = self.approved(8, 257)
+        for part in (
+            "Потрать одну кость хитов, чтобы отдохнуть час.",
+            "случайную ячейку заклинания", "все проваленные проверки характеристик",
+            "Кости хитов восстанавливаются во время долгого отдыха.",
+            "Максимальное число костей хитов",
+        ):
+            self.assertTrue(part in text)
