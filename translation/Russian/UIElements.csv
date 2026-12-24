@@ -43,7 +43,7 @@ Credit_ITDirector,Директор по информационным техно�
 Intro_Skip,Пропуск
 Credit_AGameBy,Игра от
 Setting_Language_Title,Язык
-Setting_Language_Info,"Игра изначально создана для игры на английском языке. Здесь можно выбрать локализованную версию. Помни: локализации — это интерпретации оригинальной истории со своими особенностями и решениями, необходимыми для полноценной работы на других языках. Меняются только интерфейс и диалоги. Спасибо всем, кто работал над этими локализациями!
+Setting_Language_Info,"Игра изначально рассчитана на английский язык. Здесь можно выбрать локализованную версию. Помни: локализации — это интерпретации оригинальной истории со своими особенностями и решениями, необходимыми для полноценной работы на других языках. Меняются только интерфейс и диалоги. Спасибо всем, кто работал над этими локализациями!
 
 <i>Автор английского текста — Кристёффер Бодегорд.</i>"
 Settings_TwitchIntegration_Title,Интеграция с Twitch
@@ -77,11 +77,11 @@ Settings_NoAnimations_Title,Мгновенный текст
 Settings_NoAnimations_Info,Убирает все анимации и автоматическую прокрутку из интерфейса диалогов.
 Settings_Limit_Unlimited,Без ограничений
 Settings_QuickSaveLimit_Title,Быстрых
-Settings_QuickSaveLimit_Info,Задай максимальное число быстрых сохранений. Они создаются клавишей F5. Быстрая загрузка — клавишей F9.
+Settings_QuickSaveLimit_Info,Задай лимит быстрых сохранений. Они создаются клавишей F5. Быстрая загрузка — клавишей F9.
 Settings_AutoSaveLimit_Title,Авто
-Settings_AutoSaveLimit_Info,Задай максимальное число автосохранений. Они создаются при выходе из диалога или входе в новую область.
+Settings_AutoSaveLimit_Info,Задай лимит автосохранений. Они создаются при выходе из диалога или входе в новую область.
 Settings_Lightmode_Title,Светлый режим
-Settings_Lightmode_Info,"Включите эту опцию, чтобы изменить цвет интерфейса диалогов, если предпочитаете светлый фон и тёмный текст."
+Settings_Lightmode_Info,"Включи эту опцию, чтобы изменить цвет интерфейса диалогов, если предпочитаешь светлый фон и тёмный текст."
 Settings_UISize_Title,Размер интерфейса
 Settings_UISize_Info,"Выбери крупный или очень крупный размер, если мелкий текст интерфейса трудно читать."
 Settings_ColorblindMode_Title,Режим для людей с дальтонизмом
@@ -90,13 +90,13 @@ Settings_Quality_Title,Качество
 Settings_Quality_Info,"Низкое: тени низкого качества.
 Высокое: тени высокого качества."
 Settings_DisplayMode_Title,Режим отображения
-Settings_DisplayMode_Info,"Выберите оконный, полноэкранный или полноэкранный оконный режим."
+Settings_DisplayMode_Info,"Выбери режим: окно, полный экран или полноэкранное окно без рамки."
 Settings_Resolutions_Title,Разрешение
-Settings_Resolutions_Info,Выберите разрешение в соответствии с монитором.
+Settings_Resolutions_Info,Выбери разрешение для своего монитора.
 Settings_RefreshRate_Title,Частота обновления
-Settings_RefreshRate_Info,Выберите частоту обновления.
+Settings_RefreshRate_Info,Выбери частоту обновления.
 Settings_AudioInBackground_Title,Звук в фоне
-Settings_AudioInBackground_Info,"Выбери, должен ли звук продолжать играть, когда ты переключаешься в другое окно или сворачиваешь игру."
+Settings_AudioInBackground_Info,"Выбери, останется ли звук, когда ты переключаешься в другое окно или сворачиваешь игру."
 Settings_MasterVolumeSlider_Title,Общая громкость
 Settings_MasterVolumeSlider_Info,Управляет громкостью всех звуков в игре.
 Settings_MusicVolumeSlider_Title,Громкость музыки
@@ -117,8 +117,8 @@ Settings_Keybinding_Primary,Основное
 Settings_Keybinding_Alternate,Дополнительное
 Settings_Keybinding_Controller,Контроллер
 Settings_ResetKeybindings_Title,Сбросить сочетания клавиш
-KeybindInfo_Primary,Выбери кнопку для основного действия.
-KeybindInfo_Alternate,Выбери кнопку для дополнительного действия.
+KeybindInfo_Primary,Выбери основную кнопку для действия.
+KeybindInfo_Alternate,Выбери дополнительную кнопку для действия.
 KeybindInfo_Controller,Выбери кнопку на контроллере.
 Keybind_Move,Перемещение
 Keybind_Move_Up,Вверх
@@ -204,7 +204,7 @@ Menu_Button_Save,Сохранение
 Menu_Button_Options,Настройки
 Menu_Button_Credits,Авторы
 Menu_Button_Exit,Выход
-Menu_Button_PressAnyButton,<size=36>Нажмите любую кнопку</size>
+Menu_Button_PressAnyButton,<size=36>Нажми любую кнопку</size>
 Menu_Button_Resume,Продолжить
 Menu_Button_QuitToMenu,Выйти в меню
 Menu_Header_SessionNotes,<size=38>Заметки сессии</size>
@@ -249,9 +249,9 @@ Menu_SaveFile_Completed,Сохранение завершено
 Menu_OverwriteConfirmation,Перезаписать файл?
 Menu_DeleteConfirmation,Удалить файл сохранения?
 Journal_Empty,[Этот журнал пуст.]
-Loading_AnyKey,Нажмите любую клавишу
+Loading_AnyKey,Нажми любую клавишу
 Loading_Title_DiceChecks,Проверки костей
-Loading_Desc_DiceChecks,"Брось кость d20. Если выпадет число, равное КС (классу сложности) или выше, ты преуспеешь.
+Loading_Desc_DiceChecks,"Брось кость d20. Если выпавшее число равно КС (классу сложности) или выше, ты преуспеешь.
 
 Провал часто интереснее успеха. Не бойся броска."
 Loading_Title_LockedChecks,<size=29>Заблокированные проверки</size>
@@ -373,8 +373,8 @@ Loading_Title_EsotericEvents,<size=33>Эзотерические события<
 Loading_Desc_EsotericEvents,"Струны Джора хаотичны и часто расплетаются самым странным образом. Чем дальше вглубь материка, тем чаще встречаются Эзотерические события — явления, при которых реальность распадается, — и Эзотерические карманы: целые области, где переписаны законы бытия.
 
 Жрецов Норвика учат справляться с Эзотерическими событиями, хотя у Побережья они редки."
-Loading_Title_QuestingTree,<size=29>Древо поиска приключений</size>
-Loading_Desc_QuestingTree,"Древо заданий — сеть связанных заданий, которые можно выполнять во время путешествия.
+Loading_Title_QuestingTree,<size=29>Дерево заданий</size>
+Loading_Desc_QuestingTree,"Дерево заданий — сеть связанных заданий, которые можно выполнять во время путешествия.
 
 После каждого крупного задания ты можешь поспорить с самим собой и открыть уникальный подвиг. Но выборы, сделанные и в задании, и в споре, определяют, какой именно подвиг ты получишь."
 Loading_Title_Feats,Подвиги
