@@ -30,6 +30,14 @@ class DialogueBatch:
             next(rows)
             cls.rows = [row for i, row in enumerate(rows, 1) if cls.first <= i < cls.first + cls.count]
 
+    def assert_batch(self, choices, roles_sha256):
+        self.assertEqual(len(self.rows), self.count)
+        self.assertTrue([r[0] for r in self.rows] == self.keys)
+        fields = json.dumps([r[:-1] for r in self.rows], ensure_ascii=False, separators=(",", ":"))
+        self.assertEqual(hashlib.sha256(fields.encode()).hexdigest(), roles_sha256)
+        self.assertEqual(sum(r[3] == "CHOICE" for r in self.rows), choices)
+        self.assertTrue(all(r[-1].strip() for r in self.rows))
+
     def approved(self, number):
         key = self.keys[number - 1]
         row = self.rows[number - 1]
@@ -45,12 +53,7 @@ class TestStageSix(DialogueBatch, unittest.TestCase):
 
     def test_pilot_identity_and_roles(self):
         # Pin the order, area, speakers and line types independently of the Russian wording.
-        self.assertEqual(len(self.rows), COUNT)
-        self.assertTrue([r[0] for r in self.rows] == self.keys)
-        fields = json.dumps([r[:-1] for r in self.rows], ensure_ascii=False, separators=(",", ":"))
-        self.assertEqual(hashlib.sha256(fields.encode()).hexdigest(), "4bc15a2a4b000e23614fc6749b82053047b10f177c2a1cd40f73a593cf489cd3")
-        self.assertEqual(sum(r[3] == "CHOICE" for r in self.rows), 39)
-        self.assertTrue(all(r[-1].strip() for r in self.rows))
+        self.assert_batch(39, "4bc15a2a4b000e23614fc6749b82053047b10f177c2a1cd40f73a593cf489cd3")
 
     def test_standalone_speech_follows_project_punctuation(self):
         for number in (25, 29, 52):
@@ -90,12 +93,7 @@ class TestDialogueBatch09(DialogueBatch, unittest.TestCase):
     }
 
     def test_positions_and_roles(self):
-        self.assertEqual(len(self.rows), self.count)
-        self.assertTrue([r[0] for r in self.rows] == self.keys)
-        fields = json.dumps([r[:-1] for r in self.rows], ensure_ascii=False, separators=(",", ":"))
-        self.assertEqual(hashlib.sha256(fields.encode()).hexdigest(), "bbcc8c85dafa43c8b535dddc94cec0a0ecdd3f51009e6981cc148ee981116970")
-        self.assertEqual(sum(r[3] == "CHOICE" for r in self.rows), 32)
-        self.assertTrue(all(r[-1].strip() for r in self.rows))
+        self.assert_batch(32, "bbcc8c85dafa43c8b535dddc94cec0a0ecdd3f51009e6981cc148ee981116970")
 
     def test_actions_and_speech(self):
         # The four unchanged alternatives use the same verb as six corrected ones.
@@ -124,3 +122,57 @@ class TestDialogueBatch09(DialogueBatch, unittest.TestCase):
             with self.subTest(number=number):
                 text = self.rows[number - 1][-1]
                 self.assertTrue("«" in text and not text.startswith("«") and text.endswith("»."))
+
+
+class TestDialogueBatch10(DialogueBatch, unittest.TestCase):
+    # L001 is counted from one without the header.
+    first = 17426
+    count = 113
+    approved_text = {
+        12: "ad130a727221849c73733a39fdcdc6c838842979dea5d2a81e296f950fc261f8",
+        21: "8e956c868943083a5e15e14b70e13c69b33725d32b6726db4beff564038549cb",
+        22: "eb3a5daf89c9dd3d1334e5a02654c3aacc6591d26eca7105252961b32c5f3d9d",
+        23: "9488a47d1bdcaf38885f1305006efd5c98f346bb2b0128d3a10fdc8126c4202f",
+        26: "e4656d8e21b5fed3ba3728a45d69d0de7004604d9c7a028d62fcb6e0be0d2d1a",
+        29: "b3ef5b4d443953a2e70f19a19d571823b4f7f582a979efc7ca082461856a4ba5",
+        32: "0dc271de9ac98e2648c7c5adf3afbe8852fad22da2c7f6e2b4edd7a3e0f40389",
+        41: "dad5dda01c12f4c912a7061178b064c3b65c3dd4c183a5965bc8848debde9cb0",
+        60: "38296bb8be9aefd9c879fd4362980fba1ca103a39b9a388d8adf2d2e12c0b6a7",
+        64: "891dfcb7d956e2fd158fca64d4977df1cfe9fb520c3f8177de2c1a80ecfa3fbc",
+        66: "891dfcb7d956e2fd158fca64d4977df1cfe9fb520c3f8177de2c1a80ecfa3fbc",
+        80: "0d54cdb4889ea3cbddc08687a442ee0dd24ccf43efedcf23b61fa23c4ff3d499",
+    }
+
+    def test_positions_and_roles(self):
+        self.assert_batch(35, "1d365cedc594528e6395748fb9562ea765470a9e5f2059a75dd332e6742eb0e3")
+
+    def test_all_approved_bindings(self):
+        self.assertEqual(set(self.approved_text), {12, 21, 22, 23, 26, 29, 32, 41, 60, 64, 66, 80})
+        for number in self.approved_text:
+            with self.subTest(number=number):
+                self.approved(number)
+
+    def test_quote_boundaries(self):
+        for number in (12, 21, 23, 26, 29, 32, 41):
+            with self.subTest(number=number):
+                row = self.rows[number - 1]
+                speech, separator, action = row[-1].partition(" (")
+                self.assertTrue(row[3] == "CHOICE" and speech.startswith("«") and speech.endswith(".»"))
+                self.assertEqual(bool(separator), number in (23, 32))
+                if separator:
+                    self.assertTrue(action.endswith(".)") and action.split()[0].endswith("ть"))
+        nested = self.rows[21][-1]
+        self.assertEqual("".join(c for c in nested if c in "«»„“"), "«„“»")
+        self.assertTrue(nested.endswith("“.»"))
+
+    def test_action_matches_longer_option(self):
+        text = self.rows[63][-1]
+        self.assertTrue(text.startswith("(") and text.endswith(".)"))
+        self.assertTrue(self.rows[69][-1].endswith(" " + text[1:].lower()))
+
+    def test_repeated_text_keeps_individual_keys(self):
+        for group in ((16, 17), (64, 66), (65, 69), (99, 102, 104, 106)):
+            with self.subTest(group=group):
+                cells = [self.rows[i - 1] for i in group]
+                self.assertEqual(len({r[0] for r in cells}), len(group))
+                self.assertEqual(len({r[-1] for r in cells}), 1)
