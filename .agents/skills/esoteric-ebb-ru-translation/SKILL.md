@@ -36,6 +36,10 @@ The Russian custom language requires the game's **Localization Branch** beta, wh
 
 Run the relevant unit tests and project checks after edits. For UI changes, install and inspect the localization only when the user's request calls for in-game verification and the target game directory is known. Check the GitHub `Check and test` and `House style` results for pull requests.
 
-Report the keys and files changed, the checks run, and any live-game limitation separately. Never say that a translation is fully verified when only source text or a width estimate was checked.
+When spoilers are allowed, report the keys and files changed, the checks run, and any live-game limitation separately. Never say that a translation is fully verified when only source text or a width estimate was checked.
 
 For repository-specific commands, installation hazards, screenshots, and settings, read [the project workflow reference](references/project-workflow.md). Follow the glossary, style guide, and layout record as the maintained source of truth instead of copying their contents here.
+
+## Prioritise dialogue review
+
+Use the [local triage procedure](../../../BUILD_RU.md#очередь-диалогов) to rank unread entries. For blind audits, provide only the shuffled addresses. Freeze individual outcomes before revealing the groups. Keep unresolved cases in [the register](../../../DEFERRED_RU.md) and report control misses separately. A clean scan never counts as a completed reading. In spoiler-free mode keep keys, quotes, and identifying details in private working files and use neutral IDs in all visible reports.
