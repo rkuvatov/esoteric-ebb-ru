@@ -43667,8 +43667,8 @@ PC_Frey_8,PC,PC,CHOICE,(Громко прочисти горло.)
 PC_Frey_9,PC,Frey,LINE,Она медленно поворачивает голову к тебе.
 PC_Frey_10,PC,PC,CHOICE,"…Наверное, мне просто нужно уйти."
 PC_Frey_11,PC,Frey,LINE,«Что?»
-PC_Frey_12,PC,PC,CHOICE,«Почему ты на меня смотрел?»
-PC_Frey_13,PC,Frey,LINE,«Я не смотрел.»
+PC_Frey_12,PC,PC,CHOICE,«Почему ты на меня смотрела?»
+PC_Frey_13,PC,Frey,LINE,«Я не смотрела.»
 PC_Frey_14,PC,cha,LINE,"Она отвечает слишком быстро. Значит, лжёт. Наверное."
 PC_Frey_15,PC,PC,CHOICE,«Как тебя зовут?»
 PC_Frey_16,PC,Frey,LINE,«Нет. Уходи.»
@@ -43692,7 +43692,7 @@ PC_Frey_33,PC,str,LINE,О боги. Жуть какая. Почему ты та�
 PC_Frey_34,PC,con,LINE,Кишечное чутьё.
 PC_Frey_35,PC,PC,CHOICE,«Ты глупая.»
 PC_Frey_36,PC,Frey,LINE,«Что?»
-PC_Frey_37,PC,Frey,LINE,«<i>Ты</i> глупая.»
+PC_Frey_37,PC,Frey,LINE,«<i>Ты</i> глупый.»
 PC_Frey_38,PC,cha,LINE,Она тебя переиграла.
 PC_Frey_39,PC,PC,CHOICE,«Инстинкт кишечника…?»
 PC_Frey_40,PC,Frey,LINE,Теперь она всё-таки смотрит на тебя с отвращением.
@@ -43700,7 +43700,7 @@ PC_Frey_41,PC,PC,CHOICE,«Я это вслух сказал?»
 PC_Frey_42,PC,PC,CHOICE,«Забираю свои слова обратно. Забираю!»
 PC_Frey_43,PC,Frey,LINE,«Фу.»
 PC_Frey_44,PC,Frey,LINE,«Уходи.»
-PC_Frey_45,PC,PC,CHOICE,«Ты очень груб.»
+PC_Frey_45,PC,PC,CHOICE,«Ты очень груба.»
 PC_Frey_46,PC,Frey,LINE,«Конечно. Теперь уходи.»
 PC_Frey_47,PC,Frey,LINE,"Когда ты приближаешься, она что-то бормочет себе под нос."
 PC_Frey_48,PC,wis,LINE,Она тихо говорит: «Опять.»
@@ -43730,7 +43730,7 @@ PC_Frey_71,PC,Frey,LINE,«Мне всё равно.»
 PC_Frey_72,PC,PC,CHOICE,«На <i>выборах</i>?»
 PC_Frey_73,PC,PC,CHOICE,«Демократия?»
 PC_Frey_74,PC,PC,CHOICE,«А ты за кого голосуешь?»
-PC_Frey_75,PC,PC,CHOICE,"«Хороший выбор. Я тоже не люблю политику. Видишь ли, я аполитична и не голосую на таких выборах — я выше любых политических пристрастий.»"
+PC_Frey_75,PC,PC,CHOICE,"«Хороший выбор. Я тоже не люблю политику. Видишь ли, я аполитичен и не голосую на таких выборах — я выше любых политических пристрастий.»"
 PC_Frey_76,PC,Frey,LINE,«Я не — это неважно.»
 PC_Frey_77,PC,Frey,LINE,"«И всё же я бы тебе не сказала, если бы это имело значение.»"
 PC_Frey_78,PC,PC,CHOICE,"«Ну, я голосую за Партию Норвика.»"
@@ -43740,7 +43740,7 @@ PC_Frey_81,PC,PC,CHOICE,"«Понятно. Значит, голосуешь за
 PC_Frey_82,PC,Frey,LINE,«Что? Нет?»
 PC_Frey_83,PC,Frey,LINE,«Да отвали. Тебя даже в бюллетене нет!»
 PC_Frey_84,PC,PC,CHOICE,«Просто нарисуй мой портрет в бюллетене. Только покрасивее.»
-PC_Frey_85,PC,PC,CHOICE,«Уверен?» (Ухмыльнись под шлемом.)
+PC_Frey_85,PC,PC,CHOICE,«Уверена?» (Ухмыльнуться под шлемом.)
 PC_Frey_86,PC,cha,LINE,"Здорово. Убеди её, что она сама не в себе."
 PC_Frey_87,PC,Frey,LINE,«Отвали.»
 PC_Frey_88,PC,PC,CHOICE,"«За аграрную партию было бы здорово, если бы она ещё существовала.»"
@@ -43760,7 +43760,7 @@ PC_Frey_101,PC,wis,LINE,Её голос дрожит.
 PC_Frey_102,PC,Frey,LINE,«Ты… ты…!»
 PC_Frey_103,PC,Frey,LINE,«Что? Я…»
 PC_Frey_104,PC,Frey,LINE,"«Нет, не пытался.»"
-PC_Frey_105,PC,PC,CHOICE,«Пытался. Я уверена.»
+PC_Frey_105,PC,PC,CHOICE,«Пытался. Я уверен.»
 PC_Frey_106,PC,Frey,LINE,Она пристально смотрит на тебя.
 PC_Frey_107,PC,Frey,LINE,«И откуда ты это знаешь?»
 PC_Frey_108,PC,PC,CHOICE,"«Я это вижу. Всё очевидно. Я, знаешь ли, хорошо разбираюсь в людях.»"
@@ -43807,7 +43807,7 @@ PC_Frey_148,PC,con,LINE,"Когда всё перестаёт вращаться
 PC_Frey_149,PC,PC,CHOICE,«Угх… гм…»
 PC_Frey_150,PC,PC,CHOICE,«Прошу прощения. Не тот карман.»
 PC_Frey_151,PC,PC,CHOICE,«Что твоё — то моё.»
-PC_Frey_152,PC,PC,CHOICE,(Кивни повреждённой головой и отступи на шаг.)
+PC_Frey_152,PC,PC,CHOICE,(Кивнуть повреждённой головой и отступить на шаг.)
 PC_Frey_153,PC,Frey,LINE,«Отвали!»
 PC_Frey_154,PC,PC,CHOICE,«Хорошо.» (Чувствуешь себя ужасно.)
 PC_GhostDoor_1,PC,OBJ,LINE,Из дыры в стене льётся ослепительное сияние.

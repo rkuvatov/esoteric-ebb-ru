@@ -38,6 +38,12 @@ class DialogueBatch:
         self.assertEqual(sum(r[3] == "CHOICE" for r in self.rows), choices)
         self.assertTrue(all(r[-1].strip() for r in self.rows))
 
+    def assert_same_text(self, group):
+        with self.subTest(group=group):
+            cells = [self.rows[i - 1] for i in group]
+            self.assertEqual(len({r[0] for r in cells}), len(group))
+            self.assertEqual(len({r[-1] for r in cells}), 1)
+
     def approved(self, number):
         key = self.keys[number - 1]
         row = self.rows[number - 1]
@@ -72,10 +78,7 @@ class TestStageSix(DialogueBatch, unittest.TestCase):
     def test_repeated_alternatives_stay_distinct(self):
         # Identical strings still have individual keys and can belong to different turns.
         for group in ((4, 5), (11, 46), (67, 74, 80), (117, 121, 123)):
-            with self.subTest(group=group):
-                cells = [self.rows[i - 1] for i in group]
-                self.assertEqual(len({r[0] for r in cells}), len(group))
-                self.assertEqual(len({r[-1] for r in cells}), 1)
+            self.assert_same_text(group)
 
 
 class TestDialogueBatch09(DialogueBatch, unittest.TestCase):
@@ -172,7 +175,54 @@ class TestDialogueBatch10(DialogueBatch, unittest.TestCase):
 
     def test_repeated_text_keeps_individual_keys(self):
         for group in ((16, 17), (64, 66), (65, 69), (99, 102, 104, 106)):
-            with self.subTest(group=group):
-                cells = [self.rows[i - 1] for i in group]
-                self.assertEqual(len({r[0] for r in cells}), len(group))
-                self.assertEqual(len({r[-1] for r in cells}), 1)
+            self.assert_same_text(group)
+
+
+class TestDialogueBatch11(DialogueBatch, unittest.TestCase):
+    # M001 is counted from one without the header.
+    first = 43658
+    count = 154
+    approved_text = {
+        12: "1c734323b78ccfcc48da8c86abc5ec5ab3e32f7f448535c191ba9e1c54a313a1",
+        13: "7df34ff31cc3fb68cb3edcc1a49c389fffc1e9299a3641b1fbc4872467c26b29",
+        37: "6b213d149bb1251d35aa67915077559423fbaa00cd64d167f8621a17ad9ffbd2",
+        45: "fed9c48eddbf833672d5d00ac2e57f0e8fb78e7bd36c15e33b1c251d3128904a",
+        75: "f2fbb8a761fa9b732021d0946f4b479a451a7bddec1ed331d80b245e97f4674c",
+        85: "d4455eb15fbbb733d5cb28d5754cc2bdc99be4bdfcace4041ceab5a6229cdfab",
+        105: "687839caa1736d28cd9681489df8c2a14b278df36d964efb5b9ac65aa09318d8",
+        152: "dfefaf2d1a9e34038bf6e3c4048ef3cd9feb64a797743e26741da3470f3fb1e8",
+    }
+
+    def test_positions_and_roles(self):
+        self.assert_batch(56, "90842a4460282778a90f2e5e750ec87770cc30d7ac70497542c5b3a23b3c23b5")
+
+    def test_all_approved_bindings(self):
+        self.assertEqual(set(self.approved_text), {12, 13, 37, 45, 75, 85, 105, 152})
+        for number in self.approved_text:
+            with self.subTest(number=number):
+                self.approved(number)
+
+    def test_speaker_and_addressee_agreement(self):
+        question, answer = self.rows[11][-1], self.rows[12][-1]
+        self.assertTrue(question.endswith("ла?»") and answer.endswith("ла.»"))
+        self.assertTrue(question.split()[-1][:-2] == answer.split()[-1][:-2])
+        self.assertTrue(self.rows[34][-1].endswith("ая.»"))
+        self.assertTrue(self.rows[36][-1].endswith("ый.»"))
+        self.assertTrue(self.rows[44][-1].endswith("ба.»"))
+        first, parallel = self.rows[74][-1].split(), self.rows[88][-1].split()
+        self.assertTrue(len(first) > 10 and parallel and first[10] == parallel[-1][:-2])
+        self.assertTrue(self.rows[84][-1].partition(" (")[0].endswith("ена?»"))
+        self.assertTrue(self.rows[104][-1].endswith("ен.»"))
+
+    def test_parenthetical_actions(self):
+        speech, separator, action = self.rows[84][-1].partition(" (")
+        self.assertTrue(speech.startswith("«") and separator and action.endswith(".)"))
+        self.assertTrue(action.split()[0].endswith("ться"))
+        text = self.rows[151][-1]
+        self.assertTrue(text.startswith("(") and text.endswith(".)"))
+        tokens = text.split()
+        self.assertTrue(len(tokens) > 4 and all(tokens[i].endswith("ть") for i in (0, 4)))
+
+    def test_repeated_alternatives(self):
+        for group in ((11, 36, 51), (16, 27), (52, 101)):
+            self.assert_same_text(group)
