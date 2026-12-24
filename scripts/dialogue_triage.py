@@ -94,6 +94,10 @@ def typography(raw, normalise):
         yield 'nested'
 
 
+def batch_prefix(identifier):
+    return identifier.rstrip("0123456789")
+
+
 def reviewed(rows, ledger):
     """Позиции отсчитываются от единицы без заголовка. При сдвиге не пропускаем чужую строку."""
     seen, keys = set(), set()
@@ -101,7 +105,7 @@ def reviewed(rows, ledger):
         i = int(entry["position"]) - 1
         require(0 <= i < len(rows) and rows[i][-1].strip() and i not in seen,
                 "Неверная или повторная позиция вычитки.")
-        require(re.fullmatch("[A-Z]{1,2}[0-9]{3}", entry["id"]) and entry["id"] not in keys
+        require(re.fullmatch("[A-Z]{1,2}(?:(?!000)[0-9]{3}|1000)", entry["id"]) and entry["id"] not in keys
                 and entry["status"] in {"edited", "pending_source", "kept"},
                 "Проверьте номера и решения редактора.")
         require(sha(json.dumps(rows[i], ensure_ascii=False)) == entry["row_sha256"],
@@ -316,7 +320,8 @@ def detect(rows, old_data, U, morph, normalise):
     return signals, sequences
 
 
-def export(rows, data, seen, U, signals, sequences, out, seed, prefix, batch=False):
+def export(rows, data, seen, U, signals, sequences, out, seed, prefix, batch=False, batch_size=500):
+    require(batch_size == 500 or (batch and batch_size == 1000), "Проверьте размер рабочей партии.")
     L = U - seen
     groups = {name: set().union(*(signals[k] for k in codes.split())) & L for name, codes in labels}
     focus = set().union(*groups.values())
@@ -328,12 +333,21 @@ def export(rows, data, seen, U, signals, sequences, out, seed, prefix, batch=Fal
     if batch:
         # Рабочая партия проверяет самые срочные адреса. Её нельзя смешивать со случайным аудитом.
         urgent = signals["neg_short"] | signals["condition"] | signals["recipient"]
-        selected = sorted(queue, key=lambda i: i not in urgent)[:400]
-        selected += rng.sample(sorted(control), min(100, len(control)))
+        # При расширении уже выданные 500 номеров должны остаться за прежними адресами.
+        priority = sorted(queue, key=lambda i: i not in urgent)
+        selected = []
+        for offset in range(0, batch_size, 500):
+            start = offset // 500 * 400
+            block = priority[start:start + 400]
+            sample = rng.sample(sorted(control), min(100, len(control)))
+            control.difference_update(sample)
+            block.extend(sample)
+            rng.shuffle(block)
+            selected.extend(block)
     else:
         selected = rng.sample(sorted(focus), min(200, len(focus)))
         selected += rng.sample(sorted(control), min(300, len(control)))
-    rng.shuffle(selected)
+        rng.shuffle(selected)
 
     def addr(i):
         return [i+1, sha(rows[i][0])[:16]]
@@ -364,13 +378,15 @@ def export(rows, data, seen, U, signals, sequences, out, seed, prefix, batch=Fal
                   pilot=len(selected), seed=seed, groups=dict(Counter(reasons[i][0] for i in queue)))
     if batch:
         totals["mode"] = "batch"
+        if batch_size != 500:
+            totals["batch_size"] = batch_size
     (out / "counts.json").write_text(json.dumps(totals, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print("Осталось", len(L), "В очереди", len(queue), "В выборке", len(selected))
 
 
 def choose_prefix(ledger, requested=None):
     """Однобуквенные A–I уже заняты карточками этапа 5. После Z продолжаем с AA."""
-    used = set("ABCDEFGHI") | {row["id"][:-3] for row in ledger}
+    used = set("ABCDEFGHI") | {batch_prefix(row["id"]) for row in ledger}
     if requested is not None:
         require(re.fullmatch("[A-Z]{1,2}", requested) and requested not in used,
                 "Укажите свободный префикс в --prefix.")
@@ -390,8 +406,12 @@ def main():
     parser.add_argument("--morphology-dir", type=Path)
     parser.add_argument("--seed", type=int, default=20261224)
     parser.add_argument("--prefix", help="Одна или две свободные заглавные латинские буквы")
-    parser.add_argument("--batch", action="store_true", help="До 400 срочных и 100 контрольных строк")
+    parser.add_argument("--batch", action="store_true", help="Рабочая партия, по умолчанию до 400 приоритетных и 100 контрольных строк")
+    parser.add_argument("--batch-size", type=int, choices=(500, 1000),
+                        help="Размер рабочей партии, по умолчанию 500")
     args = parser.parse_args()
+    if args.batch_size is not None and not args.batch:
+        parser.error("--batch-size используется только вместе с --batch.")
     if args.batch and not args.out:
         parser.error("Для рабочей партии нужен --out.")
     repo = args.repo.resolve()
@@ -402,8 +422,8 @@ def main():
     if not args.out:
         print("Проверено", len(seen), "Осталось", len(nonempty - seen))
         print("Оформление, с пересечениями", dict(quick(rows, seen, normalise)))
-        for prefix in sorted({r["id"][:-3] for r in ledger if r["group"]}):
-            records = (r for r in ledger if r["group"] and r["id"][:-3] == prefix)
+        for prefix in sorted({batch_prefix(r["id"]) for r in ledger if r["group"]}):
+            records = (r for r in ledger if r["group"] and batch_prefix(r["id"]) == prefix)
             for group, counts in summarise(records).items():
                 print(prefix, group, dict(counts))
         return
@@ -427,7 +447,7 @@ def main():
     markers, sequences = detect(rows, early, nonempty, morph, normalise)
     _, latest, latest_ledger, _ = load(repo)
     require(latest == data and latest_ledger == ledger, "Данные изменились во время проверки.")
-    export(rows, data, seen, nonempty, markers, sequences, out, args.seed, prefix, args.batch)
+    export(rows, data, seen, nonempty, markers, sequences, out, args.seed, prefix, args.batch, args.batch_size or 500)
 
 
 if __name__ == "__main__":

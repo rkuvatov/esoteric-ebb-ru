@@ -23,8 +23,9 @@ class TestDialogueTriage(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.rows, _, cls.ledger, cls.seen = dt.load(ROOT)
-        cls.batch16 = {r["id"]: r for r in cls.ledger if r["id"][:-3] == "T"}
-        cls.study = [r for r in cls.ledger if r["id"][:-3] == "S"]
+        cls.batch16 = {r["id"]: r for r in cls.ledger if dt.batch_prefix(r["id"]) == "T"}
+        cls.batch17 = {r["id"]: r for r in cls.ledger if dt.batch_prefix(r["id"]) == "U"}
+        cls.study = [r for r in cls.ledger if dt.batch_prefix(r["id"]) == "S"]
 
     def test_blind_groups(self):
         self.assertEqual([r["id"] for r in self.study], [f"S{i:03}" for i in range(1, 501)])
@@ -42,7 +43,7 @@ class TestDialogueTriage(unittest.TestCase):
         manual = json.loads((ROOT / "src/voice/manual_fixes.json").read_bytes())["Dialogs.csv"]
         self.assertEqual(len(self.rows), 76410)
         self.assertEqual(sum(bool(r[-1].strip()) for r in self.rows), 76409)
-        self.assertEqual(len(self.seen), 2462)
+        self.assertEqual(len(self.seen), 3462)
         self.assertEqual(Counter(self.rows[int(r["position"]) - 1][3] for r in self.study),
                          {"LINE": 316, "CHOICE": 184})
         totals = Counter()
@@ -124,6 +125,101 @@ class TestDialogueTriage(unittest.TestCase):
         self.assertEqual(self.batch16["T314"]["edits"], "agreement")
         self.assertEqual(self.batch16["T179"]["status"], "kept")
         self.assertEqual(self.batch16["T316"]["status"], "pending_source")
+
+    def test_batch_17_outcomes(self):
+        self.assertEqual(list(self.batch17), [f"U{i:03}" for i in range(1, 1001)])
+        counts = dt.summarise(self.batch17.values())
+        self.assertEqual(dict(counts), {
+            "Смысл": {"edited": 124, "pending_source": 37, "kept": 639},
+            "Контроль": {"pending_source": 2, "kept": 198},
+        })
+        urgent = {"neg_short", "condition", "recipient"}
+        for k, item in self.batch17.items():
+            self.assertEqual(bool(urgent.intersection(item["signals"].split())),
+                             item["group"] == "Смысл", k)
+        deferred = {k: v["priority"] for k, v in self.batch17.items() if v["status"] == "pending_source"}
+        self.assertEqual(Counter(deferred.values()), {"P1": 8, "P2": 22, "P3": 9})
+        self.assertEqual({k for k in deferred if deferred[k] == "P1"},
+                         {"U157", "U192", "U257", "U258", "U533", "U659", "U830", "U937"})
+
+    def test_batch_17_bindings(self):
+        manual = json.loads((ROOT / "src/voice/manual_fixes.json").read_bytes())["Dialogs.csv"]
+        types, changes = Counter(), Counter()
+        digest = hashlib.sha256()
+        for k, item in self.batch17.items():
+            row = self.rows[int(item["position"]) - 1]
+            types[row[3]] += 1
+            self.assertEqual(item["status"] == "edited", bool(item["edits"]), k)
+            if item["status"] == "edited":
+                self.assertTrue(manual.get(row[0]) == row[-1], k)
+                changes.update(item["edits"].split())
+            # Сверяем привязку к первому слепому решению независимо от манифеста упаковки.
+            digest.update(json.dumps(item, sort_keys=True).encode("utf-8"))
+        self.assertEqual(types, {"LINE": 579, "CHOICE": 421})
+        self.assertEqual(changes, {"speech": 93, "action": 24, "agreement": 6,
+                                   "syntax": 3, "spelling": 1})
+        self.assertEqual(digest.hexdigest(), "b15e03dba9f1b504317856ae70d614cb3224923924ec1846b40619fb7c1f2ee0")
+
+    def test_batch_17_form(self):
+        def text(k):
+            return dt.plain(self.rows[int(self.batch17[k]["position"]) - 1][-1])
+
+        for k, item in self.batch17.items():
+            value = text(k)
+            if item["status"] == "edited":
+                self.assertTrue(value == value.strip(), k)
+            if "speech" in item["edits"] and k not in {"U744", "U766"}:
+                self.assertTrue(".»" in value and "»." not in value, k)
+        self.assertIn("», —", text("U744"))
+        self.assertTrue(text("U766").startswith("«") and text("U766").endswith("?»"))
+        self.assertIn("».", text("U797"))
+        self.assertEqual(text("U541").count(chr(0x119)), 2)
+        self.assertTrue(text("U398") == text("U402"))
+        self.assertEqual(self.batch17["U1000"]["edits"], "action")
+        for k in ("U023", "U071", "U144", "U258", "U501", "U667"):
+            self.assertEqual(self.batch17[k]["status"], "pending_source")
+
+    def test_extended_batch(self):
+        rows = [[f"private-{i}", "", "", "LINE", "private"] for i in range(1250)]
+        signals = defaultdict(set, {"neg_short": set(range(900)), "spacing": {2, 900}})
+        with tempfile.TemporaryDirectory() as tmp, contextlib.redirect_stdout(io.StringIO()):
+            def make(size, seen):
+                folder = Path(tmp) / str(size)
+                dt.export(rows, b"", seen, set(range(len(rows))), signals, range(len(rows)),
+                          folder, 42, "AA", batch=True, batch_size=size)
+
+                def read(name):
+                    with (folder / name).open(encoding="utf-8-sig", newline="") as src:
+                        return list(csv.reader(src, delimiter=";"))[1:]
+
+                return read("pilot.csv"), read("pilot-key.csv")
+
+            seen = {0, 901}
+            small, small_key = make(500, seen)
+            large, large_key = make(1000, seen)
+            self.assertEqual(large[:500], small)
+            self.assertEqual(large_key[:500], small_key)
+            self.assertEqual([x[0] for x in large], [f"AA{i:03}" for i in range(1, 1001)])
+            self.assertEqual([x[0] for x in large_key], [x[0] for x in large])
+            self.assertEqual(len({pos for _, pos, _ in large}), 1000)
+            arms = defaultdict(set)
+            for (_, pos, _), (_, group, _) in zip(large, large_key):
+                arms[group].add(int(pos) - 1)
+            self.assertEqual(arms["Смысл"], set(range(1, 801)))
+            self.assertEqual(len(arms["Контроль"]), 200)
+            self.assertTrue(arms["Контроль"].isdisjoint(set(range(901)) | seen))
+            with self.assertRaises(SystemExit):
+                make(750, seen)
+
+    def test_four_digit_prefix(self):
+        entry = self.batch17["U1000"]
+        self.assertEqual(dt.batch_prefix("AA1000"), "AA")
+        self.assertEqual(dt.choose_prefix(self.ledger), "V")
+        with self.assertRaises(SystemExit):
+            dt.choose_prefix([dict(entry, id="AA1000")], "AA")
+        for invalid in ("U000", "U0001", "U1001", "A1B000", "1000"):
+            with self.assertRaises(SystemExit):
+                dt.reviewed(self.rows, [dict(entry, id=invalid)])
 
     def test_scan_layout(self):
         # Сигналы не блокируют выпуск. Непредусмотренный вид сигнала означает изменение протокола.

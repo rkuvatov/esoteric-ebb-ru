@@ -21,7 +21,7 @@ class TestBindings(unittest.TestCase):
         fixes = manual.load_fixes()
         tables = manual.read_tables(manual.TRANSLATION)
         manual.validate_targets(fixes, tables, check_text=True)
-        self.assertEqual(sum(map(len, fixes.values())), 41165)
+        self.assertEqual(sum(map(len, fixes.values())), 41168)
 
     def test_invalid_manual_data(self):
         with tempfile.TemporaryDirectory() as temp:
