@@ -2,6 +2,7 @@
 import csv
 import hashlib
 import json
+import re
 from pathlib import Path
 import unittest
 
@@ -308,3 +309,110 @@ class TestDialogueBatch13(DialogueBatch, unittest.TestCase):
             self.assert_same_text(group)
         # One repeated answer also occurs in the other role.
         self.assertTrue(self.rows[30][3] == "LINE" and self.rows[44][3] == "CHOICE")
+
+
+class TestDialogueBatch14(DialogueBatch, unittest.TestCase):
+    # The source offset and the P numbers count data rows from one.
+    first = 59583
+    count = 677
+    approved_text = {
+        35: "ee5799ae856c3b90a8ca0b946ac237b5e43a5defb458aaa0f0c3573302a9e218",
+        37: "1d7e70d3394cb796c62bbf158b734e3aa15403e189dce7f69aab9904b5ac322d",
+        67: "24605ba10ca0f2ae7636ffb3e3337e6ef77cbbfcc34086e458243831de05afe6",
+        133: "c7a810dedc53e7435e83f5060abe9ffdb628dc4bf936b072350fbf9e9f321402",
+        137: "211d910e04ac19ce0f5af2ad95750851348e53c1465f1d58b0e89dfe99ccb9fb",
+        226: "706d8d9d111e4995dac59fe62c8ff92df310c8059ba8e33009e5b4f31a14ed7e",
+        228: "6f03f34c372e137252af59162847ea4f0596bee6136ea287828ccd98ff0ef801",
+        324: "27b05968e56915fd63cde65e2bcc716ebe582bea3e8d5e78de8066f22b792a0b",
+        339: "449b75495dba4848342e17d4a852b7ae033b7d79d4711671429b508e00e811b2",
+        520: "2ebfeb034e5c8342b8ac2d5aecf0251728d959574ef7baeeaa304e53ac22271c",
+        521: "6d74d330b1a4eca46fdffb710df3d232c02d536b83e35b0794f63f420ba6bef3",
+        581: "19c792bc27279dc44febaa61b4c32239ef9fe2bbff97b65d8a58a9f712999ebb",
+        582: "7c63cdb5bcef9aa650c2915f7047370131ffea8c8555beb69b73b90d12c7d8eb",
+    }
+
+    def test_positions_and_roles(self):
+        self.assert_batch(218, "34ab9a0e08a9c377f4098ca6759a87406d8036f43a2b06f660dbb5a8859d857b")
+
+    def test_all_approved_bindings(self):
+        self.assertEqual(set(self.approved_text), {
+            35, 37, 67, 133, 137, 226, 228, 324, 339, 520, 521, 581, 582,
+        })
+        for number in self.approved_text:
+            with self.subTest(number=number):
+                self.approved(number)
+
+    def test_agreement_across_turns(self):
+        # The same forms recur in separate turns, sometimes under a different speaker.
+        for first, left, other, right in ((35, 6, 459, 7), (37, 3, 603, 5),
+                                          (137, 6, 42, 5), (520, 3, 521, 1)):
+            with self.subTest(pair=(first, other)):
+                a, b = (re.findall(r"[А-Яа-яЁё]+", self.rows[i - 1][-1]) for i in (first, other))
+                self.assertGreater(len(a), left)
+                self.assertGreater(len(b), right)
+                self.assertTrue(a[left].lower() == b[right].lower())
+        self.assertTrue(self.rows[580][3] == "CHOICE" and self.rows[581][3] == "LINE")
+
+    def test_actions_and_speech_boundaries(self):
+        for number, ending in ((67, "ться"), (133, "ть"), (324, "ть")):
+            with self.subTest(number=number):
+                row = self.rows[number - 1]
+                before, bracket, action = row[-1].partition("(")
+                self.assertTrue(row[3] == "CHOICE" and bracket and action.endswith(".)"))
+                self.assertTrue(action.split() and action.split()[0].endswith(ending))
+                self.assertEqual(bool(before), number == 133)
+        self.assertTrue(self.rows[227][-1][2:4] == "— ")
+        self.assertTrue(self.rows[338][-1].endswith("</i>.»"))
+
+    def test_repeated_alternatives(self):
+        # Keep distinct keys even when the displayed text converges after editing.
+        groups = (
+            (1, 182),
+            (2, 183),
+            (3, 184),
+            (4, 185),
+            (5, 186),
+            (6, 187),
+            (7, 188),
+            (10, 191),
+            (11, 192),
+            (12, 193),
+            (13, 194),
+            (14, 195),
+            (15, 196),
+            (16, 197),
+            (77, 121, 357, 410),
+            (153, 620),
+            (167, 324),
+            (168, 438),
+            (232, 362),
+            (233, 363),
+            (234, 364),
+            (235, 365),
+            (236, 366),
+            (237, 327, 367, 495, 535, 575, 618, 626, 628, 666),
+            (247, 263),
+            (248, 264),
+            (249, 265),
+            (250, 266),
+            (251, 405),
+            (252, 268),
+            (253, 269),
+            (254, 270),
+            (255, 408),
+            (256, 370),
+            (260, 383),
+            (261, 384),
+            (271, 389),
+            (296, 436, 595),
+            (304, 500, 504, 518, 630, 632, 664),
+            (387, 406),
+            (388, 407),
+            (409, 442),
+            (455, 456),
+            (496, 506),
+            (501, 511),
+        )
+        self.assertEqual(len(groups), 45)
+        for group in groups:
+            self.assert_same_text(group)

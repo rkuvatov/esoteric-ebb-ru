@@ -59615,9 +59615,9 @@ TS_Nearly_31,TS,int,LINE,"Играть такую музыку здесь, во�
 TS_Nearly_32,TS,PC,CHOICE,«Публичные выступления не запрещены законом.»
 TS_Nearly_33,TS,Nearly,LINE,«Отлично! Хорошо. Фух.»
 TS_Nearly_34,TS,PC,CHOICE,«А вдруг тебе здесь играть незаконно? Возможно.»
-TS_Nearly_35,TS,Nearly,LINE,«Что? Я об этом никогда не слышал.»
+TS_Nearly_35,TS,Nearly,LINE,«Что? Я об этом никогда не слышала.»
 TS_Nearly_36,TS,PC,CHOICE,«Я тоже. Но такая возможность есть.»
-TS_Nearly_37,TS,Nearly,LINE,«О. Я не согласен?»
+TS_Nearly_37,TS,Nearly,LINE,«О. Я не согласна?»
 TS_Nearly_38,TS,PC,CHOICE,"«Нет, песня была хорошей.»"
 TS_Nearly_39,TS,Nearly,LINE,«Угу. Спасибо.»
 TS_Nearly_40,TS,cha,LINE,Девушка не доверяет тебе. И немудрено.
@@ -59647,7 +59647,7 @@ TS_Nearly_63,TS,PC,CHOICE,Мне придётся?
 TS_Nearly_64,TS,cha,LINE,Почему бы и нет? Не то чтобы ты опозорился и умер от психического урона.
 TS_Nearly_65,TS,cha,LINE,Это было бы безумием.
 TS_Nearly_66,TS,cha,LINE,"Приятель, выбора нет. Живот своё возьмёт."
-TS_Nearly_67,TS,PC,CHOICE,(Постарайся не спрашивать.)
+TS_Nearly_67,TS,PC,CHOICE,(Постараться не спрашивать.)
 TS_Nearly_68,TS,con,LINE,Не борись с этим.
 TS_Nearly_69,TS,con,LINE,Тело подводит.
 TS_Nearly_70,TS,con,LINE,Ты пытаешься сомкнуть губы.
@@ -59713,11 +59713,11 @@ TS_Nearly_129,TS,Nearly,LINE,"«Ну, я не принимаю. Так что…
 TS_Nearly_130,TS,Nearly,LINE,"«Нет, спасибо.»"
 TS_Nearly_131,TS,con,LINE,Нет… нет…!
 TS_Nearly_132,TS,con,LINE,Она должна… она должна…!
-TS_Nearly_133,TS,PC,CHOICE,"Докажи ей, на что способен. (Начни танцевать.)"
+TS_Nearly_133,TS,PC,CHOICE,"Докажи ей, на что способен. (Начать танцевать.)"
 TS_Nearly_134,TS,con,LINE,Ноги начинают кое-как двигаться.
 TS_Nearly_135,TS,Nearly,LINE,"Она смотрит на твои жалкие движения, раскрыв рот."
 TS_Nearly_136,TS,Nearly,LINE,«Что… что ты…?»
-TS_Nearly_137,TS,PC,CHOICE,"«Смотри. Смотри, что ты со мной сделал.»"
+TS_Nearly_137,TS,PC,CHOICE,"«Смотри. Смотри, что ты со мной сделала.»"
 TS_Nearly_138,TS,PC,CHOICE,"«Может, под это лучше было бы… музыку включить?»"
 TS_Nearly_139,TS,Nearly,LINE,«Хватит! Я не собираюсь для тебя играть!»
 TS_Nearly_140,TS,PC,CHOICE,«Ох.» (Перестать танцевать.)
@@ -59806,9 +59806,9 @@ TS_Nearly_222,TS,PC,CHOICE,«Я это сделаю.»
 TS_Nearly_223,TS,PC,CHOICE,"«Может, и сделаю.»"
 TS_Nearly_224,TS,PC,CHOICE,«Не буду. Может быть.»
 TS_Nearly_225,TS,Nearly,LINE,"«Меня совершенно не волнует, что ты сделаешь. Можешь теперь уйти, пожалуйста?»"
-TS_Nearly_226,TS,PC,CHOICE,"«Я всё же поговорю с леди Сагелист за тебя. В благодарность за то, что ты позволил мне оставить венок.»"
+TS_Nearly_226,TS,PC,CHOICE,"«Я всё же поговорю с леди Сагелист за тебя. В благодарность за то, что ты позволила мне оставить венок.»"
 TS_Nearly_227,TS,Nearly,LINE,«О.»
-TS_Nearly_228,TS,Nearly,LINE,"«Э- да, лучше так!»"
+TS_Nearly_228,TS,Nearly,LINE,"«Э— да, лучше так!»"
 TS_Nearly_229,TS,Nearly,LINE,«…<i>Сука</i>.»
 TS_Nearly_230,TS,str,LINE,"Несмотря на её скверный характер, ты выполнишь для неё это задание."
 TS_Nearly_231,TS,wis,LINE,"Это меньшее, что ты можешь сделать, чтобы искупить вину."
@@ -59904,7 +59904,7 @@ TS_Nearly_320,TS,Nearly,LINE,"«Думаешь, у меня есть для те
 TS_Nearly_321,TS,PC,CHOICE,(Энергично закивать.)
 TS_Nearly_322,TS,Nearly,LINE,«Ну… была тут одна вещь…»
 TS_Nearly_323,TS,str,LINE,Всегда есть.
-TS_Nearly_324,TS,PC,CHOICE,(Продолжает кивать.)
+TS_Nearly_324,TS,PC,CHOICE,(Продолжать кивать.)
 TS_Nearly_325,TS,Nearly,LINE,"«Ты пришёл поговорить с леди Сагелист, верно?»"
 TS_Nearly_326,TS,PC,CHOICE,«Может быть.»
 TS_Nearly_327,TS,PC,CHOICE,«Да.»
@@ -59919,7 +59919,7 @@ TS_Nearly_335,TS,Nearly,LINE,«Не очень серьёзные. Бывало 
 TS_Nearly_336,TS,dex,LINE,Жёсткая девчонка. Уважаю.
 TS_Nearly_337,TS,PC,CHOICE,(Кивает медленнее.)
 TS_Nearly_338,TS,Nearly,LINE,"«Может… <i>неделю</i>. Да. Убеди её дать мне ещё неделю на оплату, и я отдам тебе свой цветочный венок.»"
-TS_Nearly_339,TS,Nearly,LINE,«Тогда ты её <i>заслужил</i>».
+TS_Nearly_339,TS,Nearly,LINE,«Тогда ты её <i>заслужил</i>.»
 TS_Nearly_340,TS,PC,CHOICE,«Звучит как <i>задание</i>.»
 TS_Nearly_341,TS,Nearly,LINE,«В смысле? Ну… да?»
 TS_Nearly_342,TS,PC,CHOICE,«Можешь дать мне это задание?»
@@ -60100,8 +60100,8 @@ TS_Nearly_516,TS,str,LINE,Ты её слышал. Это же классика.
 TS_Nearly_517,TS,PC,CHOICE,«Да. Я знаю её.»
 TS_Nearly_518,TS,PC,CHOICE,«Нет.»
 TS_Nearly_519,TS,PC,CHOICE,«Я не старый.»
-TS_Nearly_520,TS,Nearly,LINE,«Я разве это говорил?»
-TS_Nearly_521,TS,cha,LINE,Не говорил. Хватит вести себя странно.
+TS_Nearly_520,TS,Nearly,LINE,«Я разве это говорила?»
+TS_Nearly_521,TS,cha,LINE,Не говорила. Хватит вести себя странно.
 TS_Nearly_522,TS,cha,LINE,Но она же намекнула! Она издевается над тобой.
 TS_Nearly_523,TS,Nearly,LINE,"«Её постоянно заказывают. Ну знаешь, такую песню все должны знать.»"
 TS_Nearly_524,TS,Nearly,LINE,«О. Ты хочешь прийти послушать?»
@@ -60161,8 +60161,8 @@ TS_Nearly_577,TS,PC,CHOICE,«Особенный человек?»
 TS_Nearly_578,TS,Nearly,LINE,"«Тот, кому всё равно, что перед ним стоит бронированный жрец со своими предубеждениями. Понятно объясняю?»"
 TS_Nearly_579,TS,PC,CHOICE,«Что я хочу услышать?»
 TS_Nearly_580,TS,Nearly,LINE,"«Да. У тебя, конечно, есть своя предвзятость.»"
-TS_Nearly_581,TS,PC,CHOICE,«Я вообще ничего не понимаю. Ты странный.»
-TS_Nearly_582,TS,Nearly,LINE,«Почему мои слова не имеют смысла? Это ты предвзята!»
+TS_Nearly_581,TS,PC,CHOICE,«Я вообще ничего не понимаю. Ты странная.»
+TS_Nearly_582,TS,Nearly,LINE,«Почему мои слова не имеют смысла? Это ты предвзят!»
 TS_Nearly_583,TS,cha,LINE,Предвзятый? Ну ты и ловкач. Хитрый котяра.
 TS_Nearly_584,TS,cha,LINE,"Ты просто говоришь то, что от тебя хотят услышать. И никакой предвзятости."
 TS_Nearly_585,TS,PC,CHOICE,«Как я могу быть <i>каким бы то ни было</i> предвзятым?»
