@@ -53123,7 +53123,7 @@ ST_PebbleOfSending_15,ST,int,LINE,Камешек действует в ради�
 ST_PebbleOfSending_16,ST,int,LINE,И отправить его можно кому захочешь.
 ST_PebbleOfSending_17,ST,dex,LINE,Это невероятно дорогая штука.
 ST_PebbleOfSending_18,ST,dex,LINE,"Заряды у него не кончаются, так что… пользуйся на здоровье. А потом продай!"
-ST_PebbleOfSending_19,ST,PC,CHOICE,"(Отправь Снеллу сообщение и объясни, где ты.) «Можешь подойти ко мне?»"
+ST_PebbleOfSending_19,ST,PC,CHOICE,"(Отправить Снеллу сообщение и объяснить, где ты.) «Можешь подойти ко мне?»"
 ST_PebbleOfSending_20,ST,Snell,LINE,"В ответ приходит долгий, протяжный вздох."
 ST_PebbleOfSending_21,ST,int,LINE,Это засчитывается как <i>одно</i> слово.
 ST_PebbleOfSending_22,ST,Snell,LINE,После нескольких минут ожидания…
@@ -53164,7 +53164,7 @@ ST_PebbleOfSending_56,ST,Ettir,LINE,«Я пытаюсь здесь работа�
 ST_PebbleOfSending_57,ST,Ettir,LINE,"«Если тебе понадобится помощь в походе, встретимся внизу.»"
 ST_PebbleOfSending_58,ST,OBJ,LINE,Сообщение обрывается.
 ST_PebbleOfSending_59,ST,Ettir,LINE,"«А если хочешь поговорить, просто подойди. Я и так тебя вижу», — телепатически говорит она у тебя в голове."
-ST_PebbleOfSending_60,ST,PC,CHOICE,"(Отправь Послание леди Сагелист.) «Здравствуйте, леди Сагелист. Я занимаюсь чайной. Просто хотел сообщить, что всё идёт хорошо.»"
+ST_PebbleOfSending_60,ST,PC,CHOICE,"(Отправить Послание леди Сагелист.) «Здравствуйте, леди Сагелист. Я занимаюсь чайной. Просто хотел сообщить, что всё идёт хорошо.»"
 ST_PebbleOfSending_61,ST,Miska,LINE,"«Ты о чём, <i>ЧЁРТ ВОЗЬМИ</i>, <shake>ДУМАЕШЬ</shake>?!»"
 ST_PebbleOfSending_62,ST,Miska,LINE,«Ты ОСМЕЛИЛСЯ прислать мне <i>сообщение камешком</i>?!»
 ST_PebbleOfSending_63,ST,Miska,LINE,«ПОСРЕДИ <shake>ПРОКЛЯТОЙ БОГАМИ</shake> НОЧИ?!»
@@ -53172,7 +53172,7 @@ ST_PebbleOfSending_64,ST,Miska,LINE,"«Ты, должно быть, совсем
 ST_PebbleOfSending_65,ST,OBJ,LINE,Сообщение обрывается.
 ST_PebbleOfSending_66,ST,cha,LINE,Непростая публика.
 ST_PebbleOfSending_67,ST,wis,LINE,"Наверное, она занята."
-ST_PebbleOfSending_68,ST,PC,CHOICE,"(Отправь Послание Вечно-Радостному.) «Привет. Просто хотел узнать, как у тебя дела.»"
+ST_PebbleOfSending_68,ST,PC,CHOICE,"(Отправить Послание Вечно-Радостному.) «Привет. Просто хотел узнать, как у тебя дела.»"
 ST_PebbleOfSending_69,ST,Ever,LINE,«Здравствуй.»
 ST_PebbleOfSending_70,ST,Ever,LINE,"«Всё хорошо, спасибо, что связался со мной Камешком.»"
 ST_PebbleOfSending_71,ST,Ever,LINE,"«Хотя, если честно, необходимости в этом нет.»"
@@ -53182,7 +53182,7 @@ ST_PebbleOfSending_74,ST,cha,LINE,Жутковато.
 ST_PebbleOfSending_75,ST,con,LINE,Трубы.
 ST_PebbleOfSending_76,ST,con,LINE,Они слышат <b>всё</b>.
 ST_PebbleOfSending_77,ST,int,LINE,Ровно тридцать слов.
-ST_PebbleOfSending_78,ST,PC,CHOICE,"(Отправь Послание Ользису.) «Привет, Ользис. Знаешь классные загадки, которые умещаются в тридцать слов?»"
+ST_PebbleOfSending_78,ST,PC,CHOICE,"(Отправить Послание Ользису.) «Привет, Ользис. Знаешь классные загадки, которые умещаются в тридцать слов?»"
 ST_PebbleOfSending_79,ST,Olzis,LINE,"«Ты мне отправил „Послание“, Жрец?»"
 ST_PebbleOfSending_80,ST,Olzis,LINE,"«Не знаю, что и думать.»"
 ST_PebbleOfSending_81,ST,Olzis,LINE,«А загадка? Конечно. Вот такая:»
@@ -53221,16 +53221,16 @@ ST_PebbleOfSending_113,ST,OBJ,LINE,Твоё послание обрываетс�
 ST_PebbleOfSending_114,ST,PC,CHOICE,(Отправить сообщение Риксбайтеру.) «Привет. Есть новости?»
 ST_PebbleOfSending_115,ST,Rix,LINE,"«Жрец? О, это ты! Как приятно получить от тебя весточку ни с того ни с сего. Или это всё-таки Камешек послания? Похоже, да…»"
 ST_PebbleOfSending_116,ST,OBJ,LINE,Сообщение обрывается.
-ST_PebbleOfSending_117,ST,PC,CHOICE,"(Отправь сообщение Вискену.) «Это Жрец. Пишу сообщить, что у меня теперь есть Камешек послания. Круто, правда?»"
+ST_PebbleOfSending_117,ST,PC,CHOICE,"(Отправить сообщение Вискену.) «Это Жрец. Пишу сообщить, что у меня теперь есть Камешек послания. Круто, правда?»"
 ST_PebbleOfSending_118,ST,Visken,LINE,«<i>Очень</i> круто.»
 ST_PebbleOfSending_119,ST,OBJ,LINE,Сообщение обрывается.
 ST_PebbleOfSending_120,ST,int,LINE,Вот уж терпеливый человек.
 ST_PebbleOfSending_121,ST,cha,LINE,Коротко и ясно.
 ST_PebbleOfSending_122,ST,wis,LINE,Ты ведь не побеспокоил его сейчас?
-ST_PebbleOfSending_123,ST,PC,CHOICE,"(Отправь сообщение Оюгюи.) «Здравствуйте, госпожа торговка. Теперь я могу отправлять сообщения Камешком послания. Здорово, да? Кстати, у вас появились новые товары?»"
+ST_PebbleOfSending_123,ST,PC,CHOICE,"(Отправить сообщение Оюгюи.) «Здравствуйте, госпожа торговка. Теперь я могу отправлять сообщения Камешком послания. Здорово, да? Кстати, у вас появились новые товары?»"
 ST_PebbleOfSending_124,ST,Oyu,LINE,"«Ох, сегодня ничего нового, к сожалению. Пока просто распродаю то, что есть. Но заглядывай, если захочешь посмотреть!»"
 ST_PebbleOfSending_125,ST,OBJ,LINE,Сообщение обрывается.
-ST_PebbleOfSending_126,ST,PC,CHOICE,(Убери Камешек обратно в сумку.)
+ST_PebbleOfSending_126,ST,PC,CHOICE,(Убрать Камешек обратно в сумку.)
 ST_PotionBox_1,ST,OBJ,LINE,Ты заглядываешь в ящик.
 ST_PotionBox_2,ST,OBJ,LINE,"Зелья, уложенные в несколько слоёв и завёрнутые в… тростниковские газеты."
 ST_PotionBox_3,ST,OBJ,LINE,Внутри ящика крупными буквами написано: «ПАРТИЯ ИСПОРЧЕННЫХ ЗЕЛИЙ. НЕ ПИТЬ».
