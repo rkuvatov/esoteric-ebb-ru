@@ -226,3 +226,52 @@ class TestDialogueBatch11(DialogueBatch, unittest.TestCase):
     def test_repeated_alternatives(self):
         for group in ((11, 36, 51), (16, 27), (52, 101)):
             self.assert_same_text(group)
+
+
+class TestDialogueBatch12(DialogueBatch, unittest.TestCase):
+    # N001 is counted from one without the header.
+    first = 49483
+    count = 112
+    approved_text = {
+        25: "5fd95bb1733ca6b542d36818e8ca8433107f222ab5bbf054f38310fa4860bdf2",
+        71: "7140d88f508f81d3c388448c0bf06fa668f924c1aceedf8ac624ac11ee35a127",
+        77: "5228042cea09b4481e2c5111a882898d742d25e03dc0f3c77d9712a0f0b43a48",
+        96: "b501cb379ff4004263a30d76454ae135931126733d239712132dcc363bdfc3c3",
+        108: "fbab5bd3e6b6b17625ad28e41760070af0fd17f841b5a3c97159a323499cdbd4",
+    }
+
+    def test_positions_and_roles(self):
+        self.assert_batch(41, "602014ea3e46ee047510931640149aa76b55183e2d4c2a7f91b93327d3c2d389")
+
+    def test_all_approved_bindings(self):
+        self.assertEqual(set(self.approved_text), {25, 71, 77, 96, 108})
+        for number in self.approved_text:
+            with self.subTest(number=number):
+                self.approved(number)
+
+    def test_hesitation_keeps_repetition_and_distinct_endings(self):
+        first, second = self.rows[70][-1], self.rows[76][-1]
+        self.assertTrue(first.endswith("—»") and second.endswith("…»"))
+        self.assertTrue(first.startswith(second[:-1]))
+        self.assertEqual((first.count("…"), second.count("…")), (2, 2))
+        parts = first[:-2].split("… ")
+        self.assertTrue(len(parts) == 3 and parts[1] == parts[2] and parts[1])
+        self.assertTrue(self.rows[70][2] == self.rows[76][2])
+        # The internal pause in N042 separates a deliberate verb repetition.
+        left, pause, right = self.rows[41][-1].partition("… ")
+        before, after = left.split(), right.split()
+        self.assertTrue(pause and before and after and before[-1] == after[0])
+
+    def test_speech_and_insert_boundaries(self):
+        quote = self.rows[24][-1]
+        self.assertTrue(": «" in quote and quote.endswith(".»"))
+        parts = self.rows[95][-1].split(" — ")
+        self.assertTrue(len(parts) == 3 and len(parts[1].split()) == 3)
+        choice = self.rows[107]
+        cue, separator, speech = choice[-1].partition(".) «")
+        self.assertTrue(choice[3] == "CHOICE" and cue.startswith("(") and cue.endswith("ть"))
+        self.assertTrue(separator and speech.endswith(".»") and len(speech.split()) == 1)
+
+    def test_repeated_alternatives(self):
+        for group in ((1, 8), (31, 48), (44, 80), (50, 53), (54, 72, 109), (90, 94, 100)):
+            self.assert_same_text(group)
