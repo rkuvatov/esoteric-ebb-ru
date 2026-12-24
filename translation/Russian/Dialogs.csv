@@ -23877,7 +23877,7 @@ EP_Everglad_1,EP,OBJ,LINE,«Пс-с.»
 EP_Everglad_2,EP,con,LINE,Звук из трубы.
 EP_Everglad_3,EP,con,LINE,Дребезжащий звук. Зов.
 EP_Everglad_4,EP,cha,LINE,"А, мистер Вечноград!"
-EP_Everglad_5,EP,PC,CHOICE,(Приложи ухо к отверстию трубы.)
+EP_Everglad_5,EP,PC,CHOICE,(Приложить ухо к отверстию трубы.)
 EP_Everglad_6,EP,PC,CHOICE,«Здравствуйте?»
 EP_Everglad_7,EP,PC,CHOICE,«Кто-нибудь в трубе?»
 EP_Everglad_8,EP,PC,CHOICE,«Вечноград?»
@@ -23957,7 +23957,7 @@ EP_Everglad_81,EP,Ever,LINE,«Нет.»
 EP_Everglad_82,EP,Ever,LINE,«Но слухи о таком ходят. Сам понимаешь…»
 EP_Everglad_83,EP,PC,CHOICE,«Крайне увлекательно.»
 EP_Everglad_84,EP,Ever,LINE,"«Да, разумеется.»"
-EP_Everglad_85,EP,PC,CHOICE,«Теперь довольна?»
+EP_Everglad_85,EP,PC,CHOICE,«Теперь доволен?»
 EP_Everglad_86,EP,Ever,LINE,«Очень.»
 EP_Everglad_87,EP,Ever,LINE,«А бедняга Горм оказался не лучшим кандидатом на роль покровителя.»
 EP_Everglad_88,EP,Ever,LINE,"«Уверен, ты окажешься куда более удачным выбором, <i>Рагн</i>.»"

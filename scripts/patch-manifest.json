@@ -1,5 +1,5 @@
 {
-  "version": "1.0.4-local.12",
+  "version": "1.0.4-local.13",
   "required_tests": [
     "test_packaging.TestPackaging.test_broken_zip_or_replace_keeps_old_archive",
     "test_packaging.TestPackaging.test_error_on_legacy_console_is_safe",
@@ -84,6 +84,10 @@
     "test_stage_06.TestDialogueBatch12.test_positions_and_roles",
     "test_stage_06.TestDialogueBatch12.test_repeated_alternatives",
     "test_stage_06.TestDialogueBatch12.test_speech_and_insert_boundaries",
+    "test_stage_06.TestDialogueBatch13.test_action_and_direct_address",
+    "test_stage_06.TestDialogueBatch13.test_all_approved_bindings",
+    "test_stage_06.TestDialogueBatch13.test_positions_and_roles",
+    "test_stage_06.TestDialogueBatch13.test_repeated_alternatives",
     "test_stage_06.TestStageSix.test_action_keeps_infinitive_and_parentheses",
     "test_stage_06.TestStageSix.test_pilot_identity_and_roles",
     "test_stage_06.TestStageSix.test_repeated_alternatives_stay_distinct",
@@ -109,10 +113,10 @@
   ],
   "sha256": {
     "src/voice/glossary.json": "af3d768deb7b06526817e9e36f419c9d83a4436f6411dbdaf22d46ea27fac9d6",
-    "src/voice/manual_fixes.json": "961e7da64336f96fa1c66925e818db69bddd65b328f290a8be9306aae78ae914",
+    "src/voice/manual_fixes.json": "ae519ebfae6f21514a4de537089e2504c9f5458aff4e05b4c3eb47c38bbf0afc",
     "tests/allowed_latin.json": "cf9037ac286baec0a9a2faaf96c08369d6e347cd3bdea1d2ea6ff6ec031bfdaf",
     "tests/patch_01.json": "08ffafffec0a5c2464ac7f52c2eefc4423c35f99e873dbbdd6d534c86f61b223",
-    "translation/Russian/Dialogs.csv": "9e32050ddabbaa4aa6b7a7dbb8944bd21ad445fe2dd2b419b78d4d11bce00f55",
+    "translation/Russian/Dialogs.csv": "ca551b63ca7e7092e6152992a78a239726b3713dc3452ce1d56fc245d111acd2",
     "translation/Russian/EntityInfo.csv": "4b54ac66340c9be2ca0661aeaa15b17e7399c021a634a11a01003ed42745b803",
     "translation/Russian/Feats.csv": "7e3ff9e85bb8eefcd077647b0cfd9edc55cacf927acb03a59420cfc3c6d51208",
     "translation/Russian/Glossary.csv": "30e188a29fd2c75ab3bfbc0accf6e9b8bb18de36b999a1b7091df6ef606dfc17",

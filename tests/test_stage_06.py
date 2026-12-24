@@ -275,3 +275,36 @@ class TestDialogueBatch12(DialogueBatch, unittest.TestCase):
     def test_repeated_alternatives(self):
         for group in ((1, 8), (31, 48), (44, 80), (50, 53), (54, 72, 109), (90, 94, 100)):
             self.assert_same_text(group)
+
+
+class TestDialogueBatch13(DialogueBatch, unittest.TestCase):
+    # O001 is counted from one without the header.
+    first = 23875
+    count = 126
+    approved_text = {
+        5: "e62fd92825f621683aa03205576248c713d6b2fc391d2a96f8ce20feaad68fad",
+        85: "f72792b77da4531a85c1bc021bc8a8647efc64789197e0c6789dcd5422fce1bd",
+    }
+
+    def test_positions_and_roles(self):
+        self.assert_batch(39, "6f641d400f7d4089569e44ee4998920263cae74b51642e0a2997c5bbca5475e8")
+
+    def test_all_approved_bindings(self):
+        self.assertEqual(set(self.approved_text), {5, 85})
+        for number in self.approved_text:
+            with self.subTest(number=number):
+                self.approved(number)
+
+    def test_action_and_direct_address(self):
+        action, question = self.rows[4], self.rows[84]
+        self.assertTrue(action[3] == question[3] == "CHOICE")
+        self.assertTrue(action[-1].startswith("(") and action[-1].endswith(".)"))
+        self.assertTrue(action[-1].split()[0].endswith("ть"))
+        self.assertTrue(question[-1].startswith("«") and question[-1].endswith("ен?»"))
+        self.assertTrue(len(question[-1].split()) == 2)
+
+    def test_repeated_alternatives(self):
+        for group in ((6, 119), (31, 33, 35, 45), (40, 67), (57, 116), (120, 125)):
+            self.assert_same_text(group)
+        # One repeated answer also occurs in the other role.
+        self.assertTrue(self.rows[30][3] == "LINE" and self.rows[44][3] == "CHOICE")
