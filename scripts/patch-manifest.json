@@ -1,5 +1,5 @@
 {
-  "version": "1.0.4-local.17",
+  "version": "1.0.4-local.18",
   "required_tests": [
     "test_dialogue_triage.TestDialogueTriage.test_batch_16_bindings",
     "test_dialogue_triage.TestDialogueTriage.test_batch_16_outcomes",
@@ -7,6 +7,9 @@
     "test_dialogue_triage.TestDialogueTriage.test_batch_17_bindings",
     "test_dialogue_triage.TestDialogueTriage.test_batch_17_form",
     "test_dialogue_triage.TestDialogueTriage.test_batch_17_outcomes",
+    "test_dialogue_triage.TestDialogueTriage.test_batch_18_bindings",
+    "test_dialogue_triage.TestDialogueTriage.test_batch_18_outcomes",
+    "test_dialogue_triage.TestDialogueTriage.test_batch_18_rechecks",
     "test_dialogue_triage.TestDialogueTriage.test_batch_prefix",
     "test_dialogue_triage.TestDialogueTriage.test_bindings_and_scope",
     "test_dialogue_triage.TestDialogueTriage.test_blind_export",
@@ -132,11 +135,11 @@
   ],
   "sha256": {
     "src/voice/glossary.json": "af3d768deb7b06526817e9e36f419c9d83a4436f6411dbdaf22d46ea27fac9d6",
-    "src/voice/manual_fixes.json": "805fa641222b345365a75e439cffc3e12aedebe409e69d42ecf1f7b7bf9d0232",
+    "src/voice/manual_fixes.json": "278b431d217984c688eaad0a6572f673ad70d7889b7088fb358551868ffa1d79",
     "tests/allowed_latin.json": "cf9037ac286baec0a9a2faaf96c08369d6e347cd3bdea1d2ea6ff6ec031bfdaf",
-    "tests/dialogue_review.csv": "228019c1e234bf601238ccc661a019a344519dde68a2b12ece52e4fe29a46e12",
+    "tests/dialogue_review.csv": "146c1b3c11f8b9409878a150a94d1e3c5097451e8166268dd510fb69bf43644c",
     "tests/patch_01.json": "08ffafffec0a5c2464ac7f52c2eefc4423c35f99e873dbbdd6d534c86f61b223",
-    "translation/Russian/Dialogs.csv": "23e310ea3110048e9f93dd025a44a0695627b52714ddb299a9e456083c342018",
+    "translation/Russian/Dialogs.csv": "895df647862275812eb9bc8b84977153130caad1016413e91e426ea6dbec9d63",
     "translation/Russian/EntityInfo.csv": "4b54ac66340c9be2ca0661aeaa15b17e7399c021a634a11a01003ed42745b803",
     "translation/Russian/Feats.csv": "7e3ff9e85bb8eefcd077647b0cfd9edc55cacf927acb03a59420cfc3c6d51208",
     "translation/Russian/Glossary.csv": "30e188a29fd2c75ab3bfbc0accf6e9b8bb18de36b999a1b7091df6ef606dfc17",
