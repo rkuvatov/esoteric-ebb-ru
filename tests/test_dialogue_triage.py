@@ -44,7 +44,7 @@ class TestDialogueTriage(unittest.TestCase):
         manual = json.loads((ROOT / "src/voice/manual_fixes.json").read_bytes())["Dialogs.csv"]
         self.assertEqual(len(self.rows), 76410)
         self.assertEqual(sum(bool(r[-1].strip()) for r in self.rows), 76409)
-        self.assertEqual(len(self.seen), 4462)
+        self.assertEqual(len(self.seen), 4949)
         self.assertEqual(Counter(self.rows[int(r["position"]) - 1][3] for r in self.study),
                          {"LINE": 316, "CHOICE": 184})
         totals = Counter()
@@ -105,7 +105,7 @@ class TestDialogueTriage(unittest.TestCase):
             digest.update(json.dumps(item, sort_keys=True).encode("utf-8"))
         self.assertEqual(types, {"LINE": 283, "CHOICE": 217})
         self.assertEqual(changes, {"speech": 58, "action": 20, "agreement": 1})
-        self.assertEqual(digest.hexdigest(), "4ce1618fe3670f6f0e47fc19696001addb6d7fcded907987fd1529257cb637ec")
+        self.assertEqual(digest.hexdigest(), "81d74b61e1867b057edd880d25ff95b5831c9a0a1d508677006b0cd9dc5b7ba5")
 
     def test_batch_16_speech_and_actions(self):
         def text(k):
@@ -159,7 +159,7 @@ class TestDialogueTriage(unittest.TestCase):
         self.assertEqual(types, {"LINE": 579, "CHOICE": 421})
         self.assertEqual(changes, {"speech": 93, "action": 24, "agreement": 6,
                                    "syntax": 3, "spelling": 1})
-        self.assertEqual(digest.hexdigest(), "35eae6ec337aff282f9f3f0e28b9d6aa51ab82664b320ee1d4e2543c4eb8114d")
+        self.assertEqual(digest.hexdigest(), "496c4786adecf58d217a462be6b68b72085f9b5d4b8caed78cb29f513554cfab")
 
     def test_batch_17_form(self):
         def text(k):
@@ -205,7 +205,7 @@ class TestDialogueTriage(unittest.TestCase):
                 self.assertTrue(row[-1] == row[-1].strip(), k)
             digest.update(json.dumps(item, sort_keys=True).encode("utf-8"))
         self.assertEqual(types, {"LINE": 578, "CHOICE": 422})
-        self.assertEqual(digest.hexdigest(), "9d9b2946fd9b84f8c092c173ed90e232242a5625ea043199667c2b4bd18acd2f")
+        self.assertEqual(digest.hexdigest(), "1fb400a02c0d3e0882ebfa191397379df2a702ce3b39ef3cd75a76f4b6a178eb")
 
     def test_batch_18_rechecks(self):
         # Решения первого прохода сохраняются для статистики, отпечатки проверяют текущий текст.
@@ -223,6 +223,44 @@ class TestDialogueTriage(unittest.TestCase):
                 self.assertTrue(manual.get(row[0]) == row[-1], k)
             digest.update(json.dumps(entry, sort_keys=True).encode("utf-8"))
         self.assertEqual(digest.hexdigest(), "a0789e6b5fcdf46b121d4fddbea7931a4f76b8e5f684904870efb724e552c120")
+
+    def test_final_dialogue_sample(self):
+        # W и Y отобраны вручную. Только X входит в независимую контрольную выборку.
+        sizes = {"W": 241, "X": 200, "Y": 46}
+        sample = [r for r in self.ledger if dt.batch_prefix(r["id"]) in sizes]
+        self.assertEqual([r["id"] for r in sample],
+                         [f"{c}{i:03}" for c, size in sizes.items() for i in range(1, size + 1)])
+        manual = json.loads((ROOT / "src/voice/manual_fixes.json").read_bytes())["Dialogs.csv"]
+        digest = hashlib.sha256()
+        for item in sample:
+            k = item["id"]
+            self.assertEqual(item["group"], "Контроль" if k.startswith("X") else "", k)
+            self.assertEqual(item["signals"], "", k)
+            self.assertEqual(item["status"] == "edited", bool(item["edits"]), k)
+            if item["status"] == "edited":
+                row = self.rows[int(item["position"]) - 1]
+                self.assertTrue(manual.get(row[0]) == row[-1] == row[-1].strip(), k)
+            digest.update(json.dumps(item, sort_keys=True).encode())
+        self.assertEqual(digest.hexdigest(), "79c4009b3885b790073a944122f5b97f4cd0fe8700e6a464edc627ae72877d8e")
+
+    def test_final_dialogue_rechecks(self):
+        # У повторно проверенных строк меняется только отпечаток, исходные решения остаются в журнале.
+        previous = set("L094 N051 P215 P238 P401 S213 S463 T104 U667 V066 V340 V430 V442 V589 V596 V597 V613 V631 V831 V878 V925 V955".split())
+        accepted = set("S213 V066 V831 V925 V955".split())
+        revised = set("L094 N051 P215 P238 P401 S213 S463 T104 U667 V066 V340 V589 V596 V597 V613 V631 V878".split())
+        manual = json.loads((ROOT / "src/voice/manual_fixes.json").read_bytes())["Dialogs.csv"]
+        sample = {r["id"]: r for r in self.ledger if r["id"] in previous}
+        self.assertEqual(set(sample), previous)
+        self.assertTrue(revised <= previous)
+        digest = hashlib.sha256()
+        for k in sorted(sample):
+            item = sample[k]
+            self.assertEqual(item["status"], "kept" if k in accepted else "pending_source", k)
+            if k in revised:
+                row = self.rows[int(item["position"]) - 1]
+                self.assertTrue(manual.get(row[0]) == row[-1], k)
+            digest.update(json.dumps(item, sort_keys=True).encode())
+        self.assertEqual(digest.hexdigest(), "c133dbb5bd50e76cd3ae2ea0b292e2be07dfccc4f12c90419f70cc6663115fec")
 
     def test_extended_batch(self):
         rows = [[f"private-{i}", "", "", "LINE", "private"] for i in range(1250)]
@@ -259,7 +297,7 @@ class TestDialogueTriage(unittest.TestCase):
     def test_four_digit_prefix(self):
         entry = self.batch17["U1000"]
         self.assertEqual(dt.batch_prefix("AA1000"), "AA")
-        self.assertEqual(dt.choose_prefix(self.ledger), "W")
+        self.assertEqual(dt.choose_prefix(self.ledger), "Z")
         with self.assertRaises(SystemExit):
             dt.choose_prefix([dict(entry, id="AA1000")], "AA")
         for invalid in ("U000", "U0001", "U1001", "A1B000", "1000"):

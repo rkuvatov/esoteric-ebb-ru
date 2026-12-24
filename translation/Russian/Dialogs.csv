@@ -1158,7 +1158,7 @@ AR_Viira_277,AR,Viira,LINE,«Хорошо. Отлично.»
 AR_Viira_278,AR,str,LINE,Она считает тебя отвратительным.
 AR_Viira_279,AR,str,LINE,Как и должна…
 AR_Viira_280,AR,str,LINE,Какое бесчестие.
-AR_Viira_281,AR,PC,CHOICE,(Молчи.)
+AR_Viira_281,AR,PC,CHOICE,(Промолчать.)
 AR_Viira_282,AR,Viira,LINE,Она расправляет пиджак.
 AR_Viira_283,AR,Viira,LINE,«Закончил?»
 AR_Viira_284,AR,PC,CHOICE,"«На этом всё. Спасибо, гражданин.»"
@@ -1220,7 +1220,7 @@ AR_Viira_339,AR,Viira,LINE,"«Тогда ты ещё храбрее, чем я �
 AR_Viira_340,AR,PC,CHOICE,«Он очень ручной. Даже смирный.»
 AR_Viira_341,AR,Meek,LINE,«Смиренный добрый!»
 AR_Viira_342,AR,Viira,LINE,«Скажи это Гильдии борьбы с вредителями.»
-AR_Viira_343,AR,PC,CHOICE,"(Пожми плечами.) «Я нашёл его внизу. Что есть, то есть.»"
+AR_Viira_343,AR,PC,CHOICE,"(Пожать плечами.) «Я нашёл его внизу. Что есть, то есть.»"
 AR_Viira_344,AR,Viira,LINE,"«Ну, Жрец. Ты полон сюрпризов.»"
 AR_Viira_345,AR,Viira,LINE,"«Но, пожалуйста, держи эту штуку… э-э… <i>спрятанной</i>, пока мы здесь.»"
 AR_Viira_346,AR,Viira,LINE,"«На случай, если к нам наведаются гости.»"
@@ -2395,7 +2395,7 @@ AR_Viira_Ivcx_132,AR,dex,LINE,Он бросает на тебя быстрый �
 AR_Viira_Ivcx_133,AR,int,LINE,Он действует хитро. Всё рассчитано.
 AR_Viira_Ivcx_134,AR,Snell,LINE,«Я могу это обдумать.»
 AR_Viira_Ivcx_135,AR,Ivcx,LINE,«Ваше намерение обдумать предложение зафиксировано.»
-AR_Viira_Ivcx_136,AR,PC,CHOICE,(Кивни.)
+AR_Viira_Ivcx_136,AR,PC,CHOICE,(Кивнуть.)
 AR_Viira_Ivcx_137,AR,PC,CHOICE,(Посмотри на Снелла.)
 AR_Viira_Ivcx_138,AR,Snell,LINE,Он пожимает плечами.
 AR_Viira_Ivcx_139,AR,Ivcx,LINE,«Спасибо.»
@@ -2993,7 +2993,7 @@ CB_Akzel_253,CB,Akzel,LINE,"«Потому что они на территори
 CB_Akzel_254,CB,Akzel,LINE,«Эти гоблины наняли на охрану здоровенного <b>бугбера</b>».
 CB_Akzel_255,CB,Akzel,LINE,Он дрожит. «Ужасное существо.»
 CB_Akzel_256,CB,Akzel,LINE,«Твои милые друзья-гоблины наняли на охрану здоровенного <b>бугбера</b>».
-CB_Akzel_257,CB,Akzel,LINE,Он вздрагивает. «Жуткая тварь».
+CB_Akzel_257,CB,Akzel,LINE,"«Но ты же жрец! Если сумеешь попасть на их территорию, прошу тебя, иди на юг!»"
 CB_Akzel_258,CB,Akzel,LINE,"«Через сырые верхние пещеры. В конце должны быть руины Уайтмейна. Святилище. Скорее всего, его отмечает множество кошачьих символов.»"
 CB_Akzel_259,CB,Akzel,LINE,"Он указывает на огромную статую. «По сути, ищи больших кошек.»"
 CB_Akzel_260,CB,PC,CHOICE,«Я уже там был.»
@@ -3526,14 +3526,14 @@ CB_BagofHolding_99,CB,wis,LINE,"Как только ты произносишь 
 CB_BagofHolding_100,CB,wis,LINE,Их очень много.
 CB_BagofHolding_101,CB,wis,LINE,"Множество, множество корон."
 CB_BagofHolding_102,CB,Snell,LINE,«О боги.»
-CB_BagofHolding_103,CB,PC,CHOICE,(Продолжай ловить монеты.)
+CB_BagofHolding_103,CB,PC,CHOICE,(Продолжать ловить монеты.)
 CB_BagofHolding_104,CB,wis,LINE,"Так, так много корон."
 CB_BagofHolding_105,CB,wis,LINE,Пока…
 CB_BagofHolding_106,CB,wis,LINE,…
-CB_BagofHolding_107,CB,PC,CHOICE,(Продолжай ловить монеты.)
+CB_BagofHolding_107,CB,PC,CHOICE,(Продолжать ловить монеты.)
 CB_BagofHolding_108,CB,wis,LINE,…
 CB_BagofHolding_109,CB,wis,LINE,…
-CB_BagofHolding_110,CB,PC,CHOICE,(Продолжай ловить монеты.)
+CB_BagofHolding_110,CB,PC,CHOICE,(Продолжать ловить монеты.)
 CB_BagofHolding_111,CB,wis,LINE,В конце концов…
 CB_BagofHolding_112,CB,wis,LINE,…всё заканчивается.
 CB_BagofHolding_113,CB,Snell,LINE,"«Ого! Это что, почти месячная аренда?»"
@@ -3666,7 +3666,7 @@ CB_Bondavol_30,CB,int,LINE,"Самоцветы на алтаре, должно �
 CB_Bondavol_31,CB,PC,CHOICE,(Попробовать снова схватить парящий самоцвет.)
 CB_Bondavol_32,CB,OBJ,LINE,"Стоит коснуться его поверхности, как пальцы тут же отскакивают."
 CB_Bondavol_33,CB,Snell,LINE,«Хватит его трогать!»
-CB_Bondavol_34,CB,Snell,LINE,«Дурак!» Он отводит твою руку.
+CB_Bondavol_34,CB,Snell,LINE,«Дурак!» Он резким шлепком отводит твою руку.
 CB_Bondavol_35,CB,PC,CHOICE,«Ай.»
 CB_Bondavol_36,CB,Snell,LINE,"«Радуйся, что не лишился руки»."
 CB_Bondavol_37,CB,PC,CHOICE,(Отступи на шаг.) «Парящий проклятый самоцвет. Ненавижу такие».
@@ -6278,7 +6278,7 @@ CB_HallwaySolution_342,CB,Snell,LINE,"«Во-вторых, я ошибся. Ка
 CB_HallwaySolution_343,CB,Snell,LINE,"«Получается, теперь мы можем приходить и уходить, когда захотим.»"
 CB_HallwaySolution_344,CB,Snell,LINE,"«Эй, с тобой всё в порядке?»"
 CB_HallwaySolution_345,CB,PC,CHOICE,«Да.» (Солгать и подняться.)
-CB_HallwaySolution_346,CB,Snell,LINE,"Твой спутник тихо смеётся — так смеются, только одолев невозможные трудности."
+CB_HallwaySolution_346,CB,Snell,LINE,"Твой спутник тихонько смеётся. Так смеются, лишь когда удаётся победить вопреки всему."
 CB_HallwaySolution_347,CB,PC,CHOICE,«Нет. Со мной не всё в порядке.»
 CB_HallwaySolution_348,CB,Snell,LINE,"«А. То есть совсем плохо — нужна срочная помощь — или просто полежишь, и всё пройдёт?»"
 CB_HallwaySolution_349,CB,PC,CHOICE,«Первое. Наверное.»
@@ -6949,7 +6949,7 @@ CB_HallwaySolution_1013,CB,wis,LINE,Снелл каждый день прояв�
 CB_HallwaySolution_1014,CB,cha,LINE,Могло выйти и хуже.
 CB_HallwaySolution_1015,CB,cha,LINE,"Но да, наверное, не стоило заводить разговор о геноциде с тем, чей народ и культуру стёрли с лица земли всего-то лет пятьдесят назад."
 CB_HallwaySolution_1016,CB,cha,LINE,"Погоди, о чёрт. В этом году как раз пятидесятилетие. Вот это да! Ладно, больше НЕ вспоминай ни об этом, ни о чём-то подобном. Наверное, ему будет приятнее, если ты просто выслушаешь его и примешь всё как послушный маленький азгалист."
-CB_HallwaySolution_1017,CB,PC,CHOICE,(Кивает.)
+CB_HallwaySolution_1017,CB,PC,CHOICE,(Кивнуть.)
 CB_HallwaySolution_1018,CB,PC,CHOICE,(Не кивает.)
 CB_HallwaySolution_1019,CB,Snell,LINE,Твой спутник долго смотрит на тебя. Его жёлтые глаза словно изучают тебя — он ждёт другого ответа.
 CB_HallwaySolution_1020,CB,Snell,LINE,«Это за мой счёт.»
@@ -7953,7 +7953,7 @@ CB_Kraaid_789,CB,Kraaid,LINE,"Все пять крыс тут же бросаю�
 CB_Kraaid_790,CB,Snell,LINE,"«Погоди, вот зачем ты бегал и разговаривал с крысами?»"
 CB_Kraaid_791,CB,PC,CHOICE,"«Я подумал, ты захочешь с ними пообщаться.»"
 CB_Kraaid_792,CB,PC,CHOICE,"«Смотри, мистер Крокодил, похоже, ты им нравишься.»"
-CB_Kraaid_793,CB,PC,CHOICE,(Пожимает плечами.)
+CB_Kraaid_793,CB,PC,CHOICE,(Пожать плечами.)
 CB_Kraaid_794,CB,Kraaid,LINE,Зверь смотрит на пятерых довольных крыс.
 CB_Kraaid_795,CB,Kraaid,LINE,«<wiggle>Крааиду</wiggle> всё равно.»
 CB_Kraaid_796,CB,Kraaid,LINE,«Но… это напоминает <wiggle>Крааиду</wiggle>…»
@@ -8432,7 +8432,7 @@ CB_LibraryEntry_87,CB,con,LINE,"ПРОКЛЯТЫЙ АРТЕФАКТ, ОСТАВ�
 CB_LibraryEntry_88,CB,con,LINE,НА НЁМ НАПИСАНО: <shake>НЕ. ТВОЁ</shake>.
 CB_LibraryEntry_89,CB,Snell,LINE,"«Ты в порядке, Жрец?»"
 CB_LibraryEntry_90,CB,Snell,LINE,«Ты дрожишь?»
-CB_LibraryEntry_91,CB,PC,CHOICE,(Положи обратно.)
+CB_LibraryEntry_91,CB,PC,CHOICE,(Положить обратно.)
 CB_LibraryEntry_92,CB,OBJ,LINE,Ты быстро возвращаешь книгу на выступ.
 CB_LibraryEntry_93,CB,OBJ,LINE,"Ты выводишь эти буквы, а в конце ставишь простой знак препинания…"
 CB_LibraryEntry_94,CB,OBJ,LINE,<wiggle>…</wiggle>
@@ -9790,7 +9790,7 @@ CB_Moongore_374,CB,PC,CHOICE,«Ты… ненавидишь котят?»
 CB_Moongore_375,CB,Moongore,LINE,«Да. Вообще-то любого детёныша.»
 CB_Moongore_376,CB,Moongore,LINE,"«Они слишком слабы, чтобы выжить сами. Подростковая слабость отвратительна.»"
 CB_Moongore_377,CB,cha,LINE,Эта девица совсем того.
-CB_Moongore_378,CB,str,LINE,<b>Ты её исправишь.</b>
+CB_Moongore_378,CB,str,LINE,<b>Ты можешь её исправить.</b>
 CB_Moongore_379,CB,PC,CHOICE,«Я отомщу за твою честь.» (Отдать ей честь.) «Клянусь.»
 CB_Moongore_380,CB,Moongore,LINE,«Хорошо?»
 CB_Moongore_381,CB,str,LINE,Ты должен найти этого мужчину и покарать его.
@@ -9946,7 +9946,7 @@ CB_Moongore_525,CB,PC,CHOICE,«Похоже на дискриминацию.»
 CB_Moongore_526,CB,Moongore,LINE,«Вовсе нет.»
 CB_Moongore_527,CB,Moongore,LINE,Она хмурится.
 CB_Moongore_528,CB,Moongore,LINE,"«Если пойдёшь в южные тоннели, берегись монстров. Они лезут снизу и заполоняют пещеры.»"
-CB_Moongore_529,CB,Moongore,LINE,"«Мы зачищаем их раз в пару недель, но они быстро возвращаются.»"
+CB_Moongore_529,CB,Moongore,LINE,"«Раз в две недели мы зачищаем пещеры, но монстры то и дело возвращаются.»"
 CB_Moongore_530,CB,PC,CHOICE,«Разве Гильдия борьбы с вредителями не должна заниматься такими делами?»
 CB_Moongore_531,CB,Moongore,LINE,Она громко смеётся.
 CB_Moongore_532,CB,Moongore,LINE,«Борьба с вредителями?!»
@@ -10198,7 +10198,7 @@ CB_Moongore_777,CB,Moongore,LINE,«По одному.»
 CB_Moongore_778,CB,Snell,LINE,"«Лунная Кровь, может, мы…»"
 CB_Moongore_779,CB,Moongore,LINE,"«<b>Молчать</b>, Бегун.»"
 CB_Moongore_780,CB,Snell,LINE,Снелл закрывает рот.
-CB_Moongore_781,CB,PC,CHOICE,«Ну давай. Сломай их.» (Не отводи взгляд.)
+CB_Moongore_781,CB,PC,CHOICE,«Ну давай. Сломай их.» (С вызовом посмотреть ей в глаза.)
 CB_Moongore_781_SkeletonIntro,CB,PC,CHOICE,Ты победил скелета.
 CB_Moongore_781_RoperIntro,CB,PC,CHOICE,Ты победил Ропера.
 CB_Moongore_781_MeriIntro,CB,PC,CHOICE,Ты победил тролля.
@@ -11489,7 +11489,7 @@ CB_Questions_177,CB,con,LINE,Держись.
 CB_Questions_178,CB,con,LINE,Дай ему слезть.
 CB_Questions_179,CB,dex,LINE,"Подожди, если ты не удержишься…"
 CB_Questions_180,CB,dex,LINE,Разве это не убьёт тебя сразу?
-CB_Questions_181,CB,con,LINE,Ты <i>будешь</i>… держаться.
+CB_Questions_181,CB,con,LINE,Ты <i>точно</i>… удержишься.
 CB_Questions_182,CB,dex,LINE,"Это не ответ, приятель."
 CB_Questions_183,CB,PC,CHOICE,(Посмотреть вниз.)
 CB_Questions_184,CB,wis,LINE,"Ты понимаешь, что там внизу."
@@ -11699,10 +11699,10 @@ CB_RootsArt_80,CB,OBJ,LINE,«ГЛУБОКО ВНУТРИ И СНАРУЖИ.»
 CB_RootsArt_81,CB,Snell,LINE,"«А, опять это. Ну прекрасно.»"
 CB_RootsArt_82,CB,PC,CHOICE,«Кто это на этот раз?»
 CB_RootsArt_83,CB,OBJ,LINE,«ЭТО Я.»
-CB_RootsArt_84,CB,OBJ,LINE,«ШАНС.»
+CB_RootsArt_84,CB,OBJ,LINE,«РИСКОВАННЫЙ.»
 CB_RootsArt_85,CB,PC,CHOICE,«О. Хорошо?»
 CB_RootsArt_86,CB,PC,CHOICE,«Это твоё имя?»
-CB_RootsArt_87,CB,PC,CHOICE,«Опять Шанс?»
+CB_RootsArt_87,CB,PC,CHOICE,«Опять Рискованный?»
 CB_RootsArt_88,CB,OBJ,LINE,«ДА.»
 CB_RootsArt_89,CB,OBJ,LINE,Голос в стене монотонный и надтреснутый.
 CB_RootsArt_90,CB,con,LINE,Будто вот-вот СЛОМАЕТСЯ.
@@ -14492,9 +14492,9 @@ Default_PillarofJor_11,Default,con,LINE,Врата в другое время.
 Default_PillarofJor_12,Default,PC,CHOICE,Он выглядит немного повреждённым. Треснувший.
 Default_PillarofJor_13,Default,int,LINE,Да.
 Default_PillarofJor_14,Default,int,LINE,"Хотя Столп неразрушим, в самые ожесточённые дни Войны Врат его яростно осаждали."
-Default_PillarofJor_15,Default,int,LINE,"Ты уверен, что её невозможно разрушить. И всё же ясно: когда-то она была повреждена."
+Default_PillarofJor_15,Default,int,LINE,"Ты уверен, что его невозможно разрушить. Но прежде, как видно, это было не так."
 Default_PillarofJor_16,Default,OBJ,LINE,Несколько осколков Столпа парят в воздухе.
-Default_PillarofJor_17,Default,OBJ,LINE,"Особенно заметно, как она поднимается вверх, к облакам над городом."
+Default_PillarofJor_17,Default,OBJ,LINE,"Особенно хорошо это видно там, где он уходит в облака над городом."
 Default_PillarofJor_18,Default,PC,CHOICE,Какая сила могла повредить её?
 Default_PillarofJor_19,Default,wis,LINE,Боги.
 Default_PillarofJor_20,Default,int,LINE,Самые могущественные из Арканистов.
@@ -14967,7 +14967,7 @@ Default_PillarofJor_465,Default,PC,CHOICE,"«Спасибо, что соглас
 Default_PillarofJor_466,Default,PC,CHOICE,«Ты выглядишь увереннее меня.»
 Default_PillarofJor_467,Default,Ettir,LINE,"«Ничего страшного, Жрец. Сомнение — естественная защита разумного существа»."
 Default_PillarofJor_468,Default,dex,LINE,"Вот это фраза, блин."
-Default_PillarofJor_469,Default,PC,CHOICE,(Подними ей большой палец.)
+Default_PillarofJor_469,Default,PC,CHOICE,(Показать ей большой палец.)
 Default_PillarofJor_470,Default,Ettir,LINE,Она кивает.
 Default_PillarofJor_471,Default,PC,CHOICE,"«А ты, Смиренный? Готов отправиться в Запределье?»"
 Default_PillarofJor_472,Default,Meek,LINE,"«Прости, куда?»"
@@ -15272,7 +15272,7 @@ Default_Shrine_6,Default,OBJ,LINE,Эта деревянная куча… вся
 Default_Shrine_7,Default,str,LINE,В центре — его красный глаз. Он наблюдает за тобой. И всё же…
 Default_Shrine_8,Default,str,LINE,"Краска выцвела. Этот монумент пуст — в нём не осталось ни жизни, ни божественной силы."
 Default_Shrine_9,Default,str,LINE,И хуже того… она покрыта <b>гнилыми яблоками</b>.
-Default_Shrine_10,Default,PC,CHOICE,Неужели за всё своё приключение я ни разу не подошёл к святилищу?
+Default_Shrine_10,Default,PC,CHOICE,Неужели я до сих пор ни разу не имел дела со святилищем? За всё это приключение?
 Default_Shrine_11,Default,int,LINE,Нет.
 Default_Shrine_12,Default,int,LINE,"Удивительно, что ты до сих пор жив."
 Default_Shrine_13,Default,PC,CHOICE,"Почему это святилище — первое, которое мне попалось? Разве их не должно быть повсюду?"
@@ -15627,7 +15627,7 @@ DN_Darrow_45,DN,Darrow,LINE,«А моё мнение тут что-то реша
 DN_Darrow_46,DN,PC,CHOICE,«Я <i>обожаю</i> демократию.»
 DN_Darrow_47,DN,Darrow,LINE,"«Судя по тому, что я слышал, немногие жрецы так считают»."
 DN_Darrow_48,DN,PC,CHOICE,«Мне нравится демократия. Разве что не в духе Фристрайдера.»
-DN_Darrow_49,DN,PC,CHOICE,(Кивает.)
+DN_Darrow_49,DN,PC,CHOICE,(Кивнуть.)
 DN_Darrow_50,DN,PC,CHOICE,(Кивнуть и покрасоваться в шлеме «Лягушья пасть».)
 DN_Darrow_51,DN,Darrow,LINE,"Дарроу вздыхает, снова складывая свою газету пополам."
 DN_Darrow_52,DN,Darrow,LINE,«Наступила <i>эпоха толпы</i>! Так они это называют».
@@ -15731,7 +15731,7 @@ DN_Darrow_149,DN,Darrow,LINE,«И ты не…! Э-э…»
 DN_Darrow_150,DN,Darrow,LINE,Владыка монет снова опускается в кресло.
 DN_Darrow_151,DN,PC,CHOICE,«Извини. Надо было предупредить о моём фамильяре».
 DN_Darrow_152,DN,PC,CHOICE,(Хихикает.)
-DN_Darrow_153,DN,PC,CHOICE,(Пожимает плечами.)
+DN_Darrow_153,DN,PC,CHOICE,(Пожать плечами.)
 DN_Darrow_154,DN,Darrow,LINE,Дарроу пытается сохранить самообладание и поправляет мантию.
 DN_Darrow_155,DN,Darrow,LINE,"«Ладно. Значит, носить аберрацию на шее, как воротник, — это такая новая мода?»"
 DN_Darrow_156,DN,PC,CHOICE,«Мы с ним отлично смотримся вместе».
@@ -15837,7 +15837,7 @@ DN_Darrow_255,DN,Darrow,LINE,"«А ещё у нас есть старый уст
 DN_Darrow_256,DN,str,LINE,Да. Владыка-патриарх Окесам.
 DN_Darrow_257,DN,str,LINE,"Он стар, но ещё держится."
 DN_Darrow_258,DN,Darrow,LINE,"«Значит, теперь за всё отвечаем мы.»"
-DN_Darrow_259,DN,PC,CHOICE,«Мы — народ?»
+DN_Darrow_259,DN,PC,CHOICE,"«Мы, народ?»"
 DN_Darrow_260,DN,Darrow,LINE,«Нет.»
 DN_Darrow_261,DN,PC,CHOICE,«Я и ты?»
 DN_Darrow_262,DN,Darrow,LINE,«Нет.»
@@ -15978,7 +15978,7 @@ DN_Darrow_396,DN,Darrow,LINE,"«Нет. Думаю, не вызвал бы.»"
 DN_Darrow_397,DN,wis,LINE,Честность.
 DN_Darrow_398,DN,cha,LINE,"Он говорит прямо. Значит, не видит в тебе угрозы."
 DN_Darrow_399,DN,PC,CHOICE,«Для такого дела им стоило прислать кого-нибудь поопытнее».
-DN_Darrow_400,DN,Darrow,LINE,"Он фыркает. «Боюсь, твоё появление здесь — редкое совпадение всех обстоятельств»."
+DN_Darrow_400,DN,Darrow,LINE,"Он фыркает. «Боюсь, ты оказался здесь из-за крайне неудачного стечения обстоятельств.»"
 DN_Darrow_401,DN,Darrow,LINE,"«Нам нужен был человек с нужными навыками, но без прямых связей с предвыборной кампанией»."
 DN_Darrow_402,DN,Darrow,LINE,"Он откидывается на спинку кресла. «Знаешь, что каждый жрец высокого класса в этом городе — убеждённый член Националистской партии?»"
 DN_Darrow_403,DN,cha,LINE,"Жрец высокого класса? Наверное, так называют всех, кто выше младшего офицера."
@@ -16376,7 +16376,7 @@ DN_Darrow_777,DN,wis,LINE,Никто ни за что не стал бы гов�
 DN_Darrow_778,DN,Darrow,LINE,"«Доложишь мне в день выборов. Убедись, что до тех пор уладишь этот вопрос с гоблинами, хорошо?»"
 DN_Darrow_779,DN,PC,CHOICE,"«Благодарю, Магистрат.»"
 DN_Darrow_780,DN,Darrow,LINE,«Мм. Просто сделай это.»
-DN_Darrow_781,DN,PC,CHOICE,Просто уходи.
+DN_Darrow_781,DN,PC,CHOICE,Просто уйти.
 DN_Darrow_782,DN,Darrow,LINE,«Правда?»
 DN_Darrow_783,DN,Darrow,LINE,"«Если позволите спросить, как вы сюда попали?»"
 DN_Darrow_784,DN,PC,CHOICE,«Я наложил „Стук“. Простое решение».
@@ -16396,7 +16396,7 @@ DN_Darrow_797,DN,PC,CHOICE,«Нет. Я просто очень силён.»
 DN_Darrow_798,DN,Darrow,LINE,"«Хорошо. Ладно, у нас есть претендент на чемпионат по борьбе.»"
 DN_Darrow_799,DN,PC,CHOICE,«Да. В следующий раз пусть наложат на дверь заклинание „Тайный замок“ посильнее.»
 DN_Darrow_800,DN,Darrow,LINE,«Действительно.»
-DN_Darrow_801,DN,PC,CHOICE,(Пожимает плечами.)
+DN_Darrow_801,DN,PC,CHOICE,(Пожать плечами.)
 DN_Darrow_802,DN,Darrow,LINE,«В любом случае…»
 DN_Darrow_803,DN,PC,CHOICE,«Я вошёл с тыла. Очевидно.»
 DN_Darrow_804,DN,Darrow,LINE,«…Есть <i>ещё</i> один вход?»
@@ -16463,7 +16463,7 @@ DN_Darrow_864,DN,PC,CHOICE,«Нет. Я просто очень силён.»
 DN_Darrow_865,DN,Darrow,LINE,"«Хорошо. Ладно, у нас есть претендент на чемпионат по борьбе.»"
 DN_Darrow_866,DN,PC,CHOICE,«Да. В следующий раз пусть наложат на дверь заклинание „Тайный замок“ посильнее.»
 DN_Darrow_867,DN,Darrow,LINE,«Действительно.»
-DN_Darrow_868,DN,PC,CHOICE,(Пожимает плечами.)
+DN_Darrow_868,DN,PC,CHOICE,(Пожать плечами.)
 DN_Darrow_869,DN,Darrow,LINE,«В любом случае…»
 DN_Darrow_870,DN,PC,CHOICE,«Я вошёл через задний вход. Очевидно.»
 DN_Darrow_871,DN,Darrow,LINE,«…Есть <i>ещё</i> один вход?»
@@ -16474,7 +16474,7 @@ DN_Darrow_875,DN,Darrow,LINE,"«Я считаю, что он целиком мо
 DN_Darrow_876,DN,Darrow,LINE,"«В таком случае — полагаю, ты можешь просто продолжить своё расследование.»"
 DN_Darrow_877,DN,Darrow,LINE,"«Но умоляю тебя, ради благополучия города…»"
 DN_Darrow_878,DN,Darrow,LINE,"«Будь осторожен с тем, чем делишься с гоблинами. Леди Сагелист тебе не союзница»."
-DN_Darrow_879,DN,Darrow,LINE,«Да.»
+DN_Darrow_879,DN,Darrow,LINE,«А я твой союзник.»
 DN_Darrow_880,DN,Darrow,LINE,Он одаривает тебя суровой улыбкой.
 DN_Darrow_881,DN,Darrow,LINE,"«Поговорим с тобой позже. Скорее всего, в день выборов.»"
 DN_Darrow_882,DN,Darrow,LINE,"«Итак, если ты позволишь…»"
@@ -16548,7 +16548,7 @@ DN_Mural_11,DN,PC,CHOICE,Это прекрасно.
 DN_Mural_12,DN,wis,LINE,Безусловно.
 DN_Mural_13,DN,wis,LINE,Искусство — дело вкуса.
 DN_Mural_14,DN,PC,CHOICE,Это уродливо.
-DN_Mural_15,DN,wis,LINE,Ты этого не имеешь в виду.
+DN_Mural_15,DN,wis,LINE,Ты же так не думаешь.
 DN_Mural_16,DN,wis,LINE,Мм. Вот как оно называется?
 DN_Mural_17,DN,PC,CHOICE,(Оставить в покое.)
 DN_Mural_18,DN,int,LINE,"Это, должно быть, было сделано Тулинкатль."
@@ -16782,7 +16782,7 @@ DS_BlockingBarrels_10,DS,PC,CHOICE,«Почему нет?»
 DS_BlockingBarrels_11,DS,Olzis,LINE,"Ты замечаешь, как женщина-сфинкс указывает на Снелла."
 DS_BlockingBarrels_12,DS,Olzis,LINE,«Он.»
 DS_BlockingBarrels_13,DS,Snell,LINE,«Я?»
-DS_BlockingBarrels_14,DS,PC,CHOICE,«На него? Ты хочешь именно его?»
+DS_BlockingBarrels_14,DS,PC,CHOICE,«Он? Ты хочешь именно его?»
 DS_BlockingBarrels_15,DS,PC,CHOICE,«Снелла?»
 DS_BlockingBarrels_16,DS,PC,CHOICE,«Моего гоблина-помощника?»
 DS_BlockingBarrels_17,DS,Snell,LINE,"«Я не твой помощник, Жрец.»"
@@ -17517,7 +17517,7 @@ DS_Nearly_90,DS,con,LINE,АДРЕНАЛИН — МОЩНОЕ ВЕЩЕСТВО.
 DS_Nearly_91,DS,dex,LINE,…Зачем тебе пришлось быть <i>танцующим</i> бардом.
 DS_Nearly_92,DS,PC,CHOICE,"(Отступить на шаг, дрожа всем телом.)"
 DS_Nearly_93,DS,Nearly,LINE,"Ты поднимаешь взгляд на гоблиншу, пока она играет."
-DS_Nearly_94,DS,PC,CHOICE,(Подними ей большой палец.)
+DS_Nearly_94,DS,PC,CHOICE,(Показать ей большой палец.)
 DS_Nearly_95,DS,Nearly,LINE,Она не смотрит на тебя.
 DS_Nearly_96,DS,str,LINE,Грубо.
 DS_Nearly_97,DS,wis,LINE,Не мешай ей играть.
@@ -18235,7 +18235,7 @@ DS_Olzis_695,DS,Olzis,LINE,«Тебе выпала весьма занимате
 DS_Olzis_696,DS,PC,CHOICE,«Так ведь?»
 DS_Olzis_697,DS,PC,CHOICE,"«Я, честно говоря, ожидал большего.»"
 DS_Olzis_698,DS,Olzis,LINE,«Разумеется.»
-DS_Olzis_699,DS,Olzis,LINE,"«Даже целого состояния такому, как ты, будет мало, малыш»."
+DS_Olzis_699,DS,Olzis,LINE,"«Даже целого состояния такому, как ты, будет мало, малыш.»"
 DS_Olzis_700,DS,dex,LINE,Именно.
 DS_Olzis_701,DS,Olzis,LINE,«Но это судьба.»
 DS_Olzis_702,DS,PC,CHOICE,«Можно ли мне вытянуть ещё раз?»
@@ -18637,10 +18637,10 @@ DS_Olzis_1097,DS,PC,CHOICE,«Хорошо. Оставь это смертным.
 DS_Olzis_1098,DS,Olzis,LINE,Сфинкс на мгновение замирает.
 DS_Olzis_1099,DS,wis,LINE,"Она раздумывает, прозвучали ли твои слова грубо — в её адрес или в адрес смертных."
 DS_Olzis_1100,DS,Olzis,LINE,"Она качает головой. «Боюсь, я не могу уйти голосовать.»"
-DS_Olzis_1101,DS,Olzis,LINE,«Даже если вмешательство в дела смертных входило в мои обязанности».
+DS_Olzis_1101,DS,Olzis,LINE,«Даже если бы вмешательство в дела смертных входило в мои обязанности.»
 DS_Olzis_1102,DS,PC,CHOICE,«Ты не можешь уйти отсюда даже на минуту или две?»
 DS_Olzis_1103,DS,Olzis,LINE,«Могу. Но тогда я сорву своё божественное задание.»
-DS_Olzis_1104,DS,PC,CHOICE,«Понятно. Ты не можешь этого сделать. Никогда».
+DS_Olzis_1104,DS,PC,CHOICE,«Понятно. Ты не можешь этого сделать. Никогда.»
 DS_Olzis_1105,DS,Olzis,LINE,"«М-м. Как интересно. Похоже, ты прекрасно понимаешь моё положение. Как <i>очень</i> интересно.»"
 DS_Olzis_1106,DS,PC,CHOICE,«Тогда тебе следует остаться. Я бы остался. На твоём месте. Если бы я был сфинксом. Гиносфинксом. Как ты. Я бы остался. Я бы остался неподвижно. Навсегда. Не нарушая своё задание.»
 DS_Olzis_1107,DS,Olzis,LINE,"Она наклоняется ближе. «Я не ожидала, что смертный поймёт меня. Интересно.»"
@@ -18898,7 +18898,7 @@ DS_Razz_115,DS,con,LINE,Он не может на тебя напасть.
 DS_Razz_116,DS,con,LINE,…ПОЧЕМУ?
 DS_Razz_117,DS,PC,CHOICE,(Поставить стакан обратно.)
 DS_Razz_118,DS,Razz,LINE,"Он следит за каждым твоим движением, пока ты медленно возвращаешь стакан на прежнее место."
-DS_Razz_119,DS,PC,CHOICE,Просто уходи.
+DS_Razz_119,DS,PC,CHOICE,Просто уйти.
 DS_Razz_120,DS,Razz,LINE,Он поднимает трубку с земли и делает долгую затяжку.
 DS_Razz_121,DS,dex,LINE,"Боже мой. То, что он просто сидит и не убивает тебя сразу, весьма… любопытно."
 DS_Razz_122,DS,wis,LINE,Этот гоблин почему-то не способен причинить тебе вред.
@@ -19021,18 +19021,18 @@ DS_Rixbiter_33,DS,Rix,LINE,"«Я учту это, Жрец.»"
 DS_Rixbiter_34,DS,PC,CHOICE,«Спасибо за информацию.»
 DS_Rixbiter_35,DS,Rix,LINE,"«Без проблем! Я горжусь тем, как многого добилась, и без поддержки семьи»."
 DS_Rixbiter_36,DS,PC,CHOICE,«Я <b>Жрец</b> Норвика.»
-DS_Rixbiter_37,DS,Rix,LINE,«<i>Жрец?</i> О нет…»
+DS_Rixbiter_37,DS,Rix,LINE,«<i>Тот самый</i> Жрец? Надо же…»
 DS_Rixbiter_38,DS,Rix,LINE,«Да ты завидный жених.»
 DS_Rixbiter_39,DS,PC,CHOICE,"«На самом деле, хочу уточнить: я не жрец. Ни в коем случае.»"
-DS_Rixbiter_40,DS,Rix,LINE,«<i>О?</i> О нет…»
+DS_Rixbiter_40,DS,Rix,LINE,«<i>О?</i> Надо же…»
 DS_Rixbiter_41,DS,Rix,LINE,"«Так кто ты такой, разбойник, и зачем нарядился так?»"
 DS_Rixbiter_42,DS,PC,CHOICE,«Я этакий плутоватый пройдоха.»
-DS_Rixbiter_43,DS,PC,CHOICE,"«Мускулы, сырое мясо и грубые парни, кувыркающиеся в лесу»."
+DS_Rixbiter_43,DS,PC,CHOICE,"«Из тех, кто колдует. Я волшебник, так и сыплю заклинаниями!»"
 DS_Rixbiter_44,DS,Rix,LINE,«О! Как чудесно!»
 DS_Rixbiter_45,DS,PC,CHOICE,"«…нет, подожди, может, я Жрец.»"
 DS_Rixbiter_46,DS,Rix,LINE,"«Запутались, а?»"
 DS_Rixbiter_47,DS,Rix,LINE,«Ну кому не нравится… растерянный Жрец?»
-DS_Rixbiter_48,DS,wis,LINE,«Ну ладно. Молодец! Будь другом природы или кем там ещё!»
+DS_Rixbiter_48,DS,wis,LINE,"Похоже, она не уверена."
 DS_Rixbiter_49,DS,wis,LINE,"Похоже, она уверена в этом."
 DS_Rixbiter_50,DS,PC,CHOICE,«Я Бард. Можно мне тут потанцевать?»
 DS_Rixbiter_51,DS,Rix,LINE,«Интересно.»
@@ -20380,9 +20380,9 @@ DS_Snurre_66,DS,Snurre,LINE,"«Раз уж вы храните закон в э�
 DS_Snurre_67,DS,Snell,LINE,«О боги.»
 DS_Snurre_68,DS,PC,CHOICE,«Э-э…»
 DS_Snurre_69,DS,Snurre,LINE,"«Нести бремя хранителя закона — разве не повод спросить себя, что он собой представляет?»"
-DS_Snurre_70,DS,Snurre,LINE,"«Но ради спора: что бы вы выбрали, окажись сейчас у избирательной урны?»"
-DS_Snurre_71,DS,Snurre,LINE,(Просто смотри на него.)
-DS_Snurre_72,DS,Snurre,LINE,<i>Жрец</i> <i>буржуазии</i>.
+DS_Snurre_70,DS,Snurre,LINE,«Подумайте. Ваш ответ будет иметь значение.»
+DS_Snurre_71,DS,Snurre,LINE,"«Ваш выбор может изменить мир, добрый рыцарь Урта.»"
+DS_Snurre_72,DS,Snurre,LINE,«<i>Жрец</i> <i>буржуазии</i>.»
 DS_Snurre_73,DS,PC,CHOICE,"«Что ты думаешь, Снелл?»"
 DS_Snurre_74,DS,Snell,LINE,Он пожимает плечами. «Как скажет леди Сагелист.»
 DS_Snurre_75,DS,PC,CHOICE,"«Закон — это власть. Кто ей распоряжается, тот и устанавливает порядок.»"
@@ -20689,7 +20689,7 @@ Enc_Below_148,Enc,PC,CHOICE,(Уставиться на убийцу.)
 Enc_Below_149,Enc,dex,LINE,Этого достаточно. Это <i>идеально</i>.
 Enc_Below_150,Enc,cha,LINE,Что ты собираешься делать?
 Enc_Below_151,Enc,PC,CHOICE,Врезать!
-Enc_Below_151_E_SnellT1,Enc,PC,CHOICE,Снелл ранил его.
+Enc_Below_151_E_SnellT1,Enc,PC,CHOICE,Снелл ранил убийцу.
 Enc_Below_151_E_Meditated,Enc,PC,CHOICE,Ты спокоен и сосредоточен.
 Enc_Below_151_E_Distracted,Enc,PC,CHOICE,Убийца отвлечён.
 Enc_Below_151_E_InflictWounds,Enc,PC,CHOICE,Ты поражаешь убийцу заклинанием «Причинение ран».
@@ -20893,7 +20893,7 @@ Enc_Below_304,Enc,wis,LINE,Но из трубы что-то вылетает. З
 Enc_Below_305,Enc,Masked,LINE,Замаскированный вдруг снова начинает двигаться!
 Enc_Below_306,Enc,str,LINE,"Ты замахиваешься, вкладывая все оставшиеся силы в удар, но промахиваешься."
 Enc_Below_307,Enc,str,LINE,"<b>Чёрт, чёрт, <i>чёрт</i></b>."
-Enc_Below_308,Enc,PC,CHOICE,Удерживай захват!
+Enc_Below_308,Enc,PC,CHOICE,Удержать захват!
 Enc_Below_308_E_SnellT4,Enc,PC,CHOICE,Снелл помогает.
 Enc_Below_309,Enc,con,LINE,"Замаскированный яростно сопротивляется, но не может вырваться."
 Enc_Below_310,Enc,Masked,LINE,Убийца начинает ритмично раскачиваться из стороны в сторону.
@@ -23187,7 +23187,7 @@ EP_Darrow_233,EP,Darrow,LINE,"Дарроу щёлкает пальцами. «Я
 EP_Darrow_234,EP,PC,CHOICE,«Я победил его в Запределье. Он не выжил.»
 EP_Darrow_235,EP,Darrow,LINE,«А. Хорошо.»
 EP_Darrow_236,EP,Darrow,LINE,"«Что ж… выборы, похоже, проходят спокойно. От имени города благодарю тебя за службу, Жрец.»"
-EP_Darrow_237,EP,PC,CHOICE,(Кивает.)
+EP_Darrow_237,EP,PC,CHOICE,(Кивнуть.)
 EP_Darrow_238,EP,PC,CHOICE,«Потом я встретил Урта.»
 EP_Darrow_239,EP,Darrow,LINE,«Простите?»
 EP_Darrow_240,EP,wis,LINE,Он часто моргает.
@@ -23804,7 +23804,7 @@ EP_Ettir_276,EP,Ettir,LINE,Её нимб почти соприкасается �
 EP_Ettir_277,EP,wis,LINE,Она даёт тебе время подумать.
 EP_Ettir_278,EP,dex,LINE,"Ну, у тебя есть варианты."
 EP_Ettir_279,EP,dex,LINE,Ты мог бы стать независимым жрецом!
-EP_Ettir_280,EP,PC,CHOICE,«Я всегда буду жрецом Норвика. И ничем иным.»
+EP_Ettir_280,EP,PC,CHOICE,«Я всегда буду жрецом Норвика. И никем другим.»
 EP_Ettir_281,EP,Ettir,LINE,«Тогда не отступай от своих идеалов.»
 EP_Ettir_282,EP,Ettir,LINE,«Оставайся собой. И будь собой по-настоящему.»
 EP_Ettir_283,EP,PC,CHOICE,"«Наверное, уйду в частную практику. Буду брать заказы — стану независимым жрецом.»"
@@ -24182,7 +24182,7 @@ EP_Meri_59,EP,Meri,LINE,«Я…»
 EP_Meri_60,EP,Meri,LINE,"«Не думаю, что мне кто-нибудь поверит. Хотя для романа — отличная история!»"
 EP_Meri_61,EP,PC,CHOICE,«Так даже лучше.»
 EP_Meri_62,EP,PC,CHOICE,«Жаль.»
-EP_Meri_63,EP,PC,CHOICE,(Пожимает плечами.)
+EP_Meri_63,EP,PC,CHOICE,(Пожать плечами.)
 EP_Meri_64,EP,Meri,LINE,Он кивает.
 EP_Meri_65,EP,PC,CHOICE,"«Да, но я во всём разобрался.»"
 EP_Meri_66,EP,Meri,LINE,"«О! Это хорошо. Надеюсь, тебе не было слишком трудно!»"
@@ -24455,7 +24455,7 @@ EP_Modissa_14,EP,Modissa,LINE,«Что?»
 EP_Modissa_15,EP,PC,CHOICE,«Ты слышал меня.»
 EP_Modissa_16,EP,PC,CHOICE,«Неважно.»
 EP_Modissa_17,EP,PC,CHOICE,«Понятно.»
-EP_Modissa_18,EP,PC,CHOICE,(Пожимает плечами.)
+EP_Modissa_18,EP,PC,CHOICE,(Пожать плечами.)
 EP_Modissa_19,EP,Modissa,LINE,Одна из юных азгалисток обдумывает твои слова.
 EP_Modissa_20,EP,Modissa,LINE,Затем она не обращает на тебя внимания и продолжает раздавать газеты.
 EP_Modissa_21,EP,PC,CHOICE,Хорошо. (Уйти.)
@@ -24571,7 +24571,7 @@ EP_Moongore_21,EP,Moongore,LINE,«Мечтай.»
 EP_Moongore_22,EP,str,LINE,Именно так.
 EP_Moongore_23,EP,PC,CHOICE,"«Только не переломай меня слишком сильно, ладно?»"
 EP_Moongore_24,EP,Moongore,LINE,Она рычит.
-EP_Moongore_25,EP,str,LINE,Ну и ну.
+EP_Moongore_25,EP,str,LINE,"Ох, боже."
 EP_Moongore_26,EP,Snell,LINE,Снелл с тревогой смотрит на тебя.
 EP_Moongore_27,EP,Snell,LINE,«В общем…»
 EP_Moongore_28,EP,Moongore,LINE,Лунная Кровь закидывает булаву на плечо.
@@ -24825,7 +24825,7 @@ EP_Nessan_78,EP,Nessan,LINE,«Прекрасно.»
 EP_Nessan_79,EP,Nessan,LINE,"«Прослежу, чтобы фики хватило на всех.»"
 EP_Nessan_80,EP,PC,CHOICE,«<b>ДА</b>.»
 EP_Nessan_81,EP,PC,CHOICE,«Звучит заманчиво.»
-EP_Nessan_82,EP,PC,CHOICE,(Кивни.)
+EP_Nessan_82,EP,PC,CHOICE,(Кивнуть.)
 EP_Nessan_83,EP,Nessan,LINE,«Обычно мы обсуждаем проявления Праймла и способы защитить городские парки и районы Подгородья от разрастания — и всё в таком духе.»
 EP_Nessan_84,EP,Nessan,LINE,"«Думаю, им будет интересно узнать о чайной. Некоторые опасались, что беда там связана с Праймлом или стихиями.»"
 EP_Nessan_85,EP,Nessan,LINE,"«Буду рада тебя там видеть, Жрец.»"
@@ -24915,7 +24915,7 @@ EP_Nessan_168,EP,PC,CHOICE,«Ничего. Главное — добыча.»
 EP_Nessan_169,EP,Nessan,LINE,«Конечно.»
 EP_Nessan_170,EP,PC,CHOICE,«Я отказываюсь это принимать.»
 EP_Nessan_171,EP,OBJ,LINE,Ветви медленно тянутся к тебе.
-EP_Nessan_172,EP,PC,CHOICE,(Пожми плечами.)
+EP_Nessan_172,EP,PC,CHOICE,(Пожать плечами.)
 EP_Nessan_173,EP,Nessan,LINE,Она наклоняется к тебе и шепчет: «Я его успокою. Прости.»
 EP_Nessan_174,EP,PC,CHOICE,"«Да. Но всё-таки, что у тебя с этим деревом?»"
 EP_Nessan_175,EP,Nessan,LINE,"«Ладно… Ладно, признаю.»"
@@ -24967,7 +24967,7 @@ EP_Olzis_29,EP,PC,CHOICE,«Ничего это не значит.»
 EP_Olzis_30,EP,Olzis,LINE,"«Конечно, не значит.»"
 EP_Olzis_31,EP,PC,CHOICE,«Да. Судьба на моей стороне.»
 EP_Olzis_32,EP,Olzis,LINE,«Если это помогает.»
-EP_Olzis_33,EP,PC,CHOICE,(Пожми плечами.)
+EP_Olzis_33,EP,PC,CHOICE,(Пожать плечами.)
 EP_Olzis_34,EP,Olzis,LINE,«Хм.»
 EP_Olzis_35,EP,Olzis,LINE,"«Кстати, это напомнило мне кое-что. Видишь ли…»"
 EP_Olzis_36,EP,Olzis,LINE,"«Я ведь не рассказывала тебе о другом человеке, которому удалось пройти через Врата тысячелетия.»"
@@ -25276,7 +25276,7 @@ EP_Rix_Lisa_36,EP,Lisa,LINE,«Хм…»
 EP_Rix_Lisa_37,EP,Lisa,LINE,"«Желаю узнать больше, Жрец.»"
 EP_Rix_Lisa_38,EP,PC,CHOICE,"«Может, и расскажу.»"
 EP_Rix_Lisa_39,EP,PC,CHOICE,"«Ставлю на то, что да.»"
-EP_Rix_Lisa_40,EP,PC,CHOICE,«Не могу об этом говорить.» (Пожми плечами.)
+EP_Rix_Lisa_40,EP,PC,CHOICE,«Не могу об этом говорить.» (Пожать плечами.)
 EP_Rix_Lisa_41,EP,Rix,LINE,"«Ой, ну ты и дразнишь!»"
 EP_Rix_Lisa_42,EP,Lisa,LINE,Хаг гогочет.
 EP_Rix_Lisa_43,EP,Lisa,LINE,«Так загадочно.»
@@ -25311,7 +25311,7 @@ EP_Rix_Lisa_71,EP,Rix,LINE,"«Наша хаг-фрилансерша скоро,
 EP_Rix_Lisa_72,EP,PC,CHOICE,"«Может, и умно. С точки зрения налогов.»"
 EP_Rix_Lisa_73,EP,PC,CHOICE,«Не разрастайся. Держи дело небольшим и гибким. Так меньше рисков.»
 EP_Rix_Lisa_74,EP,PC,CHOICE,«Всегда учреждай корпорацию. Только так можно расти как следует.»
-EP_Rix_Lisa_75,EP,PC,CHOICE,(Пожми плечами.)
+EP_Rix_Lisa_75,EP,PC,CHOICE,(Пожать плечами.)
 EP_Rix_Lisa_76,EP,Lisa,LINE,«Придётся посоветоваться со Струнами. Но я подумаю.»
 EP_Rix_Lisa_77,EP,Rix,LINE,"«Думаю, выборы приведут к хорошему результату. А если нет, то хотя бы всё встряхнут.»"
 EP_Rix_Lisa_78,EP,Rix,LINE,«А встряска всегда выгодна. Если всё правильно устроить.»
@@ -25503,7 +25503,7 @@ EP_Rollo_Arn_99,EP,cha,LINE,Видишь?
 EP_Rollo_Arn_100,EP,Rollo,LINE,«Разве такого слова ещё нет?»
 EP_Rollo_Arn_101,EP,Rollo,LINE,"«Может, и нет. Не уверен.»"
 EP_Rollo_Arn_102,EP,Rollo,LINE,"«Но, э-э…»"
-EP_Rollo_Arn_103,EP,PC,CHOICE,(Пожимает плечами.)
+EP_Rollo_Arn_103,EP,PC,CHOICE,(Пожать плечами.)
 EP_Rollo_Arn_104,EP,Rollo,LINE,«Я подумаю.»
 EP_Rollo_Arn_105,EP,Arn,LINE,«Я тоже.»
 EP_Rollo_Arn_106,EP,Rollo,LINE,"Он на миг хмурится и говорит: «Мы, э-э… пока ничего не слышали от нашего <i>связного</i>. Я немного волнуюсь. Надеюсь, он не узнает, что мы к этому причастны.»"
@@ -25773,7 +25773,7 @@ EP_Seagull_35,EP,Snell,LINE,"«Лучше не обращай на это вни
 EP_Seagull_36,EP,OBJ,LINE,"Птица смотрит на тебя и издаёт громкий, жуткий крик."
 EP_Seagull_37,EP,PC,CHOICE,«Звучит хорошо?»
 EP_Seagull_38,EP,PC,CHOICE,«Я… не принимаю?»
-EP_Seagull_39,EP,PC,CHOICE,(Пожимает плечами.)
+EP_Seagull_39,EP,PC,CHOICE,(Пожать плечами.)
 EP_Seagull_40,EP,PC,CHOICE,"Может, применить «Говорить с живот…"
 EP_Seagull_41,EP,OBJ,LINE,"Ты не успеваешь даже применить «Говорить с животными», как птица начинает взлетать."
 EP_Seagull_42,EP,OBJ,LINE,"Ты не успеваешь ничего сделать, как птица начинает взлетать."
@@ -27042,7 +27042,7 @@ EP_Snurre_115,EP,Isk,LINE,"«Увлекательно узнавать о раз
 EP_Snurre_116,EP,Snurre,LINE,"«Я записываю всё это, чтобы ты знал.»"
 EP_Snurre_117,EP,Snurre,LINE,"«И я с радостью соберу как можно больше материалов для исследований — если у тебя найдётся что-нибудь, что можно изучить, хоть в памяти, хоть в физическом виде.»"
 EP_Snurre_118,EP,Isk,LINE,"«Конечно, можно. Как только я приведу лабораторию в порядок…»"
-EP_Snurre_119,EP,Snell,LINE,«Хе. Рыбак рыбака.»
+EP_Snurre_119,EP,Snell,LINE,«Хе. Птицы одного полёта.»
 EP_Snurre_120,EP,int,LINE,Поговорка?
 EP_Snurre_121,EP,int,LINE,Поговорка.
 EP_Snurre_122,EP,wis,LINE,Не называй его так!
@@ -27111,7 +27111,7 @@ EP_Thal_39,EP,Thal,LINE,«Ужин той ночью был что надо.»
 EP_Thal_40,EP,PC,CHOICE,«Молодец.»
 EP_Thal_41,EP,PC,CHOICE,«Завидую.»
 EP_Thal_42,EP,PC,CHOICE,"«Ты что, хвастаешься?»"
-EP_Thal_43,EP,Thal,LINE,"«Полагаю, когда ты вытащил ту скалу, то и привлёк его.»"
+EP_Thal_43,EP,Thal,LINE,"«Думаю, ты и приманил её, когда вытащил тот камень.»"
 EP_Thal_44,EP,Thal,LINE,"«Что-то мне подсказывает, что так и было. Спасибо тебе.»"
 EP_Thal_45,EP,Thal,LINE,"«И спасибо, что помог мне отпереть дверь в квартиру на днях.»"
 EP_Thal_46,EP,Thal,LINE,"«Похоже, ты творишь немало добра в Толстаде. Я это запомню.»"
@@ -27242,7 +27242,7 @@ EP_Viira_101,EP,PC,CHOICE,"«Что ж, скверно. Если узнаю чт
 EP_Viira_102,EP,Viira,LINE,"«Спасибо, Жрец.»"
 EP_Viira_103,EP,PC,CHOICE,«Жаль.»
 EP_Viira_104,EP,Viira,LINE,«Да. Это так.»
-EP_Viira_105,EP,PC,CHOICE,(Пожимает плечами.)
+EP_Viira_105,EP,PC,CHOICE,(Пожать плечами.)
 EP_Viira_106,EP,Viira,LINE,Она прищуривается.
 EP_Viira_107,EP,Viira,LINE,«Ну ладно. Так или иначе.»
 EP_Viira_108,EP,Viira,LINE,Она глубоко вдыхает.
@@ -27321,7 +27321,7 @@ EP_Viira_180,EP,Viira,LINE,"«Ну, спасибо! Точно была.»"
 EP_Viira_181,EP,PC,CHOICE,(Только кивнуть.)
 EP_Viira_182,EP,Viira,LINE,"«Могу сказать: посол уже прислал смягчённый список требований по АЭФА. Список всё ещё не блестящий, но с ним хотя бы можно работать.»"
 EP_Viira_183,EP,PC,CHOICE,«Хорошо. Продолжай сотрудничать с Золотой Ордой. Из этого выйдет толк.»
-EP_Viira_184,EP,Viira,LINE,"«Да, согласен. С ними трудно иметь дело, но ресурсов у них не занимать, а за последнее десятилетие они создали настоящую торговую империю.»"
+EP_Viira_184,EP,Viira,LINE,"«Да, согласна. С ними трудно иметь дело, но ресурсов у них не занимать, а за последнее десятилетие они создали настоящую торговую империю.»"
 EP_Viira_185,EP,Viira,LINE,"«Нынешние торговые соглашения приносят нам немало денег. Если они не будут слишком часто переходить границы, мы, скорее всего, ещё долго продолжим сотрудничество.»"
 EP_Viira_186,EP,Viira,LINE,Она лукаво усмехается.
 EP_Viira_187,EP,PC,CHOICE,"«Тебе стоит прекратить с ними сотрудничать. Они — захватчики из другого мира и уничтожили бы фристрайдерство, представься им такая возможность.»"
@@ -27475,7 +27475,7 @@ EP_Visken_93,EP,PC,CHOICE,"«Хотя для волшебника они, нав
 EP_Visken_94,EP,Visken,LINE,"«Если ты так говоришь, Жрец.»"
 EP_Visken_95,EP,PC,CHOICE,"«Вероятно, да.»"
 EP_Visken_96,EP,Visken,LINE,"«Тогда ты удивляешь меня ещё больше, чем я думал.»"
-EP_Visken_97,EP,PC,CHOICE,(Кивает.)
+EP_Visken_97,EP,PC,CHOICE,(Кивнуть.)
 Ettir_Companion_1,Ettir,Ettir,LINE,Ты подходишь к ангелу.
 Ettir_Companion_2,Ettir,Ettir,LINE,"«В чём дело, Жрец?»"
 Ettir_Companion_3,Ettir,PC,CHOICE,«Сколько раз ты бывал здесь?»
@@ -27717,7 +27717,7 @@ GG_Miska_6,GG,PC,CHOICE,«Я искал Снелла. Мне очень один
 GG_Miska_7,GG,Miska,LINE,"«Ну, он прямо здесь. Так что иди и поговори с ним.»"
 GG_Miska_8,GG,PC,CHOICE,«Я только что проснулся.»
 GG_Miska_9,GG,Miska,LINE,«Меня это не волнует.»
-GG_Miska_10,GG,PC,CHOICE,(Пожимает плечами.)
+GG_Miska_10,GG,PC,CHOICE,(Пожать плечами.)
 GG_Miska_11,GG,Snell,LINE,"«Я <i>предполагал</i>, что мы собираемся поспать до утра.»"
 GG_Miska_12,GG,Miska,LINE,"«<i>Просто делай свою работу, Жрец</i>», — шипит она с деревянного трона."
 GG_Miska_13,GG,Miska,LINE,«И иди отдохни.»
@@ -29001,7 +29001,7 @@ GG_Miska_1255,GG,PC,CHOICE,«Ты зарегистрирован в Податн
 GG_Miska_1256,GG,Miska,LINE,«Разумеется! За кого ты меня принимаешь — за какого-нибудь мелкого мошенника?»
 GG_Miska_1257,GG,Miska,LINE,«Мы зарегистрированы как племенная организация.»
 GG_Miska_1258,GG,Miska,LINE,«На особых условиях.»
-GG_Miska_1259,GG,PC,CHOICE,«Почему оно называется Племя Моста на полпути?»
+GG_Miska_1259,GG,PC,CHOICE,«Почему оно называется „Племя Моста на полпути“?»
 GG_Miska_1260,GG,Miska,LINE,Она глубоко вздыхает. «Разве не очевидно?»
 GG_Miska_1261,GG,Miska,LINE,«Мой народ живёт в тоннелях Толстада уже пять поколений.»
 GG_Miska_1262,GG,int,LINE,Пять <i>гоблинских</i> поколений — примерно пятьдесят лет.
@@ -29352,7 +29352,7 @@ GG_Nessan_116,GG,Nessan,LINE,«Но не… не торопись.»
 GG_Nessan_117,GG,PC,CHOICE,(Подумай об этом.)
 GG_Nessan_118,GG,dex,LINE,"Если думать только о себе, ты, наверное, ещё долго протянешь."
 GG_Nessan_119,GG,con,LINE,Не на себе.
-GG_Nessan_120,GG,con,LINE,Эльф говорит о целом мире. Сколько ещё продержится ваш образ жизни?
+GG_Nessan_120,GG,con,LINE,Эльфийка говорит о целом мире. Сколько ещё продержится ваш образ жизни?
 GG_Nessan_121,GG,dex,LINE,Да кому вообще есть до этого дело?
 GG_Nessan_122,GG,dex,LINE,"Если ресурсы кончатся, отправишься в другое место и заберёшь их там. Вот и всё."
 GG_Nessan_123,GG,wis,LINE,Единственный справедливый путь — жить в равновесии с первородными силами этой земли.
@@ -29521,7 +29521,7 @@ GG_Nessan_277_IskStringInfo,GG,PC,CHOICE,Иск рассказал тебе о �
 GG_Nessan_277_Ledger_Druid_Insight,GG,PC,CHOICE,<b>Архивные знания.</b>
 GG_Nessan_278,GG,PC,CHOICE,«Вот и всё. Пока.»
 GG_Nessan_279,GG,Nessan,LINE,"«О, я- я понимаю.»"
-GG_Nessan_280,GG,con,LINE,Её улыбка становится шире. У тебя урчит в животе.
+GG_Nessan_280,GG,con,LINE,Её улыбка становится шире. У тебя внутри что-то шевелится.
 GG_Nessan_281,GG,Nessan,LINE,"«Насколько ты знаком со сложными взаимодействиями между планами, человек?»"
 GG_Nessan_282,GG,int,LINE,"Твои заклинания позволяют тебе направлять рассечённые планы на уровне, недоступном другим смертным."
 GG_Nessan_283,GG,wis,LINE,Она собирается рассказать тебе о Древе Мира.
@@ -30700,7 +30700,7 @@ GT_Ettir_102,GT,con,LINE,"И некоторые нужные тоже — нап
 GT_Ettir_103,GT,con,LINE,Затем ты сосредоточиваешься на цели.
 GT_Ettir_104,GT,con,LINE,<shake>Речь</shake>.
 GT_Ettir_105,GT,PC,CHOICE,Расскажи мне об Урте.
-GT_Ettir_106,GT,con,LINE,Ты стискиваешь зубы.
+GT_Ettir_106,GT,con,LINE,Ты напрягаешься.
 GT_Ettir_107,GT,con,LINE,От присутствия ангела тебя начинает трясти.
 GT_Ettir_108,GT,con,LINE,Тело не слушается.
 GT_Ettir_109,GT,con,LINE,Тело не выдерживает её <shake>невыносимой</shake> ауры божественности.
@@ -32917,8 +32917,8 @@ JC_Ettir_7,JC,PC,CHOICE,"«Да, всё хорошо. Спасибо, что с�
 JC_Ettir_8,JC,Ettir,LINE,"«Разумеется. Я здесь, чтобы поддержать тебя и твоё дело»."
 JC_Ettir_9,JC,PC,CHOICE,"«А также поддержать <i>меня</i>, верно?»"
 JC_Ettir_10,JC,Ettir,LINE,"«Да, это часть дела.»"
-JC_Ettir_11,JC,PC,CHOICE,(Подними ей большой палец.)
-JC_Ettir_12,JC,PC,CHOICE,(Подними ей большой палец.)
+JC_Ettir_11,JC,PC,CHOICE,(Показать ей большой палец.)
+JC_Ettir_12,JC,PC,CHOICE,(Показать ей большой палец.)
 JC_Ettir_13,JC,Ettir,LINE,"Она медленно поднимает большой палец, отвечая тебе тем же."
 JC_Ettir_14,JC,PC,CHOICE,«Надо спросить: что там с тобой случилось?»
 JC_Ettir_15,JC,Ettir,LINE,"«Аберрации, Жрец.»"
@@ -32956,7 +32956,7 @@ JC_Ettir_46,JC,wis,LINE,Она знает твою слабость.
 JC_Ettir_47,JC,str,LINE,"УРТ, БЛАГОСЛОВИ ЭТУ ЖЕНЩИНУ!"
 JC_Ettir_48,JC,cha,LINE,ДАЙ ЕЙ ОТПОР!
 JC_Ettir_49,JC,cha,LINE,"Жаль, но ты попал."
-JC_Ettir_50,JC,PC,CHOICE,«Я просто тебя донимаю. Не обращай внимания». (Сменить тему.)
+JC_Ettir_50,JC,PC,CHOICE,«Я просто тебя донимаю. Не обращай внимания.» (Сменить тему.)
 JC_Ettir_51,JC,Ettir,LINE,"«Хм. Что ж, пусть.»"
 JC_Ettir_52,JC,PC,CHOICE,"«Это называется флирт, Эттир.»"
 JC_Ettir_53,JC,PC,CHOICE,«Я…» (Продолжить.)
@@ -34293,7 +34293,7 @@ JC_Gorm_1250,JC,dex,LINE,"Ты ведь не всерьёз, правда?"
 JC_Gorm_1251,JC,dex,LINE,"Ты просто делаешь вид, что всё под контролем?"
 JC_Gorm_1252,JC,PC,CHOICE,(Шепни ему.) «Спокойно. Я его обрабатываю.»
 JC_Gorm_1253,JC,Snell,LINE,Он тихо шипит в ответ: «Присоединившись к <i>чёртовой резне</i>?»
-JC_Gorm_1254,JC,PC,CHOICE,(Пожми плечами.)
+JC_Gorm_1254,JC,PC,CHOICE,(Пожать плечами.)
 JC_Gorm_1255,JC,Snell,LINE,«<i>Господи</i>.»
 JC_Gorm_1256,JC,PC,CHOICE,«Я справлюсь. Доверься мне.»
 JC_Gorm_1257,JC,Snell,LINE,«Конечно. Почему нет.»
@@ -35686,7 +35686,7 @@ JC_Urth_163,JC,Urth,LINE,"«Скорее всего, нет. Но на всяк�
 JC_Urth_164,JC,PC,CHOICE,«Конечно.»
 JC_Urth_165,JC,PC,CHOICE,«Если вспомню. Конечно.»
 JC_Urth_166,JC,Urth,LINE,Твой бог смеётся.
-JC_Urth_167,JC,PC,CHOICE,(Кивни.)
+JC_Urth_167,JC,PC,CHOICE,(Кивнуть.)
 JC_Urth_168,JC,Urth,LINE,«Скажи ему…»
 JC_Urth_169,JC,Urth,LINE,"«Скажи ему, что он <i>жалкий муравьишка</i>. И обними за меня.»"
 JC_Urth_170,JC,Urth,LINE,Твой бог улыбается.
@@ -35729,7 +35729,7 @@ JC_Urth_206,JC,wis,LINE,Уход Тола. Национальный праздн
 JC_Urth_207,JC,Urth,LINE,«Брат надеялся найти разгадку Джора в Пустошах.»
 JC_Urth_208,JC,Urth,LINE,"«После того как он пересёк Долину Лютого Холода — позже я переименовал её в Толский перевал, — мои послания перестали до него доходить.»"
 JC_Urth_209,JC,cha,LINE,"Ну да, отличное переименование."
-JC_Urth_210,JC,Urth,LINE,"«В последнем послании он написал: <i>Не бойся, брат. Я всегда нахожу дорогу домой</i>.»"
+JC_Urth_210,JC,Urth,LINE,"«Вот как он закончил своё последнее послание: <i>Не бойся, брат. Я всегда нахожу дорогу домой</i>.»"
 JC_Urth_211,JC,Urth,LINE,«Поэтому я всё ещё надеюсь.»
 JC_Urth_212,JC,PC,CHOICE,«Ты… <i>видишь</i> отсюда Норвик?»
 JC_Urth_213,JC,Urth,LINE,«В какой-то мере — да».
@@ -35930,7 +35930,7 @@ JC_Urth_407,JC,Urth,LINE,«Но…»
 JC_Urth_408,JC,Urth,LINE,Он бросает взгляд в сторону Эттир.
 JC_Urth_409,JC,Urth,LINE,«Мой отец любил поговорки. Однажды он сказал мне…»
 JC_Urth_410,JC,Urth,LINE,«<i>Тебе</i> нужно лишь стать лучшей версией <i>себя</i>. А об остальном позаботится деревня».
-JC_Urth_411,JC,PC,CHOICE,(Кивни.)
+JC_Urth_411,JC,PC,CHOICE,(Кивнуть.)
 JC_Urth_412,JC,Urth,LINE,"«Наверное, он вычитал это в какой-нибудь книжке»."
 JC_Urth_413,JC,PC,CHOICE,«Что значит красный глаз?»
 JC_Urth_414,JC,Urth,LINE,"«Ты имеешь в виду тот символ, которым мы пользовались?»"
@@ -36688,7 +36688,7 @@ JC_Urth_1165,JC,Urth,LINE,Твой бог внимательно выслуши�
 JC_Urth_1166,JC,Urth,LINE,«Хм. Это цитата из книги?»
 JC_Urth_1167,JC,PC,CHOICE,«Нет. Это моя собственная мысль».
 JC_Urth_1168,JC,PC,CHOICE,"«Уверен, я где-то её украл»."
-JC_Urth_1169,JC,PC,CHOICE,(Пожми плечами.)
+JC_Urth_1169,JC,PC,CHOICE,(Пожать плечами.)
 JC_Urth_1170,JC,Urth,LINE,Он коротко усмехается.
 JC_Urth_1171,JC,Urth,LINE,"«Что ж, злые люди тоже немало чего сжигают»."
 JC_Urth_1172,JC,Urth,LINE,"«Так что, может, нам стоит стремиться к миру, где поменьше хвороста и масла»."
@@ -37054,7 +37054,7 @@ JC_Urth_1531,JC,PC,CHOICE,"«Не спрашивай. Я не математик
 JC_Urth_1532,JC,Snell,LINE,"«Точно, точно. Всё забываю», — бормочет он и выглядит так, будто его тоже сейчас вырвет."
 JC_Urth_1533,JC,PC,CHOICE,"«Эзотерические путешествия крайне нестабильны. Нам повезло, что нас не выбросило в Каргамеш». (Прижимай забрало к земле, пока говоришь.)"
 JC_Urth_1534,JC,Snell,LINE,"«Повезло нам», — бормочет он и выглядит так, будто его тоже сейчас вырвет."
-JC_Urth_1535,JC,Snell,LINE,"«Значит, нас не было… о боги, <i>целую вечность</i>!»"
+JC_Urth_1535,JC,Snell,LINE,"«Значит, нас не было… о боги, <i>целую ВЕЧНОСТЬ</i>!»"
 JC_Urth_1536,JC,Snell,LINE,Гоблин оглядывает улицу в день выборов.
 JC_Urth_1537,JC,Snell,LINE,Он вдыхает свежий воздух и опускает плечи.
 JC_Urth_1538,JC,wis,LINE,Всё хорошо. Больше ничего не случится.
@@ -38679,7 +38679,7 @@ LP_Lisa_16,LP,Lisa,LINE,«Очевидно.»
 LP_Lisa_17,LP,PC,CHOICE,«Извини. Я не делаю одолжений — я вне политики.»
 LP_Lisa_18,LP,Lisa,LINE,«Это… безумие.»
 LP_Lisa_19,LP,PC,CHOICE,"«Безумно практично, да». "
-LP_Lisa_20,LP,PC,CHOICE,(Пожми плечами.)
+LP_Lisa_20,LP,PC,CHOICE,(Пожать плечами.)
 LP_Lisa_21,LP,Lisa,LINE,«Мне нравится!»
 LP_Lisa_22,LP,PC,CHOICE,«Ну…»
 LP_Lisa_23,LP,Lisa,LINE,На лице у неё растерянное выражение.
@@ -39203,7 +39203,7 @@ LP_Lisa_540,LP,wis,LINE,Хотя не совсем уж бескорыстная
 LP_Lisa_541,LP,Lisa,LINE,"«И ты можешь получить такое, если будешь паинькой, малыш», — говорит она и подмигивает Снеллу."
 LP_Lisa_542,LP,Snell,LINE,"«Нет, спасибо, я в порядке. Но не терпится узнать, что предскажет жрецу его „судьба“». "
 LP_Lisa_543,LP,Lisa,LINE,«Мне тоже любопытно».
-LP_Lisa_544,LP,int,LINE,Карга? Бесплатно гадает?
+LP_Lisa_544,LP,int,LINE,Хаг? Бесплатно гадает?
 LP_Lisa_545,LP,int,LINE,И во что же ты ввязался?
 LP_Lisa_546,LP,PC,CHOICE,"«Это очень любезно с твоей стороны, я…»"
 LP_Lisa_547,LP,PC,CHOICE,"«Ой. Ну, не уверен, что…»"
@@ -39234,7 +39234,7 @@ LP_Lisa_571,LP,PC,CHOICE,«Понятия не имею.»
 LP_Lisa_572,LP,Lisa,LINE,«Не переживай. Тут всё довольно просто».
 LP_Lisa_573,LP,PC,CHOICE,«Ладно».
 LP_Lisa_574,LP,Lisa,LINE,«Отлично!»
-LP_Lisa_575,LP,PC,CHOICE,(Пожми плечами.)
+LP_Lisa_575,LP,PC,CHOICE,(Пожать плечами.)
 LP_Lisa_576,LP,Lisa,LINE,Она подбрасывает в воздух мерцающий порошок. В его свете проступают несколько Струн.
 LP_Lisa_577,LP,wis,LINE,"Похоже, это и правда Струны."
 LP_Lisa_578,LP,dex,LINE,"Мерцающие точки, разбросанные повсюду…"
@@ -39310,7 +39310,7 @@ LP_Lisa_647,LP,Snell,LINE,«Ты <b>до сих пор</b> не решил?»
 LP_Lisa_648,LP,Lisa,LINE,Лиза закрывает глаза и касается Струн в воздухе. Они гаснут от её прикосновения.
 LP_Lisa_649,LP,Lisa,LINE,«<i>Чьё же знамя выберешь ты?</i>»
 LP_Lisa_650,LP,Lisa,LINE,«<i>Корабли вдали иль кузня под землёй? Кого наполнит золотом казна?</i>»
-LP_Lisa_651,LP,Lisa,LINE,"«<i>Иль свято чтишь завет, хранящий древний чин, обряды и клятвы предков?</i>»"
+LP_Lisa_651,LP,Lisa,LINE,"«<i>Иль внемлешь ты священному завету тех, кто хранит твои древние обряды и клятвы?</i>»"
 LP_Lisa_652,LP,Lisa,LINE,"«<i>А может, выберешь того, кто незаметен: крестьянина или мечту мага?</i>»"
 LP_Lisa_653,LP,Lisa,LINE,"«<i>Иль промолчишь, позволив хаосу царить, и не отдашь судьбе свой голос?</i>»"
 LP_Lisa_654,LP,Lisa,LINE,«<i>Твой выбор запоздал — и всё же знай: реальность за пределом бюллетеня…</i>»
@@ -39856,7 +39856,7 @@ LP_Lisa_1180,LP,Lisa,LINE,"«В тоннелях Толстада таких н�
 LP_Lisa_1181,LP,PC,CHOICE,"«Я уже там был. Тропа Подбережья, да?»"
 LP_Lisa_1182,LP,Lisa,LINE,«О!»
 LP_Lisa_1183,LP,Lisa,LINE,"«Полно сюрпризов, Жрец. Конечно, ты уже там бывал!»"
-LP_Lisa_1184,LP,PC,CHOICE,(Кивает.)
+LP_Lisa_1184,LP,PC,CHOICE,(Кивнуть.)
 LP_Lisa_1185,LP,Lisa,LINE,«Удачи.»
 LP_Lisa_1186,LP,Lisa,LINE,Она хохочет.
 LP_Lisa_1187,LP,PC,CHOICE,"«Погоди, разве это не задание?»"
@@ -40036,7 +40036,7 @@ LP_Lisa_1360,LP,Lisa,LINE,«Давно уже.»
 LP_Lisa_1361,LP,PC,CHOICE,«Битва при Тазене?»
 LP_Lisa_1362,LP,Lisa,LINE,"«Ну, ты знаешь. Самая смертоносная битва со времён, возможно, Войны врат?»"
 LP_Lisa_1363,LP,PC,CHOICE,«А. Эта.»
-LP_Lisa_1364,LP,PC,CHOICE,(Пожимает плечами.)
+LP_Lisa_1364,LP,PC,CHOICE,(Пожать плечами.)
 LP_Lisa_1365,LP,PC,CHOICE,"«Да, конечно. Слышал о ней. По слухам.»"
 LP_Lisa_1366,LP,PC,CHOICE,«Понятно.»
 LP_Lisa_1367,LP,Lisa,LINE,"«В путешествиях Танцор лежит у меня в кармане, размером с желудь. Очень удобно.»"
@@ -40087,8 +40087,8 @@ LP_Lisa_1411,LP,Smarter,LINE,«Что случилось?!»
 LP_Lisa_1412,LP,Snell,LINE,"«Всё в порядке, Умнее. Теперь ты свободен.»"
 LP_Lisa_1413,LP,wis,LINE,Твой обычно отзывчивый спутник произносит это без малейшего энтузиазма.
 LP_Lisa_1414,LP,PC,CHOICE,"«Эй, Умнее, мы—»"
-LP_Lisa_1415,LP,PC,CHOICE,«Всё это просто большое —»
-LP_Lisa_1416,LP,PC,CHOICE,"«Думаю, тебе стоит извини…»"
+LP_Lisa_1415,LP,PC,CHOICE,«Всё это просто большое—»
+LP_Lisa_1416,LP,PC,CHOICE,"«Думаю, тебе стоит извини—»"
 LP_Lisa_1417,LP,Smarter,LINE,Внезапно гоблин кричит.
 LP_Lisa_1418,LP,Smarter,LINE,"Указывая на Лизу, он издаёт протяжный вой; в его глазах — первобытный ужас."
 LP_Lisa_1419,LP,Smarter,LINE,«<shake>ХАГ!</shake>»
@@ -40498,7 +40498,7 @@ Meek_Companion_174,Meek,PC,CHOICE,«Я в этом не так уверен.»
 Meek_Companion_175,Meek,Meek,LINE,"«Если господин хочет, чтобы Смиренный ушёл, Смиренный тоже уйти.»"
 Meek_Companion_176,Meek,Meek,LINE,«Смиренный сделает что угодно!»
 Meek_Companion_177,Meek,int,LINE,Очень хороший фамильяр.
-Meek_Companion_178,Meek,Meek,LINE,«Смиренный будет лучшим спутником для господина — навсегда!»
+Meek_Companion_178,Meek,Meek,LINE,«Смиренный будет лучшим спутником для господина — лучшим за все времена!»
 Meek_Companion_179,Meek,PC,CHOICE,"«Делай это, приятель.»"
 OP_Chimera_1,OP,OBJ,LINE,Ты подходишь к круглой двери.
 OP_Chimera_2,OP,OBJ,LINE,"К металлу прилип одинокий листок бумаги. На нём грубый рисунок трёх существ: льва, козы и змеи."
@@ -42147,7 +42147,7 @@ OP_Isk_82,OP,wis,LINE,Голос стихает за Дверью.
 OP_Isk_83,OP,Snell,LINE,«Леди? Мы тебя вытащим!»
 OP_Isk_84,OP,cha,LINE,Она и правда задела струны его сердца.
 OP_Isk_85,OP,int,LINE,Струны сердца? Ты никогда не слышал о такой эзотерике.
-OP_Isk_86,OP,OBJ,LINE,"«Прошу, вытащи его. Разорви бумагу. Назови его по имени. Прошу…»"
+OP_Isk_86,OP,OBJ,LINE,"«Прошу, вытащи его. Разорви бумагу. Произнеси его имя. Прошу…»"
 OP_Isk_87,OP,OBJ,LINE,«Спаси мою <i>Иск-Урум</i>.»
 OP_Isk_88,OP,OBJ,LINE,Умоляющий голос умолкает.
 OP_Isk_89,OP,Snell,LINE,«Леди?»
@@ -42432,7 +42432,7 @@ OP_Isk_365,OP,Isk,LINE,«<i>Эй Аскании</i>.»
 OP_Isk_366,OP,Isk,LINE,"«И Тут. Она… пережила невыносимые муки: её душа медленно угасала в этой адской тюрьме. И после всего этого, в конце концов, она…»"
 OP_Isk_367,OP,PC,CHOICE,«Как сказала Эттир. Её последние мысли были только о тебе.»
 OP_Isk_368,OP,PC,CHOICE,«Её последние мысли были о тебе.»
-OP_Isk_369,OP,PC,CHOICE,(Промолчи.)
+OP_Isk_369,OP,PC,CHOICE,(Промолчать.)
 OP_Isk_370,OP,Isk,LINE,Он издаёт протяжный стон. Потом — мучительный вой.
 OP_Isk_371,OP,Isk,LINE,Затем он ревёт; глубокий клокочущий крик сотрясает его блестящую плоть.
 OP_Isk_372,OP,PC,CHOICE,(Смотри на улитку.)
@@ -42729,7 +42729,7 @@ OP_Isk_662,OP,Isk,LINE,«Подожди. Здесь?»
 OP_Isk_663,OP,Isk,LINE,«Ты про Живую Библиотеку Тулинкатлей?»
 OP_Isk_664,OP,PC,CHOICE,«Возможно.»
 OP_Isk_665,OP,PC,CHOICE,"«Не знаю. Это была библиотека, и она разговаривала.»"
-OP_Isk_666,OP,PC,CHOICE,(Пожми плечами.)
+OP_Isk_666,OP,PC,CHOICE,(Пожать плечами.)
 OP_Isk_667,OP,Isk,LINE,"«Тогда она выжила! О, как прекрасно!»"
 OP_Isk_668,OP,Isk,LINE,"«Живая Библиотека — одно из величайших созданий нашей империи! Или, по крайней мере, самое практичное.»"
 OP_Isk_669,OP,PC,CHOICE,«Ты это создал?»
@@ -43833,7 +43833,7 @@ PC_GhostDoor_20,PC,PC,CHOICE,(Проходишь через дверь.)
 PC_GhostDoor_21,PC,con,LINE,Ты ЧУВСТВУЕШЬ…
 PC_GhostDoor_22,PC,con,LINE,…БОЛЬ.
 PC_GhostDoor_23,PC,con,LINE,И пульсирующая СМЕРТЬ отступает от костей и кожи.
-PC_GhostDoor_24,PC,PC,CHOICE,(Оставь дверь в покое.)
+PC_GhostDoor_24,PC,PC,CHOICE,(Оставить дверь в покое.)
 PC_GhostDoor_25,PC,con,LINE,Ты выходишь наружу.
 PC_GhostDoor_26,PC,con,LINE,Дверь закрывается за тобой.
 PC_GhostDoor_27,PC,Snell,LINE,Снелл стоит рядом с тобой и бормочет себе под нос.
@@ -44484,7 +44484,7 @@ Q_Elf_59,Q,cha,LINE,"Ладно, строго говоря, сказка. Ну �
 Q_Elf_60,Q,int,LINE,Империя Иллим всегда внушала тревогу в Аскании.
 Q_Elf_61,Q,int,LINE,"Она была одной из первых богинь, ступивших на землю, и предвестницей Эпохи Божественности."
 Q_Elf_62,Q,int,LINE,Она царствовала в уединении очень долго.
-Q_Elf_63,Q,int,LINE,"В Эпоху тайной магии она превратила свои владения в <i>стену</i> — одну из немногих сил, что сопротивлялись любому диминорианскому влиянию и отражали его."
+Q_Elf_63,Q,int,LINE,"В Эпоху тайной магии её владения служили ей <i>стеной</i>. Её империя была одной из немногих держав, которые противостояли диминорианскому влиянию и ни в чём ему не поддались."
 Q_Elf_64,Q,int,LINE,"У дикого уклада Аскании было много причин. Одна из них — не знавшая упадка и самодостаточная <i>эльфийская</i> империя, жившая в лесу."
 Q_Elf_65,Q,int,LINE,Во время Войны на побережье этот застой начал рушиться: сначала обострилась напряжённость на границах.
 Q_Elf_66,Q,int,LINE,"На востоке им пришлось защищать свои земли, так что они даже не вмешались, когда группа людей-беженцев поселилась в руинах на Побережье, кишевших троллями."
@@ -44500,7 +44500,7 @@ Q_Elf_75,Q,cha,LINE,<i>Из тени она наложила чары на ка�
 Q_Elf_76,Q,cha,LINE,"<i>Их глаза, полные чар и рвения, увидели её облик — сплетение коры и узловатых корней…</i>"
 Q_Elf_77,Q,cha,LINE,"<i>Там, на ступенях, УРТ встретил её — силу Праймла, вставшую перед крепостной стеной. До войны — секунды. До страсти — минуты. Они обменялись словами и взглядами.</i>"
 Q_Elf_78,Q,cha,LINE,"<i>Эльфийская богиня задала лишь один вопрос, прежде чем рассеять чары, наложенные на могучих воинов города:</i>"
-Q_Elf_79,Q,cha,LINE,"<i>Что дозволено тому, кто ищет правое дело?</i>"
+Q_Elf_79,Q,cha,LINE,<i>Всё ли дозволено доброму человеку на пути к цели?</i>
 Q_Elf_80,Q,cha,LINE,<i>На этом заканчивается сказание об ИЛЛИМ ВОССТАНОВИТЕЛЬНИЦЕ.</i>
 Q_Elf_81,Q,cha,LINE,"<i>УРТ сдержал её гнев ради смертных. С тех пор прошло немало лет; эльфийская богиня угасла, но её вопрос всё ещё витает в Дворце, на улицах и на Побережье.</i>"
 Q_Elf_82,Q,cha,LINE,"<i>Если знаешь ответ, держи язык за зубами и не произноси его.</i>"
@@ -46233,7 +46233,7 @@ Q_Youth_223,Q,PC,CHOICE,"Понимаю. Значит, речь о… матем
 Q_Youth_224,Q,wis,LINE,"О математике, экономике и материальных условиях жизни."
 Q_Youth_225,Q,PC,CHOICE,Звучит немного дискриминационно. Разве все не должны быть равны?
 Q_Youth_226,Q,wis,LINE,Мечту об эгалитарном обществе не нужно отбрасывать из-за биологических различий.
-Q_Youth_227,Q,wis,LINE,"Мы можем сгладить иерархии в мире, не стирая его индивидуальность и причуды."
+Q_Youth_227,Q,wis,LINE,"Мы можем надеяться уравнять всех в этом мире, не лишая его своеобразия и причуд."
 Q_Youth_228,Q,wis,LINE,Теперь…
 Q_Youth_229,Q,wis,LINE,Тебе придётся выбрать.
 Q_Youth_230,Q,PC,CHOICE,…Что?
@@ -46692,7 +46692,7 @@ RM_Rollo_299,RM,Rollo,LINE,"«Ладно, чёрт с ним. Что-нибуд�
 RM_Rollo_300,RM,Rollo,LINE,«Но это же <i>отстой</i>».
 RM_Rollo_301,RM,Rollo,LINE,"«Если только…» — он указывает на тебя. — «Если Жрец возьмётся за это дело, мы, конечно, пас»."
 RM_Rollo_302,RM,Rollo,LINE,«Лорд-жрец». Он кивает.
-RM_Rollo_303,RM,cha,LINE,<i>Ролевик.</i>
+RM_Rollo_303,RM,cha,LINE,<i>Ролевик</i>.
 RM_Rollo_304,RM,str,LINE,Им всем нужно пройти подготовку Уртгарда. Каждому до единого.
 RM_Rollo_305,RM,PC,CHOICE,"«Где ты сказал, что лежит договор Фристрайдеров?»"
 RM_Rollo_306,RM,PC,CHOICE,«Я займусь этим. Добуду для вас договор».
@@ -47131,7 +47131,7 @@ RM_Rollo_734,RM,Rollo,LINE,«Ладно. Вы… хотите пойти?»
 RM_Rollo_735,RM,Nisse,LINE,«Я… стану жрецом? Разве это не очень сложно?»
 RM_Rollo_736,RM,PC,CHOICE,«Да. Жрецами становятся только лучшие. Ты должен стараться изо всех сил.»
 RM_Rollo_737,RM,Nisse,LINE,"«Ох, вот это да.»"
-RM_Rollo_738,RM,PC,CHOICE,(Пожми плечами.) «Я смогу».
+RM_Rollo_738,RM,PC,CHOICE,(Пожать плечами.) «Я бы смог.»
 RM_Rollo_739,RM,Nisse,LINE,«Хм. Ладно.»
 RM_Rollo_740,RM,Toli,LINE,«Наверное?»
 RM_Rollo_741,RM,Sten,LINE,«Мне выдадут доспехи. Круто.»
@@ -47306,7 +47306,7 @@ RM_Rollo_909,RM,Modissa,LINE,«Хм.»
 RM_Rollo_910,RM,Modissa,LINE,"«Значит, ты это украл.»"
 RM_Rollo_911,RM,PC,CHOICE,«Да.»
 RM_Rollo_912,RM,PC,CHOICE,"«Не совсем за этим я пришёл, но да»."
-RM_Rollo_913,RM,PC,CHOICE,"«Им не сравниться с тем, сколько богатств они отнимают у рабочего класса, а?» (Подмигни.)"
+RM_Rollo_913,RM,PC,CHOICE,"«По сравнению с тем, сколько они крадут у рабочего класса, это пустяки, а?» (Подмигнуть.)"
 RM_Rollo_914,RM,Modissa,LINE,Она брезгливо смотрит на тебя: так явно ты ей поддакиваешь.
 RM_Rollo_915,RM,Rollo,LINE,"«Теперь документы у нас. Осталось придумать, как предать эти сведения огласке»."
 RM_Rollo_916,RM,Modissa,LINE,"«Погоди. Ты хочешь, чтобы мы напечатали это в „Пении“?!»"
@@ -47650,9 +47650,9 @@ RM_Rollo_1243,RM,str,LINE,Стыдись. Как же тебе должно бы
 RM_Rollo_1244,RM,PC,CHOICE,«Я напишу каждому из вас рекомендацию. Идите служить в Уртгард.»
 RM_Rollo_1245,RM,Rollo,LINE,«Что?»
 RM_Rollo_1246,RM,Nisse,LINE,"Долговязый мальчишка судорожно втягивает воздух. «Да, <i>что</i>?!»"
-RM_Rollo_1247,RM,PC,CHOICE,"«Служи своему городу, Ролло. Изнутри. Так лучше всего добиваться перемен. С моей рекомендацией тебе будет проще попасть туда»."
+RM_Rollo_1247,RM,PC,CHOICE,"«Служи своему городу, Ролло. Изнутри. Так лучше всего добиваться перемен. С моей рекомендацией тебе будет проще попасть туда.»"
 RM_Rollo_1248,RM,PC,CHOICE,«Возьми мою рекомендацию в Уртгард и уходи. Сейчас же.» (Прогнать их.)
-RM_Rollo_1249,RM,PC,CHOICE,«Возьми мою рекомендацию в Уртгард и воспользуйся ею позже. А пока… можешь остаться здесь».
+RM_Rollo_1249,RM,PC,CHOICE,«Возьми мою рекомендацию в Уртгард и воспользуйся ею позже. А пока… можешь остаться здесь.»
 RM_Rollo_1250,RM,Rollo,LINE,«О.»
 RM_Rollo_1251,RM,Rollo,LINE,«Правда?»
 RM_Rollo_1252,RM,wis,LINE,Твоё сердце бьётся.
@@ -48788,7 +48788,7 @@ SH_Modissa_390,SH,Modissa,LINE,"«В общем, обо всём, за что д
 SH_Modissa_391,SH,PC,CHOICE,«Какие авторы тебя вдохновляют?»
 SH_Modissa_392,SH,Modissa,LINE,"Она смеётся. «Сомневаюсь, что ты знаешь хоть одного автора, который мне нравится.»"
 SH_Modissa_393,SH,int,LINE,"Смелые слова от человека, который, похоже, читает только современную дребедень."
-SH_Modissa_394,SH,PC,CHOICE,«Давай.»
+SH_Modissa_394,SH,PC,CHOICE,"«Ну-ка, проверь меня.»"
 SH_Modissa_395,SH,Modissa,LINE,Она одаривает тебя ухмылкой.
 SH_Modissa_396,SH,wis,LINE,Что же ты натворил?
 SH_Modissa_397,SH,Modissa,LINE,"«Мне нравится леди Сейм Куфрин. По-моему, её цикл стихов нужно включить в обязательную программу для каждой девочки в Норвике.»"
@@ -49001,7 +49001,7 @@ SH_Modissa_603,SH,Modissa,LINE,Она подносит газету к его к
 SH_Modissa_604,SH,PC,CHOICE,"«Я попал на склад. Это было непросто, пришлось…»"
 SH_Modissa_605,SH,Alfoz,LINE,"«Вы знаете, как Дворец будет рад увидеть такую статью?»"
 SH_Modissa_606,SH,Alfoz,LINE,«Не заставляйте меня просить Мастеров осудить „Пение“!»
-SH_Modissa_607,SH,Modissa,LINE,«Масте-<i>рам</i>.»
+SH_Modissa_607,SH,Modissa,LINE,«Мастеров <i>и мастериц</i>.»
 SH_Modissa_608,SH,Alfoz,LINE,«<b>Ба</b>!»
 SH_Modissa_609,SH,str,LINE,Вмешайтесь. Так можно будет красиво завершить это поручение.
 SH_Modissa_610,SH,PC,CHOICE,"«Похоже, мне пора вмешаться.»"
@@ -49149,7 +49149,7 @@ SH_Modissa_744,SH,Modissa,LINE,«Хватит пялиться. Если не с
 SH_Modissa_745,SH,str,LINE,"Боги, она невыносима."
 SH_Modissa_746,SH,dex,LINE,Ясно. Просто она очень упрямая.
 SH_Modissa_747,SH,PC,CHOICE,"Мне придётся выбрать, верно?"
-SH_Modissa_748,SH,wis,LINE,"Да, разберёшься."
+SH_Modissa_748,SH,wis,LINE,"Да, придётся."
 SH_Modissa_749,SH,Alfoz,LINE,Альфос складывает руки на груди и упрямо смотрит на вас обоих.
 SH_Modissa_750,SH,Modissa,LINE,Модисса бормочет что-то себе под нос и поправляет форму.
 SH_Modissa_751,SH,wis,LINE,"Ты знаешь, что Модисса права. Тебе нужно бороться с угнетением."
@@ -49275,7 +49275,7 @@ SH_Modissa_860,SH,Modissa,LINE,"«Хотя текст будет трудно ч
 SH_Modissa_861,SH,Modissa,LINE,"«Может, они просто решат, что это ирония.»"
 SH_Modissa_862,SH,Modissa,LINE,Тогда Модисса заливает краску в машину.
 SH_Modissa_863,SH,Modissa,LINE,«Спасибо. Теперь мы успеем донести нашу позицию до последних избирателей перед выборами.»
-SH_Modissa_864,SH,Modissa,LINE,"Она вздыхает. «И прости за весь этот бардак. Вообще-то, мне не за что извиняться. Но…»"
+SH_Modissa_864,SH,Modissa,LINE,Она вздыхает. «И прости за весь этот бардак. Вообще-то мне не стоило бы извиняться. Но…»
 SH_Modissa_865,SH,Modissa,LINE,"Её голос стихает, она смотрит на компоненты в принтере."
 SH_Modissa_866,SH,PC,CHOICE,«Это идеологическая борьба. Не сдавайся.»
 SH_Modissa_867,SH,PC,CHOICE,«Остынь. Никто не любит нытиков.»
@@ -49311,13 +49311,13 @@ SH_Modissa_896,SH,Modissa,LINE,"«Кажется, у мистера Бараба
 SH_Modissa_897,SH,Modissa,LINE,«Поэтому мы могли собираться в чайной только в определённые часы.»
 SH_Modissa_898,SH,Modissa,LINE,«Послушай. Я не замечала ничего подозрительного. Просто…»
 SH_Modissa_899,SH,Modissa,LINE,"«ГВБТ?» — спрашивает она, взглянув на твоего спутника."
-SH_Modissa_900,SH,Modissa,LINE,«Эйч-дубль-вэ-бэ-тэ?»
+SH_Modissa_900,SH,Modissa,LINE,«HWBT?»
 SH_Modissa_901,SH,Modissa,LINE,"«Или Фристрайдеры? Может, у него была какая-нибудь сделка или что-то в этом роде.»"
 SH_Modissa_902,SH,Modissa,LINE,«…Но это только слухи. Больше ничего.»
 SH_Modissa_903,SH,PC,CHOICE,«И больше ничего?»
 SH_Modissa_904,SH,PC,CHOICE,«Что-нибудь ещё?»
 SH_Modissa_905,SH,Modissa,LINE,«Не совсем.»
-SH_Modissa_906,SH,Modissa,LINE,«Он только подавал чай и всё время щёлкал.»
+SH_Modissa_906,SH,Modissa,LINE,«Он только подавал чай да издавал этот щёлкающий звук.»
 SH_Modissa_907,SH,Modissa,LINE,«Альфос может знать больше.»
 SH_Modissa_908,SH,Alfoz,LINE,Дворф с хмурым видом поворачивается к тебе.
 SH_Modissa_909,SH,PC,CHOICE,(Наклониться и прошептать.) «А что насчёт эльфийки?»
@@ -49332,7 +49332,7 @@ SH_Modissa_917,SH,Modissa,LINE,«Не-а.»
 SH_Modissa_918,SH,cha,LINE,"Она что, только что сказала тебе «не-а»?"
 SH_Modissa_919,SH,cha,LINE,«Охренеть.»
 SH_Modissa_920,SH,Modissa,LINE,"Она снова указывает на Альфоса. «Я не стукачка. Он расскажет, что тебе можно знать.»"
-SH_Modissa_921,SH,PC,CHOICE,(Кивает.)
+SH_Modissa_921,SH,PC,CHOICE,(Кивнуть.)
 SH_Modissa_922,SH,PC,CHOICE,«Хорошо.»
 SH_Modissa_923,SH,Modissa,LINE,«Хорошо. Что-нибудь ещё?»
 SH_Modissa_924,SH,Modissa,LINE,Она пристально смотрит на тебя.
@@ -49531,7 +49531,7 @@ SH_Simii_47,SH,PC,CHOICE,«Сделка заключена. Теперь ты м
 SH_Simii_48,SH,Simii,LINE,«Э-э. Хорошо.»
 SH_Simii_49,SH,PC,CHOICE,"«Спасибо, брат!»"
 SH_Simii_50,SH,Simii,LINE,«Да.»
-SH_Simii_51,SH,PC,CHOICE,(Кивает.)
+SH_Simii_51,SH,PC,CHOICE,(Кивнуть.)
 SH_Simii_52,SH,Simii,LINE,Он кивает в ответ.
 SH_Simii_53,SH,PC,CHOICE,«Да.»
 SH_Simii_54,SH,PC,CHOICE,«Хорошо.»
@@ -49671,7 +49671,7 @@ Snell_Companion_75,Snell,Snell,LINE,"«Да и чёрт с ним. Посмот�
 Snell_Companion_76,Snell,PC,CHOICE,«Ты уже бывал так глубоко?»
 Snell_Companion_77,Snell,Snell,LINE,"«Нет. Ну, почти, но нет.»"
 Snell_Companion_78,Snell,Snell,LINE,«Однажды я ходил с разведчиками к нижней границе Подгородья. Но мы и близко не подходили к этим… э-э…»
-Snell_Companion_79,Snell,Snell,LINE,Он кивает в сторону грибов.
+Snell_Companion_79,Snell,Snell,LINE,Он бросает взгляд на грибы.
 Snell_Companion_80,Snell,Snell,LINE,«…к этим более <i>первобытным</i> местам.»
 Snell_Companion_81,Snell,Snell,LINE,«Не просто так. Люди постоянно гибнут в таких местах. Так что не будем задерживаться слишком долго.»
 Snell_Companion_82,Snell,PC,CHOICE,«Гляди-ка. Тайный тоннель.»
@@ -49734,7 +49734,7 @@ Snell_Companion_138,Snell,cha,LINE,Хорошее место. Ты давно т
 Snell_Companion_139,Snell,PC,CHOICE,"«Давно там не был(а). Рад(а) слышать, что у них всё ещё всё хорошо.»"
 Snell_Companion_140,Snell,Snell,LINE,"«О, ты его знаешь?»"
 Snell_Companion_141,Snell,Snell,LINE,"«Ну, полагаю, оно довольно популярное.»"
-Snell_Companion_142,Snell,PC,CHOICE,«Ещё не бывал(а).»
+Snell_Companion_142,Snell,PC,CHOICE,«Пока не доводилось.»
 Snell_Companion_143,Snell,PC,CHOICE,"«Я не пью, Снелл.»"
 Snell_Companion_144,Snell,Snell,LINE,"«Чтобы оценить „Флип“, пить не обязательно.»"
 Snell_Companion_145,Snell,PC,CHOICE,«Звучит интересно.»
@@ -50108,7 +50108,7 @@ Snell_Companion_504,Snell,wis,LINE,Тебе следовало больше за
 Snell_Companion_505,Snell,PC,CHOICE,«Облегчить… борьбу». (Сдержать слёзы.)
 Snell_Companion_506,Snell,Snell,LINE,«Э-э…»
 Snell_Companion_507,Snell,wis,LINE,"Ты чувствуешь, как подступает ЭМОЦИЯ. СОЧУВСТВИЕ. Какой же ты хороший человек, раз всё это чувствуешь."
-Snell_Companion_508,Snell,Snell,LINE,«Жрец. Стой.»
+Snell_Companion_508,Snell,Snell,LINE,«Жрец. Перестань.»
 Snell_Companion_509,Snell,dex,LINE,Послушай гоблина. Не будь тряпкой.
 Snell_Companion_510,Snell,wis,LINE,"Пусть накроет. <i>Давай, расплачься.</i>"
 Snell_Companion_511,Snell,wis,LINE,Лицо скрыто шлемом. Он не увидит. Всё нормально. Выпусти это наружу.
@@ -50465,7 +50465,7 @@ SO_Literature_50,SO,PC,CHOICE,Вот уж действительно ирони�
 SO_Literature_51,SO,int,LINE,Действительно.
 SO_Literature_52,SO,PC,CHOICE,(Убрать книгу.)
 SO_Literature_53,SO,OBJ,LINE,Ты закрываешь её и кладёшь на место.
-SO_Literature_54,SO,PC,CHOICE,(Положи обратно.)
+SO_Literature_54,SO,PC,CHOICE,(Положить обратно.)
 SO_Literature_55,SO,str,LINE,"Тогда, пожалуй, позже."
 SO_Literature_56,SO,con,LINE,Книгу.
 SO_Literature_57,SO,con,LINE,КНИГУ.
@@ -50784,7 +50784,7 @@ SO_Snurre_209,SO,Snurre,LINE,"«Если вкратце, каждый народ
 SO_Snurre_210,SO,Snurre,LINE,"«Хочу проверить, насколько эта теория выдержит проверку на стольких людях.»"
 SO_Snurre_211,SO,Snurre,LINE,Он откашливается и откидывается на спинку кресла.
 SO_Snurre_212,SO,Snurre,LINE,"«Прошу прощения, я заболтался. Давайте к делу. Чего <i>ты</i> хочешь, Жрец?»"
-SO_Snurre_213,SO,Snurre,LINE,Он отмахивается.
+SO_Snurre_213,SO,Snurre,LINE,Он взмахивает рукой перед собой.
 SO_Snurre_214,SO,Snurre,LINE,«<i>Жизнь — это боль</i>. Ну так чего ты хочешь?»
 SO_Snurre_215,SO,PC,CHOICE,«Я нашёл книгу Cividix. Та библиотека оказалась на редкость разговорчивой.»
 SO_Snurre_216,SO,PC,CHOICE,"«На нас напал убийца. Похоже, какой-то культ.»"
@@ -50891,7 +50891,7 @@ SO_Snurre_316,SO,cha,LINE,Вот это по-настоящему запретн
 SO_Snurre_317,SO,Snurre,LINE,"«Может, там ничего особенного, но мне ужасно хочется заполучить этот экземпляр.»"
 SO_Snurre_318,SO,Snurre,LINE,"Он наклоняется и шепчет: «А главное, мне будет приятно представить, как Cividix вертится в какой-нибудь братской могиле в Тазене, узнав, что такой <i>полурослик</i>, как я, продолжает его дело. Хо-хо!»"
 SO_Snurre_319,SO,PC,CHOICE,«Он был против полуросликов?»
-SO_Snurre_320,SO,Snurre,LINE,"«Как и большинство людей его эпохи, он был… скажем так, <i>ставил людей на первое место</i>.»"
+SO_Snurre_320,SO,Snurre,LINE,"«Как и большинство людей его эпохи, он был очень— Скажем так, <i>людей он ставил на первое место</i>.»"
 SO_Snurre_321,SO,PC,CHOICE,"«Понятно. Вы, конечно, странные.»"
 SO_Snurre_322,SO,Snurre,LINE,"«Может, <i>я</i> и странный, но большинство полуросликов до скуки обычные.»"
 SO_Snurre_323,SO,PC,CHOICE,«Хочешь развить его идеи?»
@@ -51007,8 +51007,8 @@ SO_Snurre_432,SO,Snurre,LINE,«Действительно.»
 SO_Snurre_433,SO,PC,CHOICE,«Здорово. Ты очень умён.»
 SO_Snurre_434,SO,Snurre,LINE,"«…Спасибо, Жрец.»"
 SO_Snurre_435,SO,Snurre,LINE,Он прочищает горло.
-SO_Snurre_436,SO,PC,CHOICE,(Продолжать молчать.)
-SO_Snurre_437,SO,PC,CHOICE,(Продолжать молчать.)
+SO_Snurre_436,SO,PC,CHOICE,(Промолчать.)
+SO_Snurre_437,SO,PC,CHOICE,(Промолчать.)
 SO_Snurre_438,SO,Snurre,LINE,"«В основополагающих мифах людей из отдалённых гор Има повторяются мотивы, встречающиеся и в мифах жителей Тростников.»"
 SO_Snurre_439,SO,Snurre,LINE,"«То же и у полуросликов. У бурерождённых из Каргамеша встречаются те же варианты, что и у моего народа в Форднипе, хотя их разделяют не меньше десяти тысяч лет эзотерической эволюции.»"
 SO_Snurre_440,SO,Snurre,LINE,"«Будто за каждым народом стоит свой <i>дух</i> — общее бессознательное сновидение, сплетённое из сопровождающих нас понятий и образов.»"
@@ -51545,7 +51545,7 @@ SO_Snurre_970,SO,PC,CHOICE,«Мне нравится. Не бойся конца
 SO_Snurre_971,SO,Snurre,LINE,"«Да, да. Что-то в этом духе.»"
 SO_Snurre_972,SO,PC,CHOICE,«Нет?»
 SO_Snurre_973,SO,Snurre,LINE,«Привыкай.»
-SO_Snurre_974,SO,Snurre,LINE,«Единственное объективно реальное среди доступных нам в этой жизни ощущений — <shake>БОЛЬ</shake>.»
+SO_Snurre_974,SO,Snurre,LINE,"«Из всех ощущений, доступных нам в этой жизни, объективно реальна лишь <shake>БОЛЬ</shake>.»"
 SO_Snurre_975,SO,Snurre,LINE,"«Считай себя счастливчиком каждую секунду, когда боль отпускает.»"
 SO_Snurre_976,SO,Snurre,LINE,Он наклоняется ближе. «Примерно тридцать семь метров.»
 SO_Snurre_977,SO,Snurre,LINE,"Затем он указывает на пол. «Прямо вниз, в Подгородье.»"
@@ -52173,7 +52173,7 @@ SO_Snurre_1598,SO,PC,CHOICE,«Это нелепо. Зачем они так по
 SO_Snurre_1599,SO,Snurre,LINE,«Вот и я спрашиваю!»
 SO_Snurre_1600,SO,PC,CHOICE,"«Может, они осознали ошибки своего пути?»"
 SO_Snurre_1601,SO,Snurre,LINE,"«Что, желание иметь голос в обществе оказалось ошибкой?»"
-SO_Snurre_1602,SO,PC,CHOICE,(Пожми плечами.) «Не понимаю я женщин.»
+SO_Snurre_1602,SO,PC,CHOICE,(Пожать плечами.) «Не понимаю я женщин.»
 SO_Snurre_1603,SO,Snurre,LINE,"«Ну, двум жирным мужикам вряд ли удастся во всём разобраться. Но это не мешает мне поразмыслить.»"
 SO_Snurre_1604,SO,Snurre,LINE,"«Мне кажется, тут дело может быть в оппортунизме.»"
 SO_Snurre_1605,SO,Snurre,LINE,«Эти женщины после победы в борьбе за право голоса быстро утратили влияние. Вся их активистская повестка исчезла в одночасье.»
@@ -52362,8 +52362,8 @@ SP_GlowstoneLantern_7,SP,int,LINE,"Частый дефект дешёвых фо
 SP_GlowstoneLantern_8,SP,int,LINE,Он сломан. Очевидно же.
 SP_GlowstoneLantern_9,SP,PC,CHOICE,"«Эй, Снелл! Нужна помощь с починкой этой штуки?»"
 SP_GlowstoneLantern_10,SP,Snell,LINE,"«Всё в порядке, Жрец.»"
-SP_GlowstoneLantern_11,SP,cha,LINE,Это… <i>в порядке</i>. В порядке?
-SP_GlowstoneLantern_12,SP,cha,LINE,"Это… в порядке? Да, «всё в порядке»?"
+SP_GlowstoneLantern_11,SP,cha,LINE,Всё… <i>в порядке</i>. Всё в порядке?
+SP_GlowstoneLantern_12,SP,cha,LINE,Значит… ему явно нужна твоя помощь.
 SP_GlowstoneLantern_13,SP,int,LINE,"Гоблин сам не понимает, что для него лучше."
 SP_GlowstoneLantern_14,SP,PC,CHOICE,Почини фонарь.
 SP_GlowstoneLantern_14_SP_GlowstoneFail,SP,PC,CHOICE,Он всё ещё горячий.
@@ -52443,7 +52443,7 @@ SP_Snell_24,SP,Snell,LINE,"«Боги, неужели столько време�
 SP_Snell_25,SP,PC,CHOICE,«Сколько это стоит?»
 SP_Snell_26,SP,Snell,LINE,«Сто в месяц.»
 SP_Snell_27,SP,Snell,LINE,«Недорого. Мне сделали скидку за работу в HWBT.»
-SP_Snell_28,SP,dex,LINE,«Для такой шикарной квартиры — совсем недорого.»
+SP_Snell_28,SP,dex,LINE,Для такой шикарной квартиры — совсем недорого.
 SP_Snell_29,SP,dex,LINE,"<i>Старая леди своих не бросает</i>, да?"
 SP_Snell_30,SP,PC,CHOICE,«Тебе нравится жить здесь?»
 SP_Snell_31,SP,Snell,LINE,«Тут всё в центре. Прямо рядом с Садом.»
@@ -52481,8 +52481,8 @@ SP_Snell_62,SP,Snell,LINE,"«Нет, подожди. Рядом.»"
 SP_Snell_63,SP,Snell,LINE,"«А, вспомнил. Ты живёшь с мамой.»"
 SP_Snell_64,SP,PC,CHOICE,«Я живу со <shake>своей мамой</shake>.»
 SP_Snell_65,SP,Snell,LINE,«…Правда?»
-SP_Snell_66,SP,PC,CHOICE,Тебя передёргивает.
-SP_Snell_67,SP,Snell,LINE,Правда — это свобода. Честь. Добро.
+SP_Snell_66,SP,PC,CHOICE,«Это почётно. Обычай жить всей семьёй под одной крышей идёт на пользу обществу.»
+SP_Snell_67,SP,Snell,LINE,«А ведь верно.»
 SP_Snell_68,SP,PC,CHOICE,«Да?»
 SP_Snell_69,SP,PC,CHOICE,(Уставиться на него.)
 SP_Snell_70,SP,Snell,LINE,«Хм.»
@@ -52512,7 +52512,7 @@ SP_Snell_93,SP,PC,CHOICE,«Да там просто кое-кому не пон�
 SP_Snell_94,SP,Snell,LINE,«С твоими текстами?»
 SP_Snell_95,SP,Snell,LINE,"«Что, с орфографией всё настолько плохо? Ха!»"
 SP_Snell_96,SP,cha,LINE,Забавно.
-SP_Snell_97,SP,int,LINE,Забавно.
+SP_Snell_97,SP,int,LINE,Идиотский комментарий.
 SP_Snell_98,SP,int,LINE,Идиотский комментарий.
 SP_Snell_99,SP,cha,LINE,Орфография. Ха! А ты ведь жрец — заклинания накладываешь.
 SP_Snell_100,SP,con,LINE,<i>Лёгкое отступничество</i>.
@@ -52522,7 +52522,7 @@ SP_Snell_103,SP,Snell,LINE,Он слушает твою тираду с неск
 SP_Snell_104,SP,Snell,LINE,«То есть они могут вот так просто взять и выставить тебя?»
 SP_Snell_105,SP,PC,CHOICE,«Всё это политика Башен.»
 SP_Snell_106,SP,Snell,LINE,"«Похоже, и в обычной политике тоже.»"
-SP_Snell_107,SP,PC,CHOICE,(Пожми плечами.) «Видимо.»
+SP_Snell_107,SP,PC,CHOICE,(Пожать плечами.) «Видимо.»
 SP_Snell_108,SP,PC,CHOICE,"«Кажется, я им не очень нравлюсь.»"
 SP_Snell_109,SP,Snell,LINE,«Это…»
 SP_Snell_110,SP,wis,LINE,Он уже собирался сказать: «Понятно».
@@ -52591,7 +52591,7 @@ SP_Snell_172,SP,Snell,LINE,«Это…»
 SP_Snell_173,SP,Snell,LINE,"«Пожалуй, это одна из самых глупых вещей, что ты когда-либо говорил.»"
 SP_Snell_174,SP,PC,CHOICE,"«Похоже, ты ещё не слышал всего, что я когда-либо говорил.»"
 SP_Snell_175,SP,Snell,LINE,"«К счастью, не слышал.»"
-SP_Snell_176,SP,PC,CHOICE,«Самая глупая вещь <i>пока что</i>.» (Подними палец.)
+SP_Snell_176,SP,PC,CHOICE,«Самая глупая вещь <i>пока что</i>.» (Поднять палец.)
 SP_Snell_177,SP,PC,CHOICE,"«Эй, пошёл ты.»"
 SP_Snell_178,SP,Snell,LINE,«И ты тоже.»
 SP_Snell_179,SP,PC,CHOICE,«Им надо просто стараться усерднее. Преступность — лёгкий путь.»
@@ -52639,7 +52639,7 @@ SP_Snell_220,SP,PC,CHOICE,"«Может, спрашивал, а может, не
 SP_Snell_221,SP,Snell,LINE,«…Уф.»
 SP_Snell_222,SP,Snell,LINE,Он трёт глаза и тяжело вздыхает.
 SP_Snell_223,SP,Snell,LINE,«<i>И почему я трачу дни вот на это</i>?»
-SP_Snell_224,SP,PC,CHOICE,«Квартира хорошая.» (Будь добрее.)
+SP_Snell_224,SP,PC,CHOICE,«Квартира хорошая.» (Быть добрым.)
 SP_Snell_225,SP,PC,CHOICE,"«Тут куда меньше… гоблинского, чем я ожидал.» (Быть не таким добрым.)"
 SP_Snell_226,SP,Snell,LINE,«Да неужели?»
 SP_Snell_227,SP,Snell,LINE,"«Даже не уверен, что хочу спрашивать, что ты имеешь в виду.»"
@@ -52655,7 +52655,7 @@ SP_Snell_236,SP,PC,CHOICE,«В нейтральном смысле. У меня 
 SP_Snell_237,SP,Snell,LINE,"«Не знаю, лучше это или хуже», — бормочет он."
 SP_Snell_238,SP,PC,CHOICE,«В смысле: „удивляешь меня своим цивилизованным поведением“.»
 SP_Snell_239,SP,Snell,LINE,«Спасибо. Ты меня тоже постоянно удивляешь.»
-SP_Snell_240,SP,PC,CHOICE,"«Спасибо, брат.» (Стукнись с ним кулаками.)"
+SP_Snell_240,SP,PC,CHOICE,"«Спасибо, брат.» (Стукнуться с ним кулаками.)"
 SP_Snell_241,SP,Snell,LINE,Он медленно подставляет кулак.
 SP_Snell_242,SP,PC,CHOICE,«Ты в хорошем смысле или в плохом?»
 SP_Snell_243,SP,Snell,LINE,"«Дай мне три-пять секунд подумать, прежде чем отвечать.»"
@@ -53070,11 +53070,11 @@ ST_Notepad_59,ST,OBJ,LINE,"Ты только начинаешь вытаскив
 ST_Notepad_60,ST,dex,LINE,ЧТО?!
 ST_Notepad_61,ST,int,LINE,В твоих руках он медленно превращается в магическую пыль.
 ST_Notepad_62,ST,con,LINE,ПРОКЛЯТИЕ.
-ST_Notepad_63,ST,PC,CHOICE,(Положи его обратно.)
+ST_Notepad_63,ST,PC,CHOICE,(Положить обратно.)
 ST_Notepad_64,ST,OBJ,LINE,Испарение прекращается.
 ST_Notepad_65,ST,PC,CHOICE,(Снова вынь его.)
 ST_Notepad_66,ST,OBJ,LINE,Он снова начинает медленно рассыпаться в пыль.
-ST_Notepad_67,ST,PC,CHOICE,(Положи его обратно.)
+ST_Notepad_67,ST,PC,CHOICE,(Снова положить обратно.)
 ST_Notepad_68,ST,OBJ,LINE,Останавливается.
 ST_Notepad_69,ST,PC,CHOICE,(Снова вынь его.)
 ST_Notepad_70,ST,Snell,LINE,Снелл останавливает твою руку.
@@ -53370,7 +53370,7 @@ ST_PotionBox_136,ST,Snell,LINE,"«Ты в порядке, Жрец?»"
 ST_PotionBox_137,ST,int,LINE,Нет. Так нельзя.
 ST_PotionBox_138,ST,int,LINE,Дурак.
 ST_PotionBox_139,ST,PC,CHOICE,«Что?» (Посмотри на пустую бутылку в своей руке.)
-ST_PotionBox_140,ST,OBJ,LINE,Флакон пуст.
+ST_PotionBox_140,ST,OBJ,LINE,Бутылка совершенно пуста.
 ST_PotionBox_141,ST,OBJ,LINE,На этикетке написано: «Зелье амнезии».
 ST_PotionBox_142,ST,Snell,LINE,«Нам ведь не придётся начинать всё сначала?»
 ST_PotionBox_143,ST,Snell,LINE,"«Только не говори, что придётся. Это было бы ужасно.»"
@@ -53618,7 +53618,7 @@ TE_Counter_79,TE,Snell,LINE,"«Я сделаю вид, что ничего эт�
 TE_Counter_80,TE,PC,CHOICE,Мне обязательно?
 TE_Counter_81,TE,int,LINE,"И правда, не нужно."
 TE_Counter_82,TE,int,LINE,Улики можно найти даже в самых отвратительных местах.
-TE_Counter_83,TE,PC,CHOICE,(Отойди от камеры.)
+TE_Counter_83,TE,PC,CHOICE,(Отойти от камеры.)
 TE_Counter_84,TE,OBJ,LINE,Ты так и делаешь.
 TE_Counter_85,TE,PC,CHOICE,(Осмотри выпускной клапан.)
 TE_Counter_86,TE,OBJ,LINE,В конце находится металлический клапан. Он закрыт.
@@ -53999,7 +53999,7 @@ TE_IronDoor_29,TE,PC,CHOICE,"«Мик, что ты об этом думаешь?
 TE_IronDoor_30,TE,Meek,LINE,«Дверь… очень пострадала.»
 TE_IronDoor_31,TE,Meek,LINE,«Мику жаль дверь. Злая магия так сделала.»
 TE_IronDoor_32,TE,Meek,LINE,"«Хозяин, осторожно. Кто бы это ни сделал… он всё ещё может быть здесь.»"
-TE_IronDoor_33,TE,PC,CHOICE,(Оставь дверь в покое.)
+TE_IronDoor_33,TE,PC,CHOICE,(Оставить дверь в покое.)
 TE_Pinja_1,TE,OBJ,LINE,"Единственное, что не рассыпалось в центральной зале, — эта каменная плита."
 TE_Pinja_2,TE,dex,LINE,"Просто она очень, очень сильно обгорела."
 TE_Pinja_3,TE,wis,LINE,"Стол. Когда-то он был каменным, а теперь обгорел, как и вся чайная."
@@ -54050,7 +54050,7 @@ TE_Pinja_37,TE,Snell,LINE,«На счёт три.»
 TE_Pinja_38,TE,Snell,LINE,«Раз. Два.»
 TE_Pinja_39,TE,Snell,LINE,«Три!»
 TE_Pinja_40,TE,PC,CHOICE,(Переверни стол.)
-TE_Pinja_41,TE,str,LINE,…! Ты сдвигаешь стол с места.
+TE_Pinja_41,TE,str,LINE,…!
 TE_Pinja_42,TE,OBJ,LINE,Ты заглядываешь в тёмный угол чайной.
 TE_Pinja_43,TE,OBJ,LINE,Среди копоти и разбитой плитки ты замечаешь труп.
 TE_Pinja_44,TE,con,LINE,Обстоятельства. Шёпот в трубах.
@@ -54104,7 +54104,7 @@ TE_Pinja_91,TE,Snell,LINE,Гоблин отрывает взгляд от тру
 TE_Pinja_92,TE,wis,LINE,"Он боится, что труп оживёт."
 TE_Pinja_93,TE,str,LINE,Беспокойство вполне понятное.
 TE_Pinja_94,TE,Snell,LINE,«Жрец.»
-TE_Pinja_95,TE,PC,CHOICE,«Никакого.»
+TE_Pinja_95,TE,PC,CHOICE,«Опыт работы с трупами? Никакого.»
 TE_Pinja_96,TE,Snell,LINE,«Отлично. Будем разбираться шаг за шагом.»
 TE_Pinja_97,TE,PC,CHOICE,"«Я уртгардовец, а не работник здравоохранения.»"
 TE_Pinja_98,TE,Snell,LINE,"«Ладно. Воскрешение, похоже, здесь уже давно не работает.»"
@@ -54197,8 +54197,8 @@ TE_Pinja_184,TE,wis,LINE,Эзотерическое свечение.
 TE_Pinja_185,TE,OBJ,LINE,А затем она начинает распадаться прямо на твоих глазах.
 TE_Pinja_186,TE,OBJ,LINE,Золотая цепь за считанные секунды превращается в ещё одну горстку пыли.
 TE_Pinja_187,TE,Snell,LINE,«Чё за хрень?»
-TE_Pinja_188,TE,Snell,LINE,«Что за…?»
-TE_Pinja_189,TE,PC,CHOICE,«Что за…?»
+TE_Pinja_188,TE,Snell,LINE,"«Это была… магия, да?»"
+TE_Pinja_189,TE,PC,CHOICE,«Очевидно.»
 TE_Pinja_190,TE,Snell,LINE,"«Для тебя, может, и так.»"
 TE_Pinja_191,TE,PC,CHOICE,«Да.»
 TE_Pinja_192,TE,Snell,LINE,Гоблин кривится.
@@ -54415,7 +54415,7 @@ TE_Pinja_402,TE,str,LINE,Новое задание.
 TE_Pinja_403,TE,PC,CHOICE,Бледный мужчина будет знать.
 TE_Pinja_404,TE,int,LINE,Возможно.
 TE_Pinja_405,TE,PC,CHOICE,"Ну и влипли же мы, да?"
-TE_Pinja_406,TE,dex,LINE,«Ещё как. На этот раз ты увяз по уши.»
+TE_Pinja_406,TE,dex,LINE,Ещё как. На этот раз ты увяз по уши.
 TE_Pinja_407,TE,PC,CHOICE,Насколько я влип?
 TE_Pinja_408,TE,con,LINE,Ты выживешь.
 TE_Pinja_409,TE,con,LINE,Тебе конец.
@@ -54434,7 +54434,7 @@ TE_Pinja_421,TE,PC,CHOICE,(Посмотри на Вискена.)
 TE_Pinja_422,TE,Visken,LINE,"«Боюсь, сейчас уже довольно поздно, Жрец.»"
 TE_Pinja_423,TE,Visken,LINE,«Вернись утром. Тогда ты получишь мой отчёт.»
 TE_Pinja_424,TE,Visken,LINE,И просто уходит.
-TE_Pinja_425,TE,dex,LINE,Вот же тип…
+TE_Pinja_425,TE,dex,LINE,Обалдеть. Вот же засранец…
 TE_Pinja_426,TE,wis,LINE,Уже поздно. Ему нужно поспать.
 TE_Pinja_427,TE,cha,LINE,Ха. Сильный ход.
 TE_Pinja_428,TE,PC,CHOICE,Ну ладно.
@@ -55097,7 +55097,7 @@ TS_Alfoz_340,TS,con,LINE,"Решимость крепнет. Голос нутр
 TS_Alfoz_341,TS,str,LINE,Пусть уважают твою власть. Держи дубинку наготове.
 TS_Alfoz_342,TS,wis,LINE,Объясни им по-хорошему. До насилия можно не доводить.
 TS_Alfoz_343,TS,cha,LINE,"Эти парни понимают только силу. Убедить их было бы проще, если бы они тебя уважали."
-TS_Alfoz_344,TS,PC,CHOICE,«Так и есть.» (Выпяти грудь.)
+TS_Alfoz_344,TS,PC,CHOICE,«Так и есть.» (Выпятить грудь.)
 TS_Alfoz_345,TS,Alfoz,LINE,«Правда?»
 TS_Alfoz_346,TS,Simii,LINE,"Ты слышишь, как дворфы посмеиваются."
 TS_Alfoz_347,TS,cha,LINE,В своей старомодной «броне» ты кажешься им смешным.
@@ -55240,7 +55240,7 @@ TS_Alfoz_481,TS,PC,CHOICE,"«Очень смешно. Знаешь, что бы�
 TS_Alfoz_482,TS,PC,CHOICE,"«Прости, Альфос. Но вам лучше уйти.»"
 TS_Alfoz_483,TS,Simii,LINE,Остальные дворфы начинают ворчать между собой.
 TS_Alfoz_484,TS,cha,LINE,"Ты замечаешь, как дрогнуло лицо Альфоса. Теперь с дворфом можно договориться. Но будет проще, если он увидит в тебе союзника…"
-TS_Alfoz_485,TS,Alfoz,LINE,"«Эй», — говорит он, наклоняясь ближе. — «Чего ты от меня хочешь? На этих ребят вся надежда.»"
+TS_Alfoz_485,TS,Alfoz,LINE,"«Эй, — говорит он, наклоняясь ближе. — Чего ты от меня хочешь, а? Эти ребята на меня рассчитывают.»"
 TS_Alfoz_486,TS,dex,LINE,Оставь их в покое. Рано или поздно их всё равно прогонят. Это не твоя забота.
 TS_Alfoz_487,TS,wis,LINE,"Он стоит здесь только из гордости. Сейчас уход пойдёт на пользу и движению, и его людям."
 TS_Alfoz_488,TS,wis,LINE,"Покажи ему правду. Как ни прискорбно, этим активистам лучше уйти."
@@ -55427,7 +55427,7 @@ TS_Alfoz_657,TS,Alfoz,LINE,«Твоих извинений недостаточ�
 TS_Alfoz_658,TS,Alfoz,LINE,Он глубоко вдыхает. «Больше так НЕ делай.»
 TS_Alfoz_659,TS,cha,LINE,"Да, теперь он на тебя всерьёз зол. Даже забавно."
 TS_Alfoz_660,TS,wis,LINE,Ты унизил его перед людьми. Чего ты ожидал?
-TS_Alfoz_661,TS,PC,CHOICE,(Кивни.)
+TS_Alfoz_661,TS,PC,CHOICE,(Кивнуть.)
 TS_Alfoz_662,TS,Alfoz,LINE,Он плюёт на землю.
 TS_Alfoz_663,TS,PC,CHOICE,«Прости.»
 TS_Alfoz_664,TS,Alfoz,LINE,«Ба!»
@@ -55525,7 +55525,7 @@ TS_Alfoz_749,TS,Alfoz,LINE,"«Ну что, Горожанин, сдаёшься?
 TS_Alfoz_750,TS,dex,LINE,"Так, что будешь делать теперь?"
 TS_Alfoz_751,TS,cha,LINE,Отвлеки его шуткой!
 TS_Alfoz_752,TS,cha,LINE,"Что бы ты ни делал, не пытайся шутить. Он и так достаточно зол."
-TS_Alfoz_753,TS,PC,CHOICE,Продолжай держаться.
+TS_Alfoz_753,TS,PC,CHOICE,Продолжать держаться.
 TS_Alfoz_754,TS,Alfoz,LINE,Дворф стонет.
 TS_Alfoz_755,TS,con,LINE,Держись. Держись же.
 TS_Alfoz_756,TS,dex,LINE,Этот тип сумасшедший!
@@ -55604,7 +55604,7 @@ TS_Alfoz_819,TS,int,LINE,"Возможно, в тебе есть капля со
 TS_Alfoz_820,TS,wis,LINE,Да. Ты. Именно такой.
 TS_Alfoz_821,TS,PC,CHOICE,«Я не знаю насчёт этого…»
 TS_Alfoz_822,TS,PC,CHOICE,(Встань в стоическую позу и передразни его акцент.) «А я каков!»
-TS_Alfoz_823,TS,PC,CHOICE,(Пожимает плечами.)
+TS_Alfoz_823,TS,PC,CHOICE,(Пожать плечами.)
 TS_Alfoz_824,TS,Alfoz,LINE,«Вот именно!»
 TS_Alfoz_825,TS,Simii,LINE,"Они смотрят на своего предводителя, который лежит на земле и орёт."
 TS_Alfoz_826,TS,Alfoz,LINE,"«Ребята», — стонет он и начинает подниматься."
@@ -55820,8 +55820,8 @@ TS_Arn_Kiosk_90,TS,Arn,LINE,"Он таращится на тебя, разину
 TS_Arn_Kiosk_91,TS,PC,CHOICE,«Я так и думал.»
 TS_Arn_Kiosk_92,TS,Arn,LINE,"«Да, э-э…»"
 TS_Arn_Kiosk_93,TS,Arn,LINE,"«Мне это не по карману, извини.»"
-TS_Arn_Kiosk_94,TS,PC,CHOICE,«Гражданин». (Уйти.)
-TS_Arn_Kiosk_95,TS,PC,CHOICE,«Гражданин». (Уйти.)
+TS_Arn_Kiosk_94,TS,PC,CHOICE,«Гражданин.» (Уйти.)
+TS_Arn_Kiosk_95,TS,PC,CHOICE,«Гражданин.» (Уйти.)
 TS_Arn_Kiosk_96,TS,Arn,LINE,«Э-э… подожди.»
 TS_Arn_Kiosk_97,TS,PC,CHOICE,«Да?»
 TS_Arn_Kiosk_98,TS,PC,CHOICE,«Да?»
@@ -56204,7 +56204,7 @@ TS_Arn_Kiosk_474,TS,wis,LINE,"Он врёт. Присмотрись, как у �
 TS_Arn_Kiosk_475,TS,wis,LINE,"Он нервничает. Наверное, ему просто нечего добавить, и он переживает из-за этого."
 TS_Arn_Kiosk_476,TS,cha,LINE,Парень любит деньги. Подкинь ему монет — и он разговорится.
 TS_Arn_Kiosk_477,TS,PC,CHOICE,"«Может, это освежит тебе память…» (Пододвинуть ему корону.)"
-TS_Arn_Kiosk_478,TS,Arn,LINE,Мальчишка уставился на неё. «…Правда?»
+TS_Arn_Kiosk_478,TS,Arn,LINE,Мальчишка пристально смотрит на неё. «…Правда?»
 TS_Arn_Kiosk_479,TS,wis,LINE,Он будто спрашивает: «Ты правда дашь мне столько за какую-то мелочь?»
 TS_Arn_Kiosk_480,TS,wis,LINE,Он хочет ещё?
 TS_Arn_Kiosk_481,TS,PC,CHOICE,(Прочисти горло и пододвинь ему ещё девять корон.) «На чай.»
@@ -56329,7 +56329,7 @@ TS_Arn_Kiosk_596,TS,Arn,LINE,«Отлично!»
 TS_Arn_Kiosk_597,TS,str,LINE,Ты справился ОТЛИЧНО.
 TS_Arn_Kiosk_598,TS,str,LINE,Ты выполнил это задание как НАСТОЯЩИЙ ГЕРОЙ.
 TS_Arn_Kiosk_599,TS,str,LINE,"Тебе повезло, что никто не погиб."
-TS_Arn_Kiosk_600,TS,Arn,LINE,«Эй!»
+TS_Arn_Kiosk_600,TS,Arn,LINE,«Э-эй!»
 TS_Arn_Kiosk_601,TS,dex,LINE,Упс.
 TS_Arn_Kiosk_602,TS,dex,LINE,Дальше сам.
 TS_Arn_Kiosk_603,TS,Arn,LINE,«Ты за это не заплатил!»
@@ -56356,8 +56356,8 @@ TS_Arn_Kiosk_623,TS,PC,CHOICE,«Прости.» (Попробовать верн
 TS_Arn_Kiosk_624,TS,Arn,LINE,"Парень проверяет, не повреждена ли вещь, и хмуро поворачивается к тебе."
 TS_Arn_Kiosk_625,TS,Arn,LINE,"«Даже не знаю, кому сообщать о таком.»"
 TS_Arn_Kiosk_626,TS,Arn,LINE,"«Просто больше так не делай, ладно?»"
-TS_Arn_Kiosk_627,TS,PC,CHOICE,«…Ладно.» (Скажи правду.)
-TS_Arn_Kiosk_628,TS,PC,CHOICE,«…Ладно.» (Солги.)
+TS_Arn_Kiosk_627,TS,PC,CHOICE,«…Ладно.» (Сказать правду.)
+TS_Arn_Kiosk_628,TS,PC,CHOICE,«…Ладно.» (Солгать.)
 TS_Arn_Kiosk_629,TS,PC,CHOICE,(Промолчать и поискать путь к отступлению.)
 TS_Arn_Kiosk_630,TS,PC,CHOICE,(Промолчать и поискать путь к отступлению.)
 TS_Arn_Kiosk_631,TS,Arn,LINE,Мальчишка оглядывается в поисках помощи.
@@ -56487,7 +56487,7 @@ TS_Arn_Roof_45,TS,Arn,LINE,"Несколько секунд он смотрит 
 TS_Arn_Roof_46,TS,Arn,LINE,«Нет. Никакой политики.»
 TS_Arn_Roof_47,TS,PC,CHOICE,«Совсем никакой политики?»
 TS_Arn_Roof_48,TS,Arn,LINE,«Нет. Ни капли.»
-TS_Arn_Roof_49,TS,PC,CHOICE,(Покажи ему большой палец вверх.) «Вот и хорошо. Так и держись.»
+TS_Arn_Roof_49,TS,PC,CHOICE,(Показать ему большой палец.) «Вот и хорошо. Так держать.»
 TS_Arn_Roof_50,TS,Arn,LINE,Он кивает и пытается отвести взгляд.
 TS_Arn_Roof_51,TS,PC,CHOICE,«<i>Незаконным</i>. Чем-нибудь противозаконным.»
 TS_Arn_Roof_52,TS,Arn,LINE,"«О боги, нет.»"
@@ -56519,8 +56519,8 @@ TS_Arn_Roof_77,TS,str,LINE,Ребёнок остался один в этом м
 TS_Arn_Roof_78,TS,str,LINE,Такого мальчика Урт должен бы укрыть своей милостью.
 TS_Arn_Roof_79,TS,int,LINE,Неужели ребёнку и так мало досталось?
 TS_Arn_Roof_80,TS,Snell,LINE,Ты смотришь на спутника: тот серьёзно глядит на город.
-TS_Arn_Roof_81,TS,PC,CHOICE,(Кивни.)
-TS_Arn_Roof_82,TS,PC,CHOICE,(Посмотри на горизонт.)
+TS_Arn_Roof_81,TS,PC,CHOICE,(Кивнуть.)
+TS_Arn_Roof_82,TS,PC,CHOICE,(Посмотреть на горизонт.)
 TS_Arn_Roof_83,TS,PC,CHOICE,"Что, блядь, мне на это сказать? Что мне СКАЗАТЬ?!"
 TS_Arn_Roof_84,TS,wis,LINE,Ничего? Тут нечего сказать.
 TS_Arn_Roof_85,TS,wis,LINE,"Если он хочет побыть один, может, тебе просто… уйти."
@@ -56643,7 +56643,7 @@ TS_Arn_Roof_193,TS,PC,CHOICE,(Хлопни его по плечу.) «Служи
 TS_Arn_Roof_194,TS,Arn,LINE,«О.»
 TS_Arn_Roof_195,TS,PC,CHOICE,"«А ещё учись в школе, получай хорошие оценки и не задерживайся допоздна. А потом вступай в Уртгард, как я. И у тебя будет светлое будущее.»"
 TS_Arn_Roof_196,TS,Arn,LINE,"Он смотрит на тебя какое-то время, будто пытаясь понять твои слова."
-TS_Arn_Roof_197,TS,Arn,LINE,Он кивает и говорит: «Хорошо».
+TS_Arn_Roof_197,TS,Arn,LINE,Затем он кивает и говорит: «Хорошо.»
 TS_Arn_Roof_198,TS,Arn,LINE,«Звучит не так уж плохо.»
 TS_Arn_Roof_199,TS,PC,CHOICE,"«Не так уж плохо.» (Показать ему большой палец.) «И правда, совсем не так уж плохо.»"
 TS_Arn_Roof_200,TS,Arn,LINE,«Хорошо!» — говорит он с решительным выражением лица.
@@ -56903,7 +56903,7 @@ TS_BirdsNest_77,TS,wis,LINE,Может.
 TS_BirdsNest_78,TS,dex,LINE,Но я всё же <i>весьма</i> сомневаюсь.
 TS_BirdsNest_79,TS,dex,LINE,"Ладно, вернёмся к главному призу."
 TS_BirdsNest_80,TS,dex,LINE,К <i>птичьему гнезду</i>!
-TS_BirdsNest_81,TS,PC,CHOICE,(Сделай это.)
+TS_BirdsNest_81,TS,PC,CHOICE,(Сделать это.)
 TS_BirdsNest_82,TS,PC,CHOICE,"Погоди, а что мы получим?"
 TS_BirdsNest_83,TS,dex,LINE,Там что-то очень блестит.
 TS_BirdsNest_84,TS,dex,LINE,Давай! Ты СМОЖЕШЬ!
@@ -57328,7 +57328,7 @@ TS_Braxo_372,TS,Braxo,LINE,«Нападавшему в итоге предъяв
 TS_Braxo_373,TS,Braxo,LINE,"«И это… формально не убийство. Но, думаю, всё решилось потому, что защитник убедил судей: умысла убивать не было.»"
 TS_Braxo_374,TS,Braxo,LINE,"«Так что это не несчастный случай, но и не убийство. Просто „драка, зашедшая слишком далеко“. Правда, трудно было бы это доказать, если бы жертва не дышала.»"
 TS_Braxo_375,TS,wis,LINE,Сложный случай. Жрецам часто приходится с таким иметь дело.
-TS_Braxo_376,TS,wis,LINE,Очень смешно.
+TS_Braxo_376,TS,wis,LINE,"Очень уж всё сложно. Помоги мне боги, если я когда-нибудь с таким столкнусь."
 TS_Braxo_377,TS,Braxo,LINE,«Но в большинстве случаев я бы сказал — да.»
 TS_Braxo_378,TS,Braxo,LINE,"«Так что не убивай людей, чтобы потом их оживлять, Жрец.»"
 TS_Braxo_379,TS,int,LINE,"Да, на заклинание впустую уйдёт ячейка."
@@ -58303,7 +58303,7 @@ TS_Ettir_282,TS,PC,CHOICE,"«Да, мне нужен доступ в чайну�
 TS_Ettir_283,TS,Ettir,LINE,«Владыка монет Дарроу запретил несанкционированный доступ.»
 TS_Ettir_284,TS,PC,CHOICE,«То есть мне нельзя?»
 TS_Ettir_285,TS,Ettir,LINE,«Нет.»
-TS_Ettir_286,TS,PC,CHOICE,«Но мне <i>можно</i>».
+TS_Ettir_286,TS,PC,CHOICE,«Но мне <i>можно</i>.»
 TS_Ettir_287,TS,Ettir,LINE,«Нет.»
 TS_Ettir_288,TS,cha,LINE,Чёрт. Она тебя подловила.
 TS_Ettir_289,TS,wis,LINE,Не лги. Ты плохо умеешь.
@@ -58600,7 +58600,7 @@ TS_GoboGrafitti_53,TS,PC,CHOICE,«Что ты знаешь о Норвике?»
 TS_GoboGrafitti_54,TS,OBJ,LINE,«НИЧЕГО.»
 TS_GoboGrafitti_55,TS,PC,CHOICE,"«Ты знаешь, что такое Норвик?»"
 TS_GoboGrafitti_56,TS,OBJ,LINE,«НЕТ.»
-TS_GoboGrafitti_57,TS,Snell,LINE,«Логично. Если только стена не старше Отвоевания.»
+TS_GoboGrafitti_57,TS,Snell,LINE,"«Логично. По крайней мере, если стена старше Отвоевания.»"
 TS_GoboGrafitti_58,TS,PC,CHOICE,"«Кто тебя построил, стена?»"
 TS_GoboGrafitti_59,TS,OBJ,LINE,«БОГ.»
 TS_GoboGrafitti_60,TS,PC,CHOICE,«Хватит нести ересь. Я преданный слуга Урта и не внимаю другим богам.»
@@ -58624,7 +58624,7 @@ TS_GoboGrafitti_77,TS,PC,CHOICE,«Сколько это лет?»
 TS_GoboGrafitti_78,TS,OBJ,LINE,«ДВЕ ТЫСЯЧИ.»
 TS_GoboGrafitti_79,TS,int,LINE,"Эпоха Врат. Возможно, её построило одно из чудовищ Джора."
 TS_GoboGrafitti_80,TS,PC,CHOICE,«Как тебя зовут?»
-TS_GoboGrafitti_81,TS,OBJ,LINE,ЧЭНСИ.
+TS_GoboGrafitti_81,TS,OBJ,LINE,«РИСКОВАННЫЙ.»
 TS_GoboGrafitti_82,TS,Snell,LINE,«О. Правда?»
 TS_GoboGrafitti_83,TS,PC,CHOICE,«Красивое имя.»
 TS_GoboGrafitti_84,TS,PC,CHOICE,«Мне не нравится это имя.»
@@ -58705,7 +58705,7 @@ TS_ImposingTree_57,TS,PC,CHOICE,Отлично. В общем…
 TS_ImposingTree_58,TS,wis,LINE,"Да, да."
 TS_ImposingTree_59,TS,PC,CHOICE,…Я что-то пропускаю?
 TS_ImposingTree_60,TS,wis,LINE,"Вероятно, нет. Но кто знает?"
-TS_ImposingTree_61,TS,con,LINE,Жутковато.
+TS_ImposingTree_61,TS,con,LINE,Очень недобрый знак.
 TS_ImposingTree_62,TS,dex,LINE,"О, ты ТОЧНО что-то упускаешь. Понятия не имею, что именно."
 TS_ImposingTree_63,TS,str,LINE,"Главное, ты не пропускаешь задание."
 TS_ImposingTree_64,TS,str,LINE,"Но задания, конечно, не растут на деревьях. Так что всё в порядке."
@@ -59488,7 +59488,7 @@ TS_Kull_651,TS,Snell,LINE,"«Ладно. Конечно, Жрец. Ты изоб
 TS_Kull_652,TS,PC,CHOICE,«Они такие <i>зелёные</i>.»
 TS_Kull_653,TS,Snell,LINE,"«Хорошо. Смотри за собой, приятель.»"
 TS_Kull_654,TS,Snell,LINE,Он улыбается.
-TS_Kull_655,TS,PC,CHOICE,(Кивает.)
+TS_Kull_655,TS,PC,CHOICE,(Кивнуть.)
 TS_Kull_656,TS,str,LINE,Сойдёт.
 TS_Kull_657,TS,Snell,LINE,Гоблин смотрит на освещённую луной реку.
 TS_Kull_658,TS,Snell,LINE,«Фух.»
@@ -59795,7 +59795,7 @@ TS_Nearly_211,TS,PC,CHOICE,"«Да. Пожалуйста, дай мне зада
 TS_Nearly_212,TS,Nearly,LINE,«Ты… полный <i>мудак</i>.»
 TS_Nearly_213,TS,PC,CHOICE,"«Наверное, сначала стоило предложить помощь.»"
 TS_Nearly_214,TS,Nearly,LINE,«Хотя я бы всё равно тебе его не дала.»
-TS_Nearly_215,TS,PC,CHOICE,(Пожимает плечами.)
+TS_Nearly_215,TS,PC,CHOICE,(Пожать плечами.)
 TS_Nearly_216,TS,Nearly,LINE,"Она издаёт стон — тот самый звук, который обычно можно услышать только от раздражённой няни."
 TS_Nearly_217,TS,Nearly,LINE,«Как тебе вот такое…»
 TS_Nearly_218,TS,Nearly,LINE,«Мне нужно продлить аренду.»
@@ -59818,7 +59818,7 @@ TS_Nearly_234,TS,Nearly,LINE,"«О, боги. Я не совсем серьёз�
 TS_Nearly_235,TS,PC,CHOICE,«Она продлила срок уплаты аренды.»
 TS_Nearly_236,TS,Nearly,LINE,Она бросает на тебя подозрительный взгляд. «Правда?»
 TS_Nearly_237,TS,PC,CHOICE,«Да.»
-TS_Nearly_238,TS,PC,CHOICE,(Подними ей большой палец.)
+TS_Nearly_238,TS,PC,CHOICE,(Показать ей большой палец.)
 TS_Nearly_239,TS,Nearly,LINE,«Погоди… она просто так это сделала? Из одной лишь доброты её холодного сердца?»
 TS_Nearly_240,TS,Nearly,LINE,«Просто… вот так?»
 TS_Nearly_241,TS,PC,CHOICE,«Я также… танцевал для неё.»
@@ -59981,7 +59981,7 @@ TS_Nearly_397,TS,Nearly,LINE,"«Я шучу. Уходи, пожалуйста.»
 TS_Nearly_398,TS,Nearly,LINE,«Она что?»
 TS_Nearly_399,TS,PC,CHOICE,«Она велела мне танцевать ради этого.»
 TS_Nearly_400,TS,Nearly,LINE,«И ты танцевал?!»
-TS_Nearly_401,TS,PC,CHOICE,(Кивает.)
+TS_Nearly_401,TS,PC,CHOICE,(Кивнуть.)
 TS_Nearly_402,TS,Nearly,LINE,Её лицо застывает между изумлением и смехом — она не может вымолвить ни слова.
 TS_Nearly_403,TS,Nearly,LINE,"Она заливается хохотом. Смеётся долго, лишь иногда умолкая, чтобы взглянуть на тебя со слезами на глазах."
 TS_Nearly_404,TS,Nearly,LINE,"Наконец она переводит дух и бормочет: «Боги великие, до чего докатился мир.»"
@@ -60258,7 +60258,7 @@ TS_Nearly_674,TS,str,LINE,Тебе не следует красть.
 TS_Nearly_675,TS,dex,LINE,Вот это было близко! Попробуй ещё раз в другой раз…
 TS_Nearly_676,TS,Nearly,LINE,Она возвращается к игре.
 TS_Nearly_677,TS,PC,CHOICE,Пусть играет.
-TS_OilyPouch_1,TS,OBJ,LINE,"Ты поднимаешь бумагу и видишь, что это вырванная из книги страница. По имени на полях можно понять, что книга называется «Введение в эзотерическое запоминание для гномов»."
+TS_OilyPouch_1,TS,OBJ,LINE,"Ты поднимаешь лист и видишь, что это вырванная из книги страница. Судя по надписи на полях, книга называется «Введение в эзотерическое запоминание для гномов»."
 TS_OilyPouch_2,TS,PC,CHOICE,(Прочитать. Текста там много.)
 TS_OilyPouch_3,TS,PC,CHOICE,(Убрать страницу.)
 TS_OilyPouch_4,TS,Snell,LINE,Гоблин наклоняется к тебе через плечо и тоже читает.
@@ -60400,7 +60400,7 @@ TS_Oyu_74,TS,PC,CHOICE,«Жестоко так называть свою гор�
 TS_Oyu_75,TS,Oyu,LINE,"«Очень смешно, Воин. Уверен, Филююр тоже оценил.»"
 TS_Oyu_76,TS,PC,CHOICE,«Могу я купить его?»
 TS_Oyu_77,TS,Oyu,LINE,«Нет.»
-TS_Oyu_78,TS,PC,CHOICE,«В такой день он выглядит очень полезным.»
+TS_Oyu_78,TS,PC,CHOICE,"«В такой день это, похоже, очень кстати.»"
 TS_Oyu_79,TS,Oyu,LINE,«Да. Потому она и бесценна.»
 TS_Oyu_80,TS,PC,CHOICE,«Значит… у тебя есть разрешение торговать здесь?»
 TS_Oyu_81,TS,PC,CHOICE,"«Если не выносишь холод, нечего тебе делать в Аскании.»"
@@ -60426,7 +60426,7 @@ TS_Oyu_100,TS,PC,CHOICE,«Расскажи мне больше о себе.»
 TS_Oyu_101,TS,Oyu,LINE,«О. Хочешь узнать обо мне <i>побольше</i>?»
 TS_Oyu_102,TS,PC,CHOICE,«Очень глубоко.»
 TS_Oyu_103,TS,PC,CHOICE,«Выкладывай всё.»
-TS_Oyu_104,TS,PC,CHOICE,(Подними ей большой палец.)
+TS_Oyu_104,TS,PC,CHOICE,(Показать ей большой палец.)
 TS_Oyu_105,TS,Oyu,LINE,"«Ну, с чего бы начать…»"
 TS_Oyu_106,TS,Oyu,LINE,"«За время странствий со мной многое случалось. Если это поможет тебе купить что-нибудь из моих товаров, я расскажу.»"
 TS_Oyu_107,TS,PC,CHOICE,«Не хочешь купить у меня молока?»
@@ -60538,14 +60538,14 @@ TS_Oyu_212,TS,Oyu,LINE,Она издаёт насмешливый смех.
 TS_Oyu_213,TS,Oyu,LINE,«Я родом из Сархи Илмютен…»
 TS_Oyu_214,TS,Oyu,LINE,«Я знаю холод. Я рождена холодом.»
 TS_Oyu_215,TS,Oyu,LINE,«Но только безумец выберет холод вместо умеренного климата. В некоторых уголках Тростников круглый год просто прекрасно.»
-TS_Oyu_216,TS,PC,CHOICE,«Считай меня безумной. Я люблю холод.» (Глубоко вдохнуть.)
+TS_Oyu_216,TS,PC,CHOICE,«Считай меня безумным. Я люблю холод.» (Глубоко вдохнуть.)
 TS_Oyu_217,TS,Oyu,LINE,"«Хм. Ну, для меня в этом есть что-то ностальгическое.»"
 TS_Oyu_218,TS,Oyu,LINE,"«Но нет. Ты безумец», — говорит она и широко ухмыляется."
 TS_Oyu_219,TS,PC,CHOICE,«Звучит неплохо.»
 TS_Oyu_220,TS,Oyu,LINE,"«Вот именно! Если будешь путешествовать, советую пляжи западной Вургени. Только далеко на восток не забирайся — в Хаэ'Си уж слишком жарко.»"
 TS_Oyu_221,TS,PC,CHOICE,"«Терпеть не могу тех, кто мнётся посередине.»"
 TS_Oyu_222,TS,Oyu,LINE,«Что?»
-TS_Oyu_223,TS,cha,LINE,"Ага, и я. Что ты вообще хотела этим сказать?"
+TS_Oyu_223,TS,cha,LINE,"Да, у меня тот же вопрос. Ты вообще о чём?"
 TS_Oyu_224,TS,Snell,LINE,Твой спутник наклоняется вперёд и встаёт между тобой и полурослицей.
 TS_Oyu_225,TS,Snell,LINE,"Он молча сверлит тебя взглядом, а затем медленно возвращается на место рядом с тобой."
 TS_Oyu_226,TS,PC,CHOICE,«Именно в крайностях мы обретаем смысл. Сопротивление. Боль. Любовь. Удовольствие.»
@@ -61336,7 +61336,7 @@ TS_Pocket_207,TS,PC,CHOICE,"«Эффект слабый и быстро прох
 TS_Pocket_208,TS,Snell,LINE,«Понятно.»
 TS_Pocket_209,TS,PC,CHOICE,"«Брошь дала сбой. Вместо того чтобы протрезвить Бьёрна, она создала <i>эзотерический карман опьянения</i>.»"
 TS_Pocket_210,TS,Snell,LINE,"Глаза гоблина округляются, на морде появляется ухмылка."
-TS_Pocket_211,TS,Snell,LINE,«<i>О-о-о.</i>»
+TS_Pocket_211,TS,Snell,LINE,«<i>О-о-о</i>.»
 TS_Pocket_212,TS,PC,CHOICE,"«Все разом напились. Все курсанты, все патриархи. Все, кто был в зале.»"
 TS_Pocket_213,TS,Snell,LINE,Он прикрывает рот.
 TS_Pocket_214,TS,cha,LINE,Сдерживая смех.
@@ -61689,7 +61689,7 @@ TS_Pocket_556,TS,Snell,LINE,Гоблин с глухим стуком призе
 TS_Pocket_557,TS,Snell,LINE,«Ненавижу эзотерические карманы.»
 TS_Pocket_558,TS,Snell,LINE,«Ненавижу их просто до безумия.»
 TS_Pocket_559,TS,PC,CHOICE,«Кости целы?»
-TS_Pocket_560,TS,Snell,LINE,"«Нет, — бормочет он, лёжа на земле. — Но душа, кажется, сломана. Если это считается.»"
+TS_Pocket_560,TS,Snell,LINE,"«Целы, — бормочет он, лёжа на земле. — Разве что душа сломана. Это считается?»"
 TS_Pocket_561,TS,PC,CHOICE,"«Радуйся, что тебе не попался карман с кипящей кровью.»"
 TS_Pocket_562,TS,Snell,LINE,"«Ладно. С этим я ещё смирюсь», — бормочет он, лёжа на земле."
 TS_Pocket_563,TS,PC,CHOICE,«Вот это было бодряще.»
@@ -62175,7 +62175,7 @@ TS_Rollermill_20,TS,int,LINE,Да.
 TS_Rollermill_21,TS,PC,CHOICE,Они редкие?
 TS_Rollermill_22,TS,int,LINE,Нет. Необычные.
 TS_Rollermill_23,TS,int,LINE,"Хотя польза от них может быть весьма ощутимой, пока эзотерические силы, действующие на них, не ослабли."
-TS_Rollermill_24,TS,int,LINE,"Но куда интереснее вопрос, как он вообще застрял между лопастями Гильдодцев Скалолома."
+TS_Rollermill_24,TS,int,LINE,"Но куда интереснее, почему он вообще застрял в лопасти Гильдодцев Скалолома."
 TS_Rollermill_25,TS,PC,CHOICE,Возьми стержень.
 TS_Rollermill_25_Snell,TS,PC,CHOICE,"Снелл не захочет, чтобы ты упал."
 TS_Rollermill_26,TS,PC,CHOICE,"Погоди, а разве не опасно пытаться его схватить?"
@@ -62456,7 +62456,7 @@ TS_Seagull_103,TS,PC,CHOICE,Бросок инициативы.
 TS_Seagull_104,TS,OBJ,LINE,"Птица яростно терзает тебя когтями, а её пронзительный крик сверлит мозг."
 TS_Seagull_105,TS,con,LINE,И когтями тоже.
 TS_Seagull_106,TS,int,LINE,Погоди. У чаек нет когтей.
-TS_Seagull_107,TS,int,LINE,Это же рух!
+TS_Seagull_107,TS,int,LINE,Это же Рух!
 TS_Seagull_108,TS,int,LINE,"Должно быть, какая-то помесь."
 TS_Seagull_109,TS,dex,LINE,"Быстро, сделай что-нибудь!"
 TS_Seagull_110,TS,Snell,LINE,«Ну давай… <i>птичка</i>…»
@@ -62977,8 +62977,8 @@ TS_SirTriban_72,TS,PC,CHOICE,«Снелл. Хочешь спросить сэр�
 TS_SirTriban_73,TS,Snell,LINE,"«О, так его зовут? Класс.»"
 TS_SirTriban_74,TS,Snell,LINE,"«Спроси его, что он думает о гоблинах.»"
 TS_SirTriban_75,TS,PC,CHOICE,«Что ты думаешь о гоблинах?»
-TS_SirTriban_76,TS,Triban,LINE,«Хм? О чём ты?»
-TS_SirTriban_77,TS,int,LINE,"На кошачьем это значит «простите, что ты имеешь в виду?»"
+TS_SirTriban_76,TS,Triban,LINE,«…Хм? О чём ты?»
+TS_SirTriban_77,TS,int,LINE,"На кошачьем это значит: «Простите, что вы имеете в виду?»"
 TS_SirTriban_78,TS,PC,CHOICE,«Зелёные вон те.» (Указать на Снелла.)
 TS_SirTriban_79,TS,Triban,LINE,"«А, ты про <i>коротышек</i>.»"
 TS_SirTriban_80,TS,Triban,LINE,"«Они раздражают, но не сильнее, чем твой народ.»"
@@ -63107,7 +63107,7 @@ TS_Snell_4,TS,str,LINE,Мелкий хорёк.
 TS_Snell_5,TS,dex,LINE,Гоблин явно заботится о внешности: первым делом он окидывает взглядом твою одежду.
 TS_Snell_6,TS,Snell,LINE,«Дай угадаю. Ты — тот самый Жрец?»
 TS_Snell_7,TS,Snell,LINE,"С тревожным видом он смотрит вниз, в сторону реки."
-TS_Snell_8,TS,str,LINE,Уже записал тебя в Жрецы? Этому гоблину не помешало бы немного смирения.
+TS_Snell_8,TS,str,LINE,Уже принимает тебя как должное? Этому гоблину не помешало бы немного смирения.
 TS_Snell_9,TS,str,LINE,<b>ТОТ САМЫЙ</b> Жрец. Именно.
 TS_Snell_10,TS,cha,LINE,Этот гоблин даже не заметил ведро у тебя на голове.
 TS_Snell_11,TS,cha,LINE,"Похоже, планка у него невысока."
@@ -63125,7 +63125,7 @@ TS_Snell_22,TS,wis,LINE,"Он и устал, и раздражён."
 TS_Snell_23,TS,PC,CHOICE,«Я шутил. Я и есть Жрец.»
 TS_Snell_24,TS,Snell,LINE,«<i>Очень смешно.</i>»
 TS_Snell_25,TS,Snell,LINE,Он качает головой.
-TS_Snell_26,TS,PC,CHOICE,«Гражданин». (Уйти.)
+TS_Snell_26,TS,PC,CHOICE,«Гражданин.» (Уйти.)
 TS_Snell_27,TS,str,LINE,Ты так и делаешь — широким шагом.
 TS_Snell_28,TS,PC,CHOICE,…Ну да. Ладно.
 TS_Snell_29,TS,PC,CHOICE,«Хорошо.» (Уйти.)
@@ -63306,7 +63306,7 @@ TS_Snell_203,TS,wis,LINE,"Признайся, что полез к нему в �
 TS_Snell_204,TS,cha,LINE,"Скажи, что проверял его на наличие оружия."
 TS_Snell_205,TS,cha,LINE,"Скажи, что споткнулся. Так себе отмазка, но хоть что-то."
 TS_Snell_206,TS,PC,CHOICE,«Я споткнулся.»
-TS_Snell_207,TS,Snell,LINE,«Споткнулся прямо на мой кошель?»
+TS_Snell_207,TS,Snell,LINE,«И упал прямо на мой кошель?»
 TS_Snell_208,TS,PC,CHOICE,«Да.»
 TS_Snell_209,TS,PC,CHOICE,«Нет.»
 TS_Snell_210,TS,PC,CHOICE,«Может быть?»
@@ -63723,7 +63723,7 @@ TS_Thal_93,TS,PC,CHOICE,"«…Нет, я не так выразился.»"
 TS_Thal_94,TS,PC,CHOICE,(Уйти. Уйти. Уйти.)
 TS_Thal_95,TS,Thal,LINE,Он оборачивается и злобно смотрит на оставленную тобой кучу земли.
 TS_Thal_96,TS,Thal,LINE,"Затем мужчина-мерфолк закрывает свои пристальные глаза и глубоко вздыхает — солью от вздоха, конечно, несёт."
-TS_Thal_97,TS,Thal,LINE,"По всему городу спрятано немало сокровищ, Жрец."
+TS_Thal_97,TS,Thal,LINE,"«По всему городу спрятано немало сокровищ, Жрец.»"
 TS_Thal_98,TS,Thal,LINE,Он снова поворачивается к удочке.
 TS_Thal_99,TS,Thal,LINE,"«Думаю, группа искателей приключений нанесла бы ещё больший ущерб.»"
 TS_Thal_100,TS,PC,CHOICE,"«…Значит, я могу оставить себе щит?»"
@@ -64356,10 +64356,10 @@ TS_Viira_252,TS,Viira,LINE,"«Ну, городскую. Но ладно.»"
 TS_Viira_253,TS,wis,LINE,Ей нравится думать о своём понимании правосудия.
 TS_Viira_254,TS,PC,CHOICE,«Не хочу я в это ввязываться.»
 TS_Viira_255,TS,Viira,LINE,"«Ладно. Как я и сказала, насилие здесь — товар. Кто-нибудь да возьмётся.»"
-TS_Viira_256,TS,PC,CHOICE,«Сделай это сам.»
+TS_Viira_256,TS,PC,CHOICE,«Сделай это сама.»
 TS_Viira_257,TS,Viira,LINE,"Она смеётся. «Приятно, что ты обо мне такого высокого мнения. Но даже я не справлюсь с дюжиной дворфов разом.»"
 TS_Viira_258,TS,Viira,LINE,«Или сколько их там. Трудно уследить. Будто они прорастают прямо из земли.»
-TS_Viira_259,TS,PC,CHOICE,(Кивни и отведи взгляд.)
+TS_Viira_259,TS,PC,CHOICE,(Кивнуть и отвести взгляд.)
 TS_Viira_260,TS,Viira,LINE,Она смеётся. «Вот теперь ты ведёшь себя как настоящий городской чиновник.»
 TS_Viira_261,TS,str,LINE,Она издевается над великим Норвиком и его клерками. Бесчестно.
 TS_Viira_262,TS,PC,CHOICE,"«Похоже, будут неприятности.» (Перейти к следующему.)"
@@ -65151,7 +65151,7 @@ TU_Borgo_64,TU,PC,CHOICE,«Ты мне врёшь?»
 TU_Borgo_65,TU,PC,CHOICE,"«Чёрт. А я надеялся, что соврёшь.»"
 TU_Borgo_66,TU,Borgo,LINE,Рыцарь не двигается.
 TU_Borgo_67,TU,Borgo,LINE,<b>«Нет».</b>
-TU_Borgo_68,TU,PC,CHOICE,Всё в порядке.
+TU_Borgo_68,TU,PC,CHOICE,«Именно так и ответил бы лжец.»
 TU_Borgo_69,TU,PC,CHOICE,«Ладно. Хорошо. Я тебе верю.»
 TU_Borgo_70,TU,Borgo,LINE,Рыцарь не двигается.
 TU_Borgo_71,TU,Borgo,LINE,«Хватит меня допрашивать.»
@@ -65448,8 +65448,8 @@ TU_Borgo_361,TU,PC,CHOICE,"«Вообще-то, я аполитичен. Инт�
 TU_Borgo_362,TU,PC,CHOICE,«Я ненавижу выборы.»
 TU_Borgo_363,TU,Borgo,LINE,Рыцарь даже не двигается.
 TU_Borgo_364,TU,str,LINE,Ему плевать на твои политические взгляды. Как мужественно.
-TU_Borgo_365,TU,con,LINE,Он шевелится. Но в его молчании нет ни признака жизни.
-TU_Borgo_366,TU,con,LINE,И ничего человеческого.
+TU_Borgo_365,TU,con,LINE,Он шевелится. Его молчание ничего не говорит тебе о жизни.
+TU_Borgo_366,TU,con,LINE,"И о том, каково быть почти человеком, тоже."
 TU_Borgo_367,TU,PC,CHOICE,«Другие… вопросы?»
 TU_Borgo_368,TU,Borgo,LINE,Тёмный рыцарь неподвижно сидит на ступенях.
 TU_Borgo_369,TU,Borgo,LINE,Тёмный рыцарь молниеносно сжимает твоё запястье холодной рукой.
@@ -65620,10 +65620,10 @@ TU_Jehanne_58,TU,PC,CHOICE,«Я могу чем-нибудь помочь?»
 TU_Jehanne_59,TU,Jehanne,LINE,Она пожимает плечами.
 TU_Jehanne_60,TU,Jehanne,LINE,«Дашь мне немного корон?»
 TU_Jehanne_61,TU,PC,CHOICE,«Нет?»
-TU_Jehanne_62,TU,Jehanne,LINE,«Фашистка.»
+TU_Jehanne_62,TU,Jehanne,LINE,«Фашист.»
 TU_Jehanne_63,TU,int,LINE,"Она вообще знает, что это значит?"
 TU_Jehanne_64,TU,PC,CHOICE,«Что за чёрт?»
-TU_Jehanne_65,TU,PC,CHOICE,«Гордая фашистка.» (Отдать честь.)
+TU_Jehanne_65,TU,PC,CHOICE,«Гордый фашист.» (Отдать честь.)
 TU_Jehanne_66,TU,PC,CHOICE,"«Нет, я не фашист.»"
 TU_Jehanne_67,TU,Jehanne,LINE,Она пожимает плечами.
 TU_Jehanne_68,TU,PC,CHOICE,«Конечно. Сколько?»
@@ -65925,14 +65925,14 @@ TU_Statue_93,TU,str,LINE,Нет…
 TU_Statue_94,TU,str,LINE,Молитва помогает. Просто доверься Урту. Он укажет тебе путь.
 TU_Statue_95,TU,str,LINE,Да. Тут вера не поможет.
 TU_Statue_96,TU,str,LINE,"Доверься мастеру, который живёт в тебе."
-TU_Statue_97,TU,PC,CHOICE,(Доверься своей вере.)
+TU_Statue_97,TU,PC,CHOICE,(Довериться своей вере.)
 TU_Statue_98,TU,str,LINE,"Да. Может, у тебя получится…"
-TU_Statue_99,TU,PC,CHOICE,(Доверься своей вере.)
+TU_Statue_99,TU,PC,CHOICE,(Довериться своей вере.)
 TU_Statue_100,TU,str,LINE,Нет. Зря я это затеял.
-TU_Statue_101,TU,PC,CHOICE,(Нет. Положись на свои навыки.)
+TU_Statue_101,TU,PC,CHOICE,(Нет. Положиться на свои навыки.)
 TU_Statue_102,TU,dex,LINE,Вот это настрой!
 TU_Statue_103,TU,dex,LINE,А теперь за работу…
-TU_Statue_104,TU,PC,CHOICE,(Нет. Положись на свои навыки.)
+TU_Statue_104,TU,PC,CHOICE,(Нет. Положиться на свои навыки.)
 TU_Statue_105,TU,dex,LINE,Вот это настрой.
 TU_Statue_106,TU,dex,LINE,"Настрой, может, и не тот, но всё равно!"
 TU_Statue_107,TU,PC,CHOICE,"…Пожалуй, не стоит."
@@ -65998,7 +65998,7 @@ TU_Statue_166,TU,PC,CHOICE,"«Спасибо, Снелл. Давай остав�
 TU_Statue_167,TU,PC,CHOICE,(Всхлипнуть.)
 TU_Statue_168,TU,PC,CHOICE,Да… всё будет хорошо. Никто не узнает.
 TU_Statue_169,TU,OBJ,LINE,Ты с тяжёлым сердцем смотришь на разрушенный символ Урта.
-TU_Statue_170,TU,str,LINE,Пролилась кровь. Она должна была пролиться твоя.
+TU_Statue_170,TU,str,LINE,Пролилась кровь. А должна была пролиться твоя.
 TU_Statue_171,TU,con,LINE,От этого… не по себе.
 TU_Statue_172,TU,con,LINE,СТРАХИ. ОТКРЫТЫ.
 UP_Brr_1,UP,OBJ,LINE,Буран бушует вокруг тебя.
@@ -66047,7 +66047,7 @@ UP_Brr_43,UP,Snell,LINE,"«Как бы то ни было, — говорит о
 UP_Brr_44,UP,str,LINE,"Маленький гоблин, который боится замёрзнуть."
 UP_Brr_45,UP,con,LINE,И тебе тоже стоит.
 UP_Brr_46,UP,PC,CHOICE,(Попытаться сдвинуть.)
-UP_Brr_47,UP,OBJ,LINE,Ты хватаешься за ледяную поверхность <i>нечто</i>.
+UP_Brr_47,UP,OBJ,LINE,Ты хватаешься за ледяную поверхность этой <i>штуки</i>.
 UP_Brr_48,UP,OBJ,LINE,Но не можешь.
 UP_Brr_49,UP,str,LINE,Не тяжёлое. Но НЕПРЕКЛОННОЕ.
 UP_Brr_50,UP,PC,CHOICE,"Ух, и холодно же."
@@ -66387,7 +66387,7 @@ UP_Brr_376,UP,PC,CHOICE,"«Похоже, ты на него злишься ил�
 UP_Brr_377,UP,Brr,LINE,«Он худший.»
 UP_Brr_378,UP,Brr,LINE,"«Десятилетиями он скитался по большому тоннелю и его ответвлениям, брал всё, что хотел.»"
 UP_Brr_379,UP,Brr,LINE,«Как и все тролли.»
-UP_Brr_380,UP,PC,CHOICE,«<shake>ТРОЛЛ</shake>?!»
+UP_Brr_380,UP,PC,CHOICE,«<shake>ТРОЛЛЬ</shake>?!»
 UP_Brr_381,UP,Brr,LINE,"«Да. Да, да. За рекой.»"
 UP_Brr_382,UP,PC,CHOICE,«Это плохо.» (Нервно поёжиться.)
 UP_Brr_383,UP,PC,CHOICE,"«А, верно. Я видел его прежде. Он просто спал.»"
@@ -66682,7 +66682,7 @@ UP_Ettir_93,UP,PC,CHOICE,«Так ты… идёшь с нами?»
 UP_Ettir_94,UP,Ettir,LINE,"«Да, Жрец. По крайней мере, здесь, на Тропе Подбережья.»"
 UP_Ettir_95,UP,PC,CHOICE,"«Здорово. Рад, что ты с нами.»"
 UP_Ettir_96,UP,Ettir,LINE,Она медленно кивает.
-UP_Ettir_97,UP,PC,CHOICE,«Почему не наверху тоже?»
+UP_Ettir_97,UP,PC,CHOICE,«А почему бы тебе не пойти с нами и наверх?»
 UP_Ettir_98,UP,Ettir,LINE,"«Мне нужно заняться своими делами, если ты собрался бродить по городу.»"
 UP_Ettir_99,UP,cha,LINE,Перевод: дел у меня и получше.
 UP_Ettir_100,UP,PC,CHOICE,«Есть какие-нибудь сведения об этом месте?»
@@ -66755,7 +66755,7 @@ UP_Gourgalash_50,UP,dex,LINE,"Да! Он же, типа, крепко спит, 
 UP_Gourgalash_51,UP,dex,LINE,Что может случиться худшее?
 UP_Gourgalash_52,UP,PC,CHOICE,Как мне устроить засаду на тролля?
 UP_Gourgalash_53,UP,dex,LINE,"Оппортунист, а?"
-UP_Gourgalash_54,UP,str,LINE,"Сначала нужно подойти поближе, чтобы нанести хоть какой-то урон."
+UP_Gourgalash_54,UP,str,LINE,"Чтобы нанести ощутимый урон, сначала нужно подойти поближе."
 UP_Gourgalash_55,UP,str,LINE,"Но если попробуешь, скорее всего, тебя раздавят насмерть."
 UP_Gourgalash_56,UP,str,LINE,Ты справишься. Ты <b>должен</b>!
 UP_Gourgalash_57,UP,dex,LINE,Легко. Шаг за шагом.
@@ -68632,7 +68632,7 @@ UP_Meri_307,UP,Meri,LINE,«Конечно! Один человек по имен
 UP_Meri_308,UP,PC,CHOICE,«Обезьяна?»
 UP_Meri_309,UP,Meri,LINE,"«Точнее, горилла. Или всё-таки обезьяна. Его сосед по комнате.»"
 UP_Meri_310,UP,Meri,LINE,"«Не знаю, зачем я это упоминаю. Просто это первое, что приходит на ум, когда речь заходит о Борисе.»"
-UP_Meri_311,UP,Meri,LINE,"«Мне его рекомендовали как знатока подземелий и навигации в окрестностях Норвика. Говорят, он служит здесь жрецом уже больше сорока лет!»"
+UP_Meri_311,UP,Meri,LINE,"«Мне посоветовали расспросить его о том, как исследовать подземелья и ориентироваться в Норвике. Говорят, он прослужил здесь жрецом больше сорока лет!»"
 UP_Meri_312,UP,Meri,LINE,«Вот это выслуга!»
 UP_Meri_313,UP,PC,CHOICE,«Как-нибудь надо с ним встретиться.»
 UP_Meri_314,UP,Meri,LINE,"«Конечно! Он живёт рядом с… как же это называется? Большое сооружение, встроенное в древние руины, к югу отсюда?»"
@@ -68741,7 +68741,7 @@ UP_Meri_416,UP,Meri,LINE,"«Когда звон в ушах стих и гобл
 UP_Meri_417,UP,PC,CHOICE,"«Значит, ты сбежал.»"
 UP_Meri_418,UP,Meri,LINE,«Действительно.»
 UP_Meri_419,UP,PC,CHOICE,«Звучит как жуткое совпадение.»
-UP_Meri_420,UP,Meri,LINE,"«Как говорится, <i>Счастливый Гиа</i> отвернулась от меня.»"
+UP_Meri_420,UP,Meri,LINE,"«Как говорится, <i>Счастливая Гиа</i> отвернулась от меня.»"
 UP_Meri_421,UP,Meri,LINE,"«Это, э-э, <i>леди Удача</i>.»"
 UP_Meri_422,UP,cha,LINE,"Скорее, леди <i>трах</i>."
 UP_Meri_423,UP,cha,LINE,Ведь она его трахнула.
@@ -68980,7 +68980,7 @@ UP_Meri_648,UP,PC,CHOICE,«Потенциально.»
 UP_Meri_649,UP,Snell,LINE,«Потенциально?»
 UP_Meri_650,UP,PC,CHOICE,"«Да нет, всё будет просто.»"
 UP_Meri_651,UP,Snell,LINE,"«Очень надеюсь, что ты прав.»"
-UP_Meri_652,UP,PC,CHOICE,(Пожимает плечами.)
+UP_Meri_652,UP,PC,CHOICE,(Пожать плечами.)
 UP_Meri_653,UP,Snell,LINE,«Вот это уверенность — прямо вдохновляет.»
 UP_Meri_654,UP,PC,CHOICE,«Угу. Что ты думаешь?»
 UP_Meri_655,UP,Snell,LINE,«Что я думаю?»
@@ -69004,7 +69004,7 @@ UP_Meri_672,UP,Snell,LINE,"Гоблин задумывается, его взг�
 UP_Meri_673,UP,Snell,LINE,"Затем он говорит: «Если мы не добудем ничего весомого — например, сведений об этом маге-отступнике, — Полпути окажутся в крайне тяжёлом положении.»"
 UP_Meri_674,UP,PC,CHOICE,"«Что, Сагелист теряет влияние?»"
 UP_Meri_675,UP,Snell,LINE,«Нет. Победа у неё <i>в кармане</i>.»
-UP_Meri_676,UP,PC,CHOICE,«Из-за истории с чайной.»
+UP_Meri_676,UP,PC,CHOICE,«Почему? Из-за чайной.»
 UP_Meri_677,UP,Snell,LINE,«Отчасти.»
 UP_Meri_678,UP,PC,CHOICE,«О? Расскажи подробнее.» (Наклониться.)
 UP_Meri_679,UP,Snell,LINE,"«Если говорить об экономике, город нас постоянно <i>имеет</i>. Прости за прямоту, но ваши начальники нам жизнь не облегчают.»"
@@ -69095,7 +69095,7 @@ UP_Meri_763,UP,PC,CHOICE,«Хм.»
 UP_Meri_764,UP,Meri,LINE,"«По моему опыту, стоит разрешить рабочим объединяться — и их доли в вполне законных организациях переходят к горстке напористых профсоюзных лидеров. Синдикаты — лишь ещё одна форма антилиберализма.»"
 UP_Meri_765,UP,Meri,LINE,"«Я уважаю веру в эти системы, но азгализм непрактичен и неработоспособен. Это доказали провал ВК, Трёх крыльев и, конечно, крах AFF.»"
 UP_Meri_766,UP,PC,CHOICE,«Я не согласен.»
-UP_Meri_767,UP,PC,CHOICE,"«Аргументы веские, но ты смотришь на всё слишком упрощённо. Угнетение может исходить откуда угодно — и от капиталистов, и от азгалистов.»"
+UP_Meri_767,UP,PC,CHOICE,"«Доводы веские, но для тебя всё либо чёрное, либо белое. Угнетение может исходить от кого угодно — и от капиталистов, и от Азгалистов.»"
 UP_Meri_768,UP,Meri,LINE,"«Довод разумный. Это тема для долгого разговора, но, пожалуй, в более безопасном месте!»"
 UP_Meri_769,UP,PC,CHOICE,«Хмм. Конечно.»
 UP_Meri_770,UP,Meri,LINE,Он кивает.
@@ -69115,7 +69115,7 @@ UP_Meri_783,UP,Meri,LINE,«Но я могу вам обещать…»
 UP_Meri_784,UP,PC,CHOICE,"«Думаю, нужно найти равновесие: сохранить самоопределение, но допустить ограниченную иммиграцию, чтобы идеи свободно обменивались, а местные жители не оказались в ущемлённом положении.»"
 UP_Meri_785,UP,Meri,LINE,"«Звучит как разумный компромисс! И, уверяю, именно к этому Фристрайдеры и стремятся.»"
 UP_Meri_786,UP,Meri,LINE,«Мы не заинтересованы в захвате власти. Мы лишь хотим торговать и поддерживать мир.»
-UP_Meri_787,UP,Meri,LINE,«Делиться процветанием со всеми народами. Со всеми!»
+UP_Meri_787,UP,Meri,LINE,«Делиться процветанием со ВСЕМИ народами. Со всеми!»
 UP_Meri_788,UP,PC,CHOICE,«Можно ли забрать моё заявление обратно? На самом деле я аполитичен.»
 UP_Meri_789,UP,Meri,LINE,"«О! Конечно. Сам загнал себя в спор, да?»"
 UP_Meri_790,UP,PC,CHOICE,«…Возможно.»
@@ -69177,7 +69177,7 @@ UP_Meri_845,UP,wis,LINE,"Ты не уверен, говорит ли он пра
 UP_Meri_846,UP,wis,LINE,Но он не отводит взгляда.
 UP_Meri_847,UP,Meri,LINE,«Спрашивай!»
 UP_Meri_848,UP,Meri,LINE,«Опасный вопрос для торгового князя!»
-UP_Meri_849,UP,PC,CHOICE,"«Ну, я опасный человек.» (Подмигни.)"
+UP_Meri_849,UP,PC,CHOICE,"«Ну, я опасный человек.» (Подмигнуть.)"
 UP_Meri_850,UP,Meri,LINE,«О!» — беззвучно произносит он.
 UP_Meri_851,UP,Snell,LINE,«Жрец.»
 UP_Meri_852,UP,Ettir,LINE,«<i>Жрец</i>.»
@@ -69488,7 +69488,7 @@ UP_Meri_1151,UP,PC,CHOICE,«Я тебя обкрадываю.»
 UP_Meri_1152,UP,Meri,LINE,"«Ну, воруешь ты так себе.»"
 UP_Meri_1153,UP,PC,CHOICE,«…Налоги?»
 UP_Meri_1154,UP,Meri,LINE,"«Внизу? Не думаю, что эта чаща считается частью Норвика. А ты как думаешь?»"
-UP_Meri_1155,UP,PC,CHOICE,(Пожимает плечами.)
+UP_Meri_1155,UP,PC,CHOICE,(Пожать плечами.)
 UP_Meri_1156,UP,Meri,LINE,Он смотрит на тебя.
 UP_Meri_1157,UP,PC,CHOICE,(Продолжай его обкрадывать.)
 UP_Meri_1158,UP,Meri,LINE,«Прошу <i>меня</i> извинить».
@@ -69522,11 +69522,11 @@ UP_Nessan_26,UP,Nessan,LINE,Она улыбается.
 UP_Nessan_27,UP,PC,CHOICE,"«Несса, его зовут <i>Коколорономоноросо</i>, а не <i>Коколорононоро́со</i>.»"
 UP_Nessan_28,UP,Nessan,LINE,«О.»
 UP_Nessan_29,UP,Nessan,LINE,Её улыбка гаснет.
-UP_Nessan_30,UP,PC,CHOICE,(Пожми плечами.) «Я просто зову его <i>Брр</i> — он ведь так звучит.»
+UP_Nessan_30,UP,PC,CHOICE,(Пожать плечами.) «Я просто зову его <i>Брр</i> — он ведь такой звук издаёт.»
 UP_Nessan_31,UP,Nessan,LINE,«Это…»
 UP_Nessan_32,UP,Nessan,LINE,«Разве так не хуже?»
 UP_Nessan_33,UP,PC,CHOICE,«Можно сказать.»
-UP_Nessan_34,UP,PC,CHOICE,(Пожимает плечами.)
+UP_Nessan_34,UP,PC,CHOICE,(Пожать плечами.)
 UP_Nessan_35,UP,Nessan,LINE,«Верно.»
 UP_Nessan_36,UP,PC,CHOICE,«Возьми себя в руки.»
 UP_Nessan_37,UP,PC,CHOICE,«Да брось ты.»
@@ -69803,7 +69803,7 @@ UP_Paintings_61,UP,con,LINE,"Нижняя точка архитектурной,
 UP_Paintings_62,UP,con,LINE,Нижняя точка города. Здесь она наблюдает.
 UP_Paintings_63,UP,OBJ,LINE,«<i>Приве…</i>»
 UP_Paintings_64,UP,OBJ,LINE,«<i>Приветствия…</i>»
-UP_Paintings_65,UP,PC,CHOICE,«Что?»
+UP_Paintings_65,UP,PC,CHOICE,«Здравствуйте?»
 UP_Paintings_66,UP,PC,CHOICE,«Говорите чётко.»
 UP_Paintings_67,UP,PC,CHOICE,(Сосредоточиться.)
 UP_Paintings_68,UP,Iom,LINE,"«Приветствия, юный мой.»"
@@ -69992,7 +69992,7 @@ UP_RuinClimb_12,UP,PC,CHOICE,Там вообще есть что-нибудь п
 UP_RuinClimb_13,UP,dex,LINE,Конечно есть!
 UP_RuinClimb_14,UP,dex,LINE,Всегда есть.
 UP_RuinClimb_15,UP,dex,LINE,…Да?
-UP_RuinClimb_16,UP,wis,LINE,Ты чувствуешь…
+UP_RuinClimb_16,UP,wis,LINE,Ты отчётливо чувствуешь…
 UP_RuinClimb_17,UP,wis,LINE,Где-то наверху кто-то зовёт.
 UP_RuinClimb_18,UP,wis,LINE,"Кто-то, потерянный давным-давно."
 UP_RuinClimb_19,UP,PC,CHOICE,"(Проверь, выдержит ли конструкция.)"
@@ -70700,13 +70700,13 @@ VL_Books_161,VL,OBJ,LINE,<i>— Вискен</i>
 VL_Books_162,VL,PC,CHOICE,(Нервно посмотри в сторону Вискена.)
 VL_Books_163,VL,Visken,LINE,"Когда ты оборачиваешься, то видишь, что могильщик смотрит на тебя."
 VL_Books_164,VL,Visken,LINE,А потом показывает тебе большой палец.
-VL_Books_165,VL,PC,CHOICE,(Покажи ему большой палец в ответ.)
+VL_Books_165,VL,PC,CHOICE,(Показать ему большой палец в ответ.)
 VL_Books_166,VL,dex,LINE,Ну вот. Уже не так захватывающе.
 VL_Books_167,VL,cha,LINE,Почему он просто отдаёт её тебе?
 VL_Books_168,VL,cha,LINE,Здесь что-то очень странное.
 VL_Books_169,VL,wis,LINE,"Возможно, под маской скрывается просто добрый человек."
 VL_Books_170,VL,wis,LINE,Он помогает тебе ради собственной выгоды. По какой-то причине.
-VL_Books_171,VL,OBJ,LINE,Ты ставишь книгу на место. Она отлично встаёт в свою ячейку.
+VL_Books_171,VL,OBJ,LINE,Ты так и делаешь. Книга легко входит обратно в свою ячейку.
 VL_Books_172,VL,str,LINE,Эта книга не заслужила твоего ядовитого присутствия.
 VL_Books_173,VL,str,LINE,Если бы ты был сильнее… способнее…
 VL_Books_174,VL,str,LINE,"Тогда, пожалуй…"
@@ -72053,8 +72053,8 @@ VL_Ost_450,VL,Ost,LINE,«И так далее.»
 VL_Ost_451,VL,cha,LINE,Список неплохой.
 VL_Ost_452,VL,wis,LINE,Ты его очень разозлил.
 VL_Ost_453,VL,Ost,LINE,«Но давай. Задай свой „вопрос“.»
-VL_Ost_454,VL,PC,CHOICE,Просто уходи.
-VL_Ost_455,VL,PC,CHOICE,Просто уходи.
+VL_Ost_454,VL,PC,CHOICE,Просто уйти.
+VL_Ost_455,VL,PC,CHOICE,Просто уйти.
 VL_Ost_456,VL,dex,LINE,"Ты смотришь на арбалет тем взглядом, которым можно сказать лишь одно."
 VL_Ost_457,VL,Ost,LINE,Ост отшатывается.
 VL_Ost_458,VL,Ost,LINE,«Нет!»
@@ -72273,7 +72273,7 @@ VL_Ost_650,VL,PC,CHOICE,«Хорошо. Извини.»
 VL_Ost_651,VL,PC,CHOICE,Ничего не говори.
 VL_Ost_652,VL,cha,LINE,Что за чёрт…?
 VL_Ost_653,VL,cha,LINE,"Ты чувствуешь, как мир искажается вокруг тебя."
-VL_Ost_654,VL,str,LINE,Тёмные силы…
+VL_Ost_654,VL,str,LINE,Здесь действуют тёмные силы.
 VL_Ost_655,VL,wis,LINE,Эзотерические силы.
 VL_Ost_656,VL,PC,CHOICE,Что происходит?
 VL_Ost_657,VL,int,LINE,"Ты переживаешь эзотерическое событие. Сохраняй спокойствие — возможно, выживешь."
@@ -72711,7 +72711,7 @@ VL_Pinja_322,VL,PC,CHOICE,«Что?»
 VL_Pinja_323,VL,Snell,LINE,"«Эльфийка указывает на тебя. Или пытается — и говорит, что видела в чайной именно тебя?»"
 VL_Pinja_324,VL,Snell,LINE,"«Да нет, она имеет в виду какого-то жреца. Или уртгардовца. Или кого-то в этом роде. Точно.»"
 VL_Pinja_325,VL,PC,CHOICE,"«…Это куда правдоподобнее, чем моя амнезия.»"
-VL_Pinja_326,VL,PC,CHOICE,"«Значит, в чайной был не я?..»"
+VL_Pinja_326,VL,PC,CHOICE,"«Значит, это не я…?»"
 VL_Pinja_327,VL,PC,CHOICE,«На секунду я и правда усомнился в собственном рассудке.»
 VL_Pinja_328,VL,Snell,LINE,"«Да, хотя заклинания, меняющие память, существуют, но…»"
 VL_Pinja_329,VL,Snell,LINE,"«Это <i>чересчур</i>. Надо выбрать самое простое объяснение. И точно не то, что ты тайный злодей.»"
@@ -73180,7 +73180,7 @@ VL_Visken_426,VL,Visken,LINE,«Таков порядок вещей. Правл�
 VL_Visken_427,VL,Visken,LINE,«Это так называемое меритократическое капиталистическое общество Тростников держится на прогнившей бюрократии. И больше ни на чём.»
 VL_Visken_428,VL,Visken,LINE,«Я справлюсь. Но в душе буду кипеть от негодования.»
 VL_Visken_429,VL,PC,CHOICE,«…Хорошо.»
-VL_Visken_430,VL,PC,CHOICE,«Ага. Я тоже.»
+VL_Visken_430,VL,PC,CHOICE,«Ага. Я тоже.» (Стукнуться с ним кулаками.)
 VL_Visken_431,VL,Visken,LINE,Он стукается с тобой кулаками.
 VL_Visken_432,VL,Visken,LINE,Затем он кладёт бумагу на свой стол среди множества других документов.
 VL_Visken_433,VL,Visken,LINE,«Это всё?»
@@ -73285,13 +73285,13 @@ VL_Visken_531,VL,Snell,LINE,«Вискен — здешний гробовщик
 VL_Visken_532,VL,Snell,LINE,"«У HWBT с ним сделка. Отчасти потому, что он сосед, и отчасти потому, что…»"
 VL_Visken_533,VL,Snell,LINE,«Он не совсем… понимаешь…»
 VL_Visken_534,VL,wis,LINE,Человек?
-VL_Visken_535,VL,cha,LINE,Обычный?
+VL_Visken_535,VL,cha,LINE,Обычный человек?
 VL_Visken_536,VL,int,LINE,Смертный.
 VL_Visken_537,VL,Snell,LINE,Гоблин прочищает горло и косится на гробовщика.
 VL_Visken_538,VL,Snell,LINE,"«С таким лучше не враждовать. Но, эй, похоже, ты ему нравишься. Молодец.»"
 VL_Visken_539,VL,Snell,LINE,«Но я бы советовал держаться от него подальше. На всякий случай.»
 VL_Visken_540,VL,wis,LINE,"Ты шевелишь рукой и открываешь рот, чтобы заговорить."
-VL_Visken_541,VL,wis,LINE,И тут…
+VL_Visken_541,VL,wis,LINE,И тут—
 VL_Visken_542,VL,Visken,LINE,«<b>Жрец.</b>»
 VL_Visken_543,VL,wis,LINE,Заклинание гаснет.
 VL_Visken_544,VL,Visken,LINE,«Пожалуйста. Не надо.»
@@ -74138,8 +74138,8 @@ VL_Visken_1384,VL,wis,LINE,Он влажный <i>и</i> сухой. Холод�
 VL_Visken_1385,VL,wis,LINE,"Холод пробирает сквозь кольчугу, оставляя неприятное ощущение. Будто оно заперто здесь. В этой башне."
 VL_Visken_1386,VL,wis,LINE,Ты закрываешь глаза и сосредоточиваешься на этом ощущении вокруг себя.
 VL_Visken_1387,VL,wis,LINE,Это неестественно.
-VL_Visken_1388,VL,wis,LINE,Тут явно замешана эзотерика.
-VL_Visken_1389,VL,wis,LINE,Поток негативной энергии пронизывает это место до самых глубин.
+VL_Visken_1388,VL,wis,LINE,Тут явно замешана эзотерика. Поток негативной энергии пронизывает это место до самых глубин.
+VL_Visken_1389,VL,wis,LINE,Весь он сосредоточен вокруг одной точки.
 VL_Visken_1390,VL,wis,LINE,Бледный мужчина.
 VL_Visken_1391,VL,PC,CHOICE,О боги. Он весь пропитан негативной энергией.
 VL_Visken_1392,VL,wis,LINE,И хуже того — она исходит <i>от</i> него.
@@ -74180,7 +74180,7 @@ VL_Visken_1426,VL,Visken,LINE,"Бледный мужчина не обращае
 VL_Visken_1427,VL,int,LINE,"А, чтобы высохли. Потому что промокли. Как предусмотрительно."
 VL_Visken_1428,VL,Visken,LINE,Затем он смотрит на карманные часы на своём столе.
 VL_Visken_1429,VL,Visken,LINE,"«Это эзотерические карманные часы. Можешь забрать их, Жрец. Наверняка пригодятся.»"
-VL_Visken_1430,VL,Visken,LINE,"Затем он смотрит в угол своего стола, куда ты положил карманные часы."
+VL_Visken_1430,VL,Visken,LINE,"Затем он смотрит на угол стола, откуда ты взял карманные часы."
 VL_Visken_1431,VL,Visken,LINE,"«Хорошо. Эзотерические карманные часы очень полезны, Жрец. Держи их при себе.»"
 VL_Visken_1432,VL,Visken,LINE,«В остальном всё в порядке.»
 VL_Visken_1433,VL,PC,CHOICE,«Было ли при мне какое-нибудь оружие?»
@@ -74233,7 +74233,7 @@ VL_Visken_1479,VL,PC,CHOICE,«У меня есть ещё кое-какие во
 VL_Visken_1480,VL,Visken,LINE,«Разумеется. Я весь внимание.»
 VL_Visken_1481,VL,Visken,LINE,"«Интересный вопрос! Немного бесцеремонный, но отвечу.»"
 VL_Visken_1482,VL,wis,LINE,Почему-то он охотно отвечает на твои вопросы.
-VL_Visken_1483,VL,Visken,LINE,"«Я буду голосовать за Партию Норвика. Нуменизм, при всей своей грубости и устарелости в некоторых отношениях, доказал свою стабильность и обеспечивает таким владельцам бизнеса, как я, финансовую защищённость.»"
+VL_Visken_1483,VL,Visken,LINE,"«Я буду голосовать за Партию Норвика. Нуменизм в чём-то груб и устарел, но он доказал свою стабильность и обеспечивает финансовую защиту таким владельцам бизнеса, как я.»"
 VL_Visken_1484,VL,int,LINE,"Народные кнехты, самопровозглашённые защитники наследия Урта. Партия Норвика хочет сохранить божественное право мёртвого божественного диктатора."
 VL_Visken_1485,VL,Visken,LINE,«За них и проголосую.»
 VL_Visken_1486,VL,Snell,LINE,Гоблин фыркает.
@@ -74712,7 +74712,7 @@ WL_Avikness_101,WL,int,LINE,Всё благодаря магии колоды. �
 WL_Avikness_102,WL,Avik,LINE,"Дворф уходит, оставляя вас со Снеллом в немом изумлении на пристани."
 WL_Avikness_103,WL,Avik,LINE,"«Ну, бывайте.»"
 WL_Avikness_104,WL,Snell,LINE,«Угу.»
-WL_Avikness_105,WL,Snell,LINE,«Э-э…»
+WL_Avikness_105,WL,Snell,LINE,Гоблин трёт глаза.
 WL_Avikness_106,WL,Snell,LINE,«Повезло ему. А теперь можем уйти?»
 WL_Avikness_107,WL,str,LINE,"Рабочий дворф делится добычей с тобой, братом по классу."
 WL_Avikness_108,WL,str,LINE,Хороший человек. Настоящий мужик.
@@ -74842,7 +74842,7 @@ WL_Bookbinder_116,WL,Shen,LINE,Он издаёт раздражённый пти
 WL_Bookbinder_117,WL,Shen,LINE,"«Это даёт мне право работать с любыми магическими компонентами и инструментами, какими бы ни были последствия, если только я сам не сотворю заклинание.»"
 WL_Bookbinder_118,WL,Shen,LINE,«Так у вас в законе и написано.»
 WL_Bookbinder_119,WL,PC,CHOICE,"«Похоже, этим можно злоупотребить.»"
-WL_Bookbinder_120,WL,Shen,LINE,"«И правда, похоже?»"
+WL_Bookbinder_120,WL,Shen,LINE,"«Похоже, не правда ли?»"
 WL_Bookbinder_121,WL,PC,CHOICE,«Звучит прибыльно.»
 WL_Bookbinder_122,WL,Shen,LINE,«Действительно.»
 WL_Bookbinder_123,WL,PC,CHOICE,«Э-э…»
@@ -74948,7 +74948,7 @@ WL_Bookbinder_222,WL,cha,LINE,Просто скажи:
 WL_Bookbinder_223,WL,PC,CHOICE,"«Снизьте цену до сотни, и я буду у вас в долгу. Разве не приятно иметь Жреца должником?»"
 WL_Bookbinder_224,WL,Shen,LINE,«Верно.»
 WL_Bookbinder_225,WL,Shen,LINE,"«Хорошо, платите сотню — и получите книгу.»"
-WL_Bookbinder_226,WL,cha,LINE,Вот это скидка!
+WL_Bookbinder_226,WL,cha,LINE,Здорово! Да это же ОГРОМНАЯ скидка!
 WL_Bookbinder_227,WL,dex,LINE,"Увы, ты ЧЁРТОВСКИ НИЩ, так что всё равно не можешь себе этого позволить."
 WL_Bookbinder_228,WL,cha,LINE,Легко. Просто скажи-
 WL_Bookbinder_229,WL,PC,CHOICE,«Можете снизить цену?»
@@ -75014,7 +75014,7 @@ WL_Bookbinder_288,WL,Shen,LINE,Он издаёт сердитый птичий �
 WL_Bookbinder_289,WL,Shen,LINE,"«А этот мерзавец, глава Гильдии Тор-Лим Слип, всё твердит мне, что у них нет времени.»"
 WL_Bookbinder_290,WL,Shen,LINE,«Нет ВРЕМЕНИ?»
 WL_Bookbinder_291,WL,Shen,LINE,«У них по всему городу дюжина бригад. И всё равно нет ВРЕМЕНИ…»
-WL_Bookbinder_292,WL,Shen,LINE,"«Слышал, главная проблема в том, что никто не берётся за задания PCG по борьбе с вредителями с одной звездой опасности.»"
+WL_Bookbinder_292,WL,Shen,LINE,"«Слышал, главная проблема в том, что за задания PCG по борьбе с вредителями никто не берётся, если уровень опасности — одна звезда.»"
 WL_Bookbinder_293,WL,int,LINE,"У PCG есть система рангов, основанная на опасности вредителя."
 WL_Bookbinder_294,WL,PC,CHOICE,«Одна звезда?»
 WL_Bookbinder_295,WL,Snell,LINE,"«Да, у них целая система рангов.»"
@@ -75140,7 +75140,7 @@ WL_CornerHouse_71,WL,OBJ,LINE,«<i>Pardon?</i> Ты просишь милост�
 WL_CornerHouse_72,WL,OBJ,LINE,«<i>Espèce de cochon!</i> Ах ты свинья!»
 WL_CornerHouse_73,WL,PC,CHOICE,«Прости?»
 WL_CornerHouse_74,WL,PC,CHOICE,"«Значит, нет?»"
-WL_CornerHouse_75,WL,PC,CHOICE,(Пожимает плечами.)
+WL_CornerHouse_75,WL,PC,CHOICE,(Пожать плечами.)
 WL_CornerHouse_76,WL,OBJ,LINE,"«И это всё, чего ты хотел? Потревожить меня и умолять?»"
 WL_CornerHouse_77,WL,PC,CHOICE,"«Почему ты спрашиваешь, Жрец ли я?»"
 WL_CornerHouse_78,WL,OBJ,LINE,«Потому что от тебя пахнет ладаном и самодовольством.»
@@ -75971,7 +75971,7 @@ WL_Rollo_Modissa_284,WL,int,LINE,Нелепо.
 WL_Rollo_Modissa_285,WL,PC,CHOICE,(Отступить.)
 WL_Rollo_Modissa_286,WL,Rollo,LINE,"Ты видишь, как блондин глубоко вдыхает."
 WL_Rollo_Modissa_287,WL,PC,CHOICE,"(Подойти к девушке в очках и проверить, удастся ли поспорить с этими <i>Азгалами</i>.)"
-WL_Rollo_Modissa_288,WL,Modissa,LINE,«Ты… эй!»
+WL_Rollo_Modissa_288,WL,Modissa,LINE,«Ты что— Эй.»
 WL_Rollo_Modissa_289,WL,Modissa,LINE,"Когда ты приближаешься, она хмурится."
 WL_Rollo_Modissa_290,WL,Jehanne,LINE,«Чего тебе надо?»
 WL_Rollo_Modissa_291,WL,wis,LINE,Они кажутся очень настороженными.
@@ -76056,7 +76056,7 @@ WL_Rollo_Modissa_358,WL,Sten,LINE,«Э-э… вообще-то нет.»
 WL_Rollo_Modissa_359,WL,Toli,LINE,Молчаливый парень сзади продолжает энергично кивать.
 WL_Rollo_Modissa_360,WL,Rollo,LINE,«Сожги её! Давай!»
 WL_Rollo_Modissa_361,WL,str,LINE,Ярость охватывает тебя.
-WL_Rollo_Modissa_362,WL,PC,CHOICE,<b>«Ну всё.»</b>
+WL_Rollo_Modissa_362,WL,PC,CHOICE,<b>«НУ ВСЁ.»</b>
 WL_Rollo_Modissa_363,WL,str,LINE,Твоя вспышка ярости и правда заставляет их замолчать.
 WL_Rollo_Modissa_364,WL,PC,CHOICE,«С меня <b>ХВАТИТ</b>.»
 WL_Rollo_Modissa_365,WL,str,LINE,Они переглядываются.
@@ -76175,7 +76175,7 @@ WL_Rollo_Modissa_477,WL,Rollo,LINE,"«Это божественная магия
 WL_Rollo_Modissa_478,WL,Rollo,LINE,«Погоди… почему я…? <i>Мне теперь тоже немного страшно</i>.»
 WL_Rollo_Modissa_479,WL,Modissa,LINE,"«Ты не можешь просто так— <i>Мне не нравится, когда ты на меня колдуешь</i>.»"
 WL_Rollo_Modissa_480,WL,Modissa,LINE,"«<i>Чувствую, что вторглись в моё личное пространство</i>. Что? Почему я…?»"
-WL_Rollo_Modissa_481,WL,Modissa,LINE,"«Магия допроса? <i>Я чувствую, что обязан говорить правду</i>.»"
+WL_Rollo_Modissa_481,WL,Modissa,LINE,"«Магия допроса? <i>Я чувствую, что обязана говорить правду</i>.»"
 WL_Rollo_Modissa_482,WL,wis,LINE,Оба чувствуют себя крайне неловко.
 WL_Rollo_Modissa_483,WL,int,LINE,Заклинание работает. Теперь спрашивай.
 WL_Rollo_Modissa_484,WL,PC,CHOICE,«Почему ты так злишься?»
@@ -76343,7 +76343,7 @@ WL_WarehouseHatch_20,WL,dex,LINE,"В основном потому, что па�
 WL_WarehouseHatch_21,WL,dex,LINE,Ну и ладно. Попробуешь позже или как-нибудь ещё.
 WL_WarehouseHatch_22,WL,int,LINE,Ты произносишь слова и делаешь жесты руками. И тут громкий звук разносится по всему Водному пути.
 WL_WarehouseHatch_23,WL,int,LINE,Ржавый замок разлетается вдребезги.
-WL_WarehouseHatch_24,WL,PC,CHOICE,(Уйти.)
+WL_WarehouseHatch_24,WL,PC,CHOICE,(Просто уйти.)
 WL_WarehouseHatch_25,WL,Snell,LINE,«Вот так.»
 WL_WarehouseHatch_26,WL,Snell,LINE,«Отлично сработано.»
 WL_WarehouseHatch_27,WL,PC,CHOICE,(Открыть люк.)
@@ -76402,7 +76402,7 @@ WL_Window_42,WL,dex,LINE,Ладно. Попробуй позже: сейчас �
 WL_Window_43,WL,int,LINE,"Пара слов, ладонь на стекле… и оглушительный грохот разносится под каменным сводом Водного пути."
 WL_Window_44,WL,int,LINE,И окно мгновенно скользит в сторону.
 WL_Window_45,WL,dex,LINE,"Э-э. Никто ведь не догадается, что этот знаменитый «тук» означает попытку взлома. Не переживай."
-WL_Window_46,WL,PC,CHOICE,(Уйти.)
+WL_Window_46,WL,PC,CHOICE,(Просто уйти.)
 WL_Window_47,WL,dex,LINE,Пора пожинать плоды…
 WL_Window_48,WL,Snell,LINE,«Отлично сработано.»
 WL_Window_49,WL,Snell,LINE,"«Если внутри кто-нибудь попадётся, помни: ты Жрец на задании, а не взломщик.»"

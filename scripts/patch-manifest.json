@@ -1,5 +1,5 @@
 {
-  "version": "1.0.4-local.18",
+  "version": "1.0.4-local.19",
   "required_tests": [
     "test_dialogue_triage.TestDialogueTriage.test_batch_16_bindings",
     "test_dialogue_triage.TestDialogueTriage.test_batch_16_outcomes",
@@ -15,6 +15,8 @@
     "test_dialogue_triage.TestDialogueTriage.test_blind_export",
     "test_dialogue_triage.TestDialogueTriage.test_blind_groups",
     "test_dialogue_triage.TestDialogueTriage.test_extended_batch",
+    "test_dialogue_triage.TestDialogueTriage.test_final_dialogue_rechecks",
+    "test_dialogue_triage.TestDialogueTriage.test_final_dialogue_sample",
     "test_dialogue_triage.TestDialogueTriage.test_four_digit_prefix",
     "test_dialogue_triage.TestDialogueTriage.test_marker_families",
     "test_dialogue_triage.TestDialogueTriage.test_scan_layout",
@@ -135,11 +137,11 @@
   ],
   "sha256": {
     "src/voice/glossary.json": "af3d768deb7b06526817e9e36f419c9d83a4436f6411dbdaf22d46ea27fac9d6",
-    "src/voice/manual_fixes.json": "278b431d217984c688eaad0a6572f673ad70d7889b7088fb358551868ffa1d79",
+    "src/voice/manual_fixes.json": "e72f96f87a1871509dc9860b9b6ee029646b110702d3d6d1fc3299c0d432a492",
     "tests/allowed_latin.json": "cf9037ac286baec0a9a2faaf96c08369d6e347cd3bdea1d2ea6ff6ec031bfdaf",
-    "tests/dialogue_review.csv": "146c1b3c11f8b9409878a150a94d1e3c5097451e8166268dd510fb69bf43644c",
+    "tests/dialogue_review.csv": "bbba5c83700ead752f555c42c80ee372c85268430964f744275537178ebf1df5",
     "tests/patch_01.json": "08ffafffec0a5c2464ac7f52c2eefc4423c35f99e873dbbdd6d534c86f61b223",
-    "translation/Russian/Dialogs.csv": "895df647862275812eb9bc8b84977153130caad1016413e91e426ea6dbec9d63",
+    "translation/Russian/Dialogs.csv": "f025b6ae4db0390065f70fba518c57efcaf8e49d15eeef90c2ed8b7381c7588a",
     "translation/Russian/EntityInfo.csv": "4b54ac66340c9be2ca0661aeaa15b17e7399c021a634a11a01003ed42745b803",
     "translation/Russian/Feats.csv": "7e3ff9e85bb8eefcd077647b0cfd9edc55cacf927acb03a59420cfc3c6d51208",
     "translation/Russian/Glossary.csv": "30e188a29fd2c75ab3bfbc0accf6e9b8bb18de36b999a1b7091df6ef606dfc17",
