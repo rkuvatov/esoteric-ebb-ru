@@ -1,6 +1,10 @@
 {
-  "version": "1.0.4-local.15",
+  "version": "1.0.4-local.16",
   "required_tests": [
+    "test_dialogue_triage.TestDialogueTriage.test_batch_16_bindings",
+    "test_dialogue_triage.TestDialogueTriage.test_batch_16_outcomes",
+    "test_dialogue_triage.TestDialogueTriage.test_batch_16_speech_and_actions",
+    "test_dialogue_triage.TestDialogueTriage.test_batch_prefix",
     "test_dialogue_triage.TestDialogueTriage.test_bindings_and_scope",
     "test_dialogue_triage.TestDialogueTriage.test_blind_export",
     "test_dialogue_triage.TestDialogueTriage.test_blind_groups",
@@ -123,11 +127,11 @@
   ],
   "sha256": {
     "src/voice/glossary.json": "af3d768deb7b06526817e9e36f419c9d83a4436f6411dbdaf22d46ea27fac9d6",
-    "src/voice/manual_fixes.json": "7c5d6bb4ca8ca347c707cb9554e357e86f5b7a99007a4dcdc36197c7d908e984",
+    "src/voice/manual_fixes.json": "ab0f0c841115971b5524b4febaaf5ecc7ac0b4a88bf7c39519ffc1cc6597be0c",
     "tests/allowed_latin.json": "cf9037ac286baec0a9a2faaf96c08369d6e347cd3bdea1d2ea6ff6ec031bfdaf",
-    "tests/dialogue_review.csv": "8e2a4ef552476515b2472e49af0a5b96d17a2b56c17d5fbffcd64df78f71db8d",
+    "tests/dialogue_review.csv": "49d0a8820495bcf2d5064876b875321fefe63ebc37673b7735759cea3d9091ea",
     "tests/patch_01.json": "08ffafffec0a5c2464ac7f52c2eefc4423c35f99e873dbbdd6d534c86f61b223",
-    "translation/Russian/Dialogs.csv": "da91d497e060403fd7836c946a320559c7968b5fc0b68b35946659a37aa1c166",
+    "translation/Russian/Dialogs.csv": "e1569e6ade884f37ba04289db6262b7f44dab27438d21f9b6d638b4240ef8f41",
     "translation/Russian/EntityInfo.csv": "4b54ac66340c9be2ca0661aeaa15b17e7399c021a634a11a01003ed42745b803",
     "translation/Russian/Feats.csv": "7e3ff9e85bb8eefcd077647b0cfd9edc55cacf927acb03a59420cfc3c6d51208",
     "translation/Russian/Glossary.csv": "30e188a29fd2c75ab3bfbc0accf6e9b8bb18de36b999a1b7091df6ef606dfc17",

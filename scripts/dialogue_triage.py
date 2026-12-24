@@ -101,7 +101,7 @@ def reviewed(rows, ledger):
         i = int(entry["position"]) - 1
         require(0 <= i < len(rows) and rows[i][-1].strip() and i not in seen,
                 "Неверная или повторная позиция вычитки.")
-        require(entry["id"] and entry["id"] not in keys
+        require(re.fullmatch("[A-Z]{1,2}[0-9]{3}", entry["id"]) and entry["id"] not in keys
                 and entry["status"] in {"edited", "pending_source", "kept"},
                 "Проверьте номера и решения редактора.")
         require(sha(json.dumps(rows[i], ensure_ascii=False)) == entry["row_sha256"],
@@ -368,13 +368,28 @@ def export(rows, data, seen, U, signals, sequences, out, seed, prefix, batch=Fal
     print("Осталось", len(L), "В очереди", len(queue), "В выборке", len(selected))
 
 
+def choose_prefix(ledger, requested=None):
+    """Однобуквенные A–I уже заняты карточками этапа 5. После Z продолжаем с AA."""
+    used = set("ABCDEFGHI") | {row["id"][:-3] for row in ledger}
+    if requested is not None:
+        require(re.fullmatch("[A-Z]{1,2}", requested) and requested not in used,
+                "Укажите свободный префикс в --prefix.")
+        return requested
+    letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+    pairs = ("".join(pair) for pair in itertools.product(letters, repeat=2))
+    for prefix in itertools.chain("TUVWXYZ", pairs):
+        if prefix not in used:
+            return prefix
+    raise SystemExit("Нет свободных префиксов.")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--repo", type=Path, default=ROOT)
     parser.add_argument("--out", type=Path, help="Новый каталог вне проекта для полной очереди и контроля")
     parser.add_argument("--morphology-dir", type=Path)
     parser.add_argument("--seed", type=int, default=20261224)
-    parser.add_argument("--prefix", default="T", help="Свободная заглавная латинская буква")
+    parser.add_argument("--prefix", help="Одна или две свободные заглавные латинские буквы")
     parser.add_argument("--batch", action="store_true", help="До 400 срочных и 100 контрольных строк")
     args = parser.parse_args()
     if args.batch and not args.out:
@@ -387,17 +402,15 @@ def main():
     if not args.out:
         print("Проверено", len(seen), "Осталось", len(nonempty - seen))
         print("Оформление, с пересечениями", dict(quick(rows, seen, normalise)))
-        for prefix in sorted({r["id"][0] for r in ledger if r["group"]}):
-            records = (r for r in ledger if r["group"] and r["id"].startswith(prefix))
+        for prefix in sorted({r["id"][:-3] for r in ledger if r["group"]}):
+            records = (r for r in ledger if r["group"] and r["id"][:-3] == prefix)
             for group, counts in summarise(records).items():
                 print(prefix, group, dict(counts))
         return
     out = args.out.resolve()
     require(not out.exists() and all(out != p and p not in out.parents for p in (ROOT, repo)),
             "Укажите новую папку за пределами проекта.")
-    require(re.fullmatch("[A-Z]", args.prefix)
-            and not any(r["id"].startswith(args.prefix) for r in ledger),
-            "Укажите свободную букву в --prefix.")
+    prefix = choose_prefix(ledger, args.prefix)
     if args.morphology_dir:
         sys.path.insert(0, str(args.morphology_dir.resolve()))
     try:
@@ -414,7 +427,7 @@ def main():
     markers, sequences = detect(rows, early, nonempty, morph, normalise)
     _, latest, latest_ledger, _ = load(repo)
     require(latest == data and latest_ledger == ledger, "Данные изменились во время проверки.")
-    export(rows, data, seen, nonempty, markers, sequences, out, args.seed, args.prefix, args.batch)
+    export(rows, data, seen, nonempty, markers, sequences, out, args.seed, prefix, args.batch)
 
 
 if __name__ == "__main__":
