@@ -93,3 +93,5 @@ Inspect failures in context. A checker may flag a valid source-matching phrase o
 ## Game-specific profile
 
 For this repository, pair this workflow with [`esoteric-ebb-ru-translation`](../esoteric-ebb-ru-translation/SKILL.md). That profile names the actual CSV, glossary, manual-fix, measurement, installer, and test paths and records Esoteric Ebb-specific loader, font, settings, and capture behavior. Its project facts do not automatically apply to another game.
+
+When editing this project's dialogue, use the [local review procedure](../../../BUILD_RU.md#очередь-диалогов). Keep the optional full scan separate from the offline build. Verify the review ledger against the current rows, run the regression suite and compare a clean package. A filter signal invites review. It cannot authorize rewriting a row. For spoiler-free requests, report only aggregate counts and neutral references.

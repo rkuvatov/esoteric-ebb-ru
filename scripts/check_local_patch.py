@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 APPROVAL = "scripts/patch-manifest.json"
 TABLES = "translation/Russian"
 DATA = {"translation/keys.json", "src/voice/glossary.json", "src/voice/manual_fixes.json",
-        "tests/allowed_latin.json", "tests/patch_01.json"}
+        "tests/allowed_latin.json", "tests/patch_01.json", "tests/dialogue_review.csv"}
 # The integration test supplies its own offline client and synthetic voice data.
 PIPELINE = (
     "__init__", "apply_manual", "build", "extract_corpus", "run_translation",
@@ -26,7 +26,7 @@ PIPELINE = (
     "compact_ui", "fix_quotes", "fix_quote_chain", "qa_check", "struct_qa",
     "verify_final", "finalize",
 )
-CODE = {"scripts/check_local_patch.py"} | {f"src/ebru/{name}.py" for name in PIPELINE}
+CODE = {"scripts/check_local_patch.py", "scripts/dialogue_triage.py"} | {f"src/ebru/{name}.py" for name in PIPELINE}
 
 
 def require(condition):
